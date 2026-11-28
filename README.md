@@ -1,39 +1,31 @@
 # 知办AI 官方技能
 
-官方技能源码仓库。按分类浏览，每个技能都有独立目录、SKILL.md 和完整附属资源。
+当前发布目录只保留六个 PPT 与演示技能，与客户端现有展示内容一致：
 
-欢迎提交新技能、改进现有技能或反馈问题，开始前请阅读[贡献指南](CONTRIBUTING.md)。
+- [baoyu-slide-deck](skills/presentation/baoyu-slide-deck/SKILL.md)
+- [dashi-ppt](skills/presentation/dashi-ppt/SKILL.md)
+- [huashu-design](skills/presentation/huashu-design/SKILL.md)
+- [gorden-ppt-skill](skills/presentation/gorden-ppt-skill/SKILL.md)
+- [ppt-master](skills/presentation/ppt-master/SKILL.md)
+- [codex-ppt](skills/presentation/codex-ppt/SKILL.md)
 
-## 分类
+旧技能已从当前目录和源码移除，可在 Git 历史中查阅。各技能完整源码、附属资源、来源及许可文件保留在独立目录中。
 
-- [办公学习](skills/office_study/README.md)
-- [生活日常](skills/daily_life/README.md)
-- [休闲娱乐](skills/leisure_entertainment/README.md)
-- [未分类](skills/uncategorized/README.md)
+## 内容与发布
 
-```text
-skills/
-  office_study/
-    README.md
-    <skill-code>/
-      SKILL.md
-      scripts/        # 有脚本的技能
-      references/     # 有参考资源的技能
-```
-
-组织方式参考 [mattpocock/skills engineering](https://github.com/mattpocock/skills/tree/main/skills/engineering)。沿用既有分类与技能内容，不改变 UUID、code、版本或附属资源的相对路径。原无分类的 code_daily_summary 保持 category_id=null，在源码索引归入未分类。
-
-## 维护与校验
-
-- 技能内容在 skills/<分类 code>/<code>/ 中编辑。
-- catalog/v1/skills.json 保存元数据与 source_path，assets/skills/ 保存原图标。
-- 图标按文件 SHA-256 命名；技能内容更新应提升 latest_version。
-- 保留各技能自带的第三方许可文件。
+- `catalog/v1/skills.json`：稳定标识、名称、作者、标签、场景、提示词、来源和版本。
+- `assets/skills/<SHA-256>/`：当前客户端使用的原始图标；保留文件名和字节。
+- `examples/manifest.json`：六组提示词、逐页预览图与缩略图、PPTX/PDF 文件及 SHA-256。
+- `examples/`：真实成品和预览资源，按需下载；不会在加载列表时下载全部成品。
+- `scripts/build.py`：校验元数据、提示词对应关系、文件摘要、路径和完整性，构建确定性的版本化技能包。
 
 ```sh
 python3 scripts/build.py --check
+python3 scripts/build.py
 ```
 
-PR CI 只做完整性校验；main 推送或手动运行 Deploy Pages 会构建目录、图标和技能包并部署到 GitHub Pages。不创建 Release 或标签。客户端匿名读取 https://zbwork.github.io/skills/catalog/v1/skills.json ，包通过同站点 packages/ 下载。数字员工在 [zbwork/agents](https://github.com/zbwork/agents)，通过稳定 skill_uuid 引用此仓库。
+构建结果位于 `_site/`，不提交生成物。客户端匿名读取 [技能目录](https://zbwork.github.io/skills/catalog/v1/skills.json)、同站 `packages/`、`assets/` 和 `examples/`；目录 `collection_version: 2` 标识本次精选资源，避免旧目录恢复到客户端。
 
-Codex 只能本地提交；远端推送由仓库所有者执行。
+PR CI 只校验。main 推送或手动 Deploy Pages 才会发布。先发布 skills，再发布 [agents](https://github.com/zbwork/agents)。不创建 Release 或标签。远端推送由仓库所有者执行。
+
+维护前请阅读 [贡献指南](CONTRIBUTING.md)。保留现有 code 和 skill_uuid；修改技能内容时提升版本，修改示例时同步摘要与提示词。当前页面的样式由客户端负责，资源仓库不携带页面布局代码。

@@ -40,7 +40,7 @@ def main():
             seen.add(name.lower());body=path.read_bytes()
             if forbidden.search(body):raise ValueError('Credential-like content in '+code+'/'+name)
             files.append((name,body,0o755 if path.stat().st_mode&0o111 else 0o644))
-        if 'skill.md' not in seen or len(files)>2000 or sum(len(b) for _,b,_ in files)>100*1024*1024:raise ValueError('Invalid skill source: '+code)
+        if 'skill.md' not in seen or len(files)>20000 or sum(len(b) for _,b,_ in files)>100*1024*1024:raise ValueError('Invalid skill source: '+code)
         inner=zip_bytes(files)
         if len(inner)>50*1024*1024:raise ValueError('Skill package too large')
         manifest={'format_version':1,'skills':[{'code':code,'version':{'version':version,'package_path':'skill.zip','package_sha256':sha(inner)}}]}
@@ -54,7 +54,27 @@ def main():
             path=pathlib.PurePosixPath(value)
             if path.is_absolute() or '..' in path.parts or not value.startswith('assets/'):raise ValueError('Non-local image')
             body=(stage/path).read_bytes()
-            if sha(body)!=path.stem:raise ValueError('Image digest mismatch')
+            if sha(body) not in (path.stem, path.parent.name):raise ValueError('Image digest mismatch')
+    examples=json.loads((ROOT/'examples/manifest.json').read_text())
+    if set(examples)!={item['code'] for item in skills}:raise ValueError('Examples must match published skills')
+    referenced={'manifest.json'}
+    def verify_example(name,digest):
+        path=pathlib.PurePosixPath(name)
+        if path.is_absolute() or '..' in path.parts or '\\' in name:raise ValueError('Unsafe example path')
+        file=ROOT/'examples'/path
+        if file.is_symlink() or not file.resolve().is_relative_to((ROOT/'examples').resolve()):raise ValueError('Example escapes root')
+        if sha(file.read_bytes())!=digest:raise ValueError('Example digest mismatch: '+name)
+        referenced.add(name)
+    for item in skills:
+        example=examples[item['code']]
+        if example['prompt']!=item['usage_example']:raise ValueError('Example prompt mismatch: '+item['code'])
+        if not example['pages'] or not example['files']:raise ValueError('Empty example')
+        for page in example['pages']:
+            for key in ('image','thumbnail'):verify_example(page[key],page[key+'_sha256'])
+        for file in example['files'].values():verify_example(file['asset'],file['sha256'])
+    actual={p.relative_to(ROOT/'examples').as_posix() for p in (ROOT/'examples').rglob('*') if p.is_file()}
+    if actual!=referenced:raise ValueError('Unreferenced example files: '+str(actual-referenced))
+    shutil.copytree(ROOT/'examples',stage/'examples')
     for name,data in catalogs.items():
         data['data']['total']=len(data['data']['items']);dump(stage/'catalog/v1'/f'{name}.json',data)
     (stage/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>知办AI 官方技能</title><h1>知办AI 官方技能</h1><p>技能目录、图标与版本化技能包。</p>')

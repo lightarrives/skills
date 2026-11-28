@@ -1,0 +1,6 @@
+# Preserve original third-party snapshot bytes and their existing whitespace.
+skills/presentation/** -text -whitespace
+*.pdf binary
+*.pptx binary
+*.webp binary
+*.png binary
