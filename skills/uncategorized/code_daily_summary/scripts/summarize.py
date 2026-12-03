@@ -213,7 +213,7 @@ def fetch_github_commits(args: argparse.Namespace, since: datetime, until: datet
     headers = {
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2026-03-10",
-        "User-Agent": "zhiban-code-daily-summary",
+        "User-Agent": "readyagent-code-daily-summary",
     }
     if token:
         headers["Authorization"] = f"Bearer {token}"
@@ -684,7 +684,7 @@ def file_scope(files: list[str]) -> str:
     joined = "\n".join(files)
     scopes: list[str] = []
     checks = [
-        ("客户端", r"apps/zhiban-app/"),
+        ("客户端", r"apps/readyagent-app/"),
         ("管理后台", r"apps/agent-bus-admin/"),
         ("Agent Bus 服务", r"services/agent-bus/"),
         ("OpenClaw 运行时", r"deploy/openclaw-deploy/"),
@@ -730,7 +730,7 @@ def product_summary_topic(commit: dict[str, Any]) -> dict[str, Any]:
         ("meeting_guard", r"meeting|unready", "隐藏尚未就绪的会议入口，避免用户误触未完成能力"),
         ("desktop_av", r"screen share|hwnd|video.*overlay|dingrtc|camera|preview|/utf-8|c4819|msvc|视频|屏幕共享", "补齐桌面端音视频能力，提升会议和通话可用性"),
         ("download_https", r"latest download endpoint|下载接口|ats|https|presigned url|s3", "补齐客户端下载和外链访问链路，减少安装包下载失败"),
-        ("installer_filename", r"installer filename|安装包.*命名|ZhiBanAI_", "统一安装包文件名，便于用户识别和运营分发"),
+        ("installer_filename", r"installer filename|安装包.*命名|ReadyAgent_", "统一安装包文件名，便于用户识别和运营分发"),
         ("macos_archive", r"xcode archive|archive workflow", "把 macOS 打包流程切到 Xcode Archive，减少手工打包差异"),
         ("macos_dmg", r"dmg", "补充 macOS DMG 打包说明，方便桌面端安装包标准化产出"),
         ("auto_update", r"winsparkle|sparkle|自动更新|appcast|sidebar update card|silent update|diagnostics|inno", "完善桌面端自动更新链路，客户端可检测新版本并引导用户升级"),
@@ -738,7 +738,7 @@ def product_summary_topic(commit: dict[str, Any]) -> dict[str, Any]:
         ("notification_route", r"navigate to chat|notification.*tab", "优化通知点击后的跳转路径，用户点击提醒后能直接回到聊天"),
         ("desktop_notification", r"notification|dock|taskbar|通知|角标|闪烁", "补齐桌面通知体验，让消息提醒更及时"),
         ("billing_usage", r"usage|billing|计费|用量|pay|wechat", "打通用量计费链路，让 Agent 调用消耗可记录、展示并用于后续计费"),
-        ("support_feedback", r"feedback|customer|客服|zhiban support|support avatar|support tenant", "新增用户反馈和客服相关入口，把问题反馈统一收口到平台处理"),
+        ("support_feedback", r"feedback|customer|客服|readyagent support|support avatar|support tenant", "新增用户反馈和客服相关入口，把问题反馈统一收口到平台处理"),
         ("rag", r"rag|knowledge|kb|citation|retrieval|rrf|知识库|引用", "优化知识库问答检索和引用展示，提升回答速度、召回质量和可信度"),
         ("observability", r"observability|trace|tracing|调用日志|日志", "补强 Agent 调用日志和可观测性，方便运营和研发追踪运行情况"),
         ("agent_model", r"llm|model|provider|aigc|openclaw|agent key|agent platform|zap", "打通或修正 Agent 模型和运行时对接链路，避免模型标识或凭证不一致导致调用失败"),
@@ -800,7 +800,7 @@ def topic_details(key: str, text: str, title: str) -> list[str]:
             (r"silent update|native dialog", "静默检查后弹出系统更新对话框"),
             (r"diagnostics", "补充 WinSparkle 诊断输出"),
             (r"inno|auto-version", "自动生成 Windows 安装包版本信息"),
-            (r"rename exe|zhibanai", "Windows 可执行文件统一命名为 ZhiBanAI"),
+            (r"rename exe|readyagent", "Windows 可执行文件统一命名为 ReadyAgent"),
         ],
         "packaging_docs": [
             (r"macos.*windows|windows.*macos", "补充 macOS 和 Windows 打包指南"),
@@ -818,8 +818,8 @@ def topic_details(key: str, text: str, title: str) -> list[str]:
         ],
         "support_feedback": [
             (r"feedback", "新增平台反馈入口"),
-            (r"support avatar|avatar", "补齐知办客服头像资产"),
-            (r"zhiban support|customer|客服", "客服 Agent 统一纳入平台管理"),
+            (r"support avatar|avatar", "补齐ReadyAgent客服头像资产"),
+            (r"readyagent support|customer|客服", "客服 Agent 统一纳入平台管理"),
         ],
         "billing_usage": [
             (r"usage|用量", "记录 Agent 实际调用用量"),
@@ -879,7 +879,7 @@ def topic_details(key: str, text: str, title: str) -> list[str]:
         ],
         "tenant_bootstrap": [
             (r"template|默认模板", "自注册租户自动初始化默认模板"),
-            (r"support tenant|backfill", "回填知办客服租户 Agent"),
+            (r"support tenant|backfill", "回填ReadyAgent客服租户 Agent"),
             (r"member names|picker", "选人弹窗显示真实姓名"),
         ],
         "service_refactor": [

@@ -3,7 +3,7 @@
   "name": "code_daily_summary",
   "displayName": "代码日报",
   "description": "Generate a daily code contribution report from GitLab, GitHub, or a git SSH/HTTPS remote on a target branch. 中文：代码日报 / 研发日报 / 统计 main 分支提交 / 今日谁提交了什么 / 统计新增删除行 / 未提交人员 / 写入数据库。Use this skill when a digital employee is asked to summarize repository commits for a time window, especially from a scheduled task. Supports optional PostgreSQL persistence; without DB config it returns Markdown and JSON only.",
-  "homepage": "https://zhiban.internal/skills/code-daily-summary",
+  "homepage": "https://readyagent.internal/skills/code-daily-summary",
   "license": "MIT",
   "metadata": {
     "openclaw": {

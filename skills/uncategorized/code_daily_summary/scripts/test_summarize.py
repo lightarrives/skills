@@ -108,14 +108,14 @@ class SummarizeTests(unittest.TestCase):
                 "files": ["apps/agent-bus-admin/src/pages/ClientVersions.tsx"],
             },
             {
-                "title": "feat: Windows auto-update via WinSparkle + rename exe to ZhiBanAI",
+                "title": "feat: Windows auto-update via WinSparkle + rename exe to ReadyAgent",
                 "category": "feature",
-                "files": ["apps/zhiban-app/windows/runner/main.cpp"],
+                "files": ["apps/readyagent-app/windows/runner/main.cpp"],
             },
             {
                 "title": "feat: query macOS update via Sparkle appcast for sidebar indicator",
                 "category": "feature",
-                "files": ["apps/zhiban-app/macos/Runner/AppDelegate.swift"],
+                "files": ["apps/readyagent-app/macos/Runner/AppDelegate.swift"],
             },
         ]
 
