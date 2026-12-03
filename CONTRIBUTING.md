@@ -1,6 +1,6 @@
 # 贡献指南
 
-欢迎为知办AI社区贡献技能、修复问题、补充示例和完善文档。一个 PR 尽量解决一个明确问题；新增分类、修改目录格式或改变已有技能职责前，请先通过 [Issue](https://github.com/zbwork/skills/issues) 说明场景和方案。
+欢迎为ReadyAgent社区贡献技能、修复问题、补充示例和完善文档。一个 PR 尽量解决一个明确问题；新增分类、修改目录格式或改变已有技能职责前，请先通过 [Issue](https://github.com/lightarrives/skills/issues) 说明场景和方案。
 
 ## 从哪里开始
 
@@ -14,7 +14,7 @@
    git switch -c contribute/my-skill
    ```
 
-4. 完成修改及下方验证后，通过自己的 Fork 向 `zbwork/skills` 的 `main` 提交 Pull Request。
+4. 完成修改及下方验证后，通过自己的 Fork 向 `lightarrives/skills` 的 `main` 提交 Pull Request。
 
 文档和错别字修正可以直接提 PR。使用问题请提供技能 code、版本、运行环境、脱敏输入、预期结果与实际结果。
 
@@ -83,7 +83,7 @@ UUID 可用 `python3 -c "import uuid; print(uuid.uuid4())"` 生成。分别生�
 - 保持 `skill_uuid`、`code` 和已有资源相对路径稳定，保留第三方许可。
 - 修改 `SKILL.md`、脚本、模板或技能目录内其他打包文件时，同步更新版本；只修改仓库根文档无需提升技能版本。
 - 有破坏性行为变化时，在 PR 中说明受影响的使用方式及迁移办法，不将原技能的身份标识转给不同用途的新技能。
-- 影响数字员工的技能路由或输出约定时，检查 [zbwork/agents](https://github.com/zbwork/agents) 的引用，并关联对应 PR。
+- 影响数字员工的技能路由或输出约定时，检查 [lightarrives/agents](https://github.com/lightarrives/agents) 的引用，并关联对应 PR。
 
 ## 验证
 
