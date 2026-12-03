@@ -77,7 +77,7 @@ def main():
     shutil.copytree(ROOT/'examples',stage/'examples')
     for name,data in catalogs.items():
         data['data']['total']=len(data['data']['items']);dump(stage/'catalog/v1'/f'{name}.json',data)
-    (stage/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>知办AI 官方技能</title><h1>知办AI 官方技能</h1><p>技能目录、图标与版本化技能包。</p>')
+    (stage/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>ReadyAgent 官方技能</title><h1>ReadyAgent 官方技能</h1><p>技能目录、图标与版本化技能包。</p>')
     (stage/'.nojekyll').touch()
     if args.check:shutil.rmtree(stage)
     else:

@@ -1,4 +1,4 @@
-# 知办集成说明
+# ReadyAgent集成说明
 来源：https://github.com/chuspeeism/dashi-ppt-skill
 快照版本：2026.11.28
 适用场景：适合品牌宣讲、线下沙龙、校友会和行业分享会。交付可在浏览器播放和编辑的 HTML 演示。
