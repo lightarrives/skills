@@ -1,4 +1,4 @@
-# ReadyAgent集成说明
+# ReadyAgent 集成说明
 来源：https://github.com/JimLiu/baoyu-skills
 快照版本：2026.11.28
 适用场景：适合融资路演、客户产品提案、产品发布会。生成图片式演示页，适合重视觉的展示。

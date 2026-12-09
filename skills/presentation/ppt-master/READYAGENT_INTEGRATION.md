@@ -1,4 +1,4 @@
-# ReadyAgent集成说明
+# ReadyAgent 集成说明
 来源：https://github.com/hugohe3/ppt-master
 快照版本：2026.11.28
 适用场景：适合先给领导确认汇报框架、各页标题的初稿阶段。先梳理逻辑，再逐步制作演示稿。

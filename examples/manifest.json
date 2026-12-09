@@ -574,5 +574,109 @@
         "thumbnail_sha256": "e77711780db05e752cb1f2011c7f677319fd422f25b3a0b5ac0b0be467af9eb8"
       }
     ]
+  },
+  "tech-site-motion": {
+    "title": "赤原科技 · 科技企业示例官网",
+    "kind": "website",
+    "prompt": "请使用 tech-site-motion 技能，帮我做一个科技企业官网。\n如果你这里还没有安装这个技能，先打开 https://github.com/lightarrives/skills/tree/main/skills/web-design/tech-site-motion ，读取其中的 SKILL.md 和它引用的文件，再按技能要求开始。\n场景：「赤原科技」是一家制造极端环境自主巡视机器人的公司，客户是矿山、极地科考、隧道工程和地灾应急单位。官网给客户和投资人看，目标是让访客看完愿意预约一次现场演示。\n以下是全部资料，公司、产品、客户和数据均为测试用的虚构内容，请原样使用，不要另外编造数据：\n1. 品牌：赤原科技，一句话定位「让机器替人去最远的地方」。电话 400-800-1024，邮箱 hello@redfield.example，总部在北京市海淀区中关村软件园二期 7 号楼。\n2. 菜单（全部放在顶栏，手机上收进菜单按钮）：首页、产品、解决方案、客户案例、新闻动态、关于我们；右上角放「预约演示」按钮，点进联系我们页。\n3. 关键数据：巡视机器人累计自主行驶 1,860 公里；实测最低工作温度 -62℃；38 家矿山、电网与科考客户；地形重建点位精度 99.2%。\n4. 三件产品：\n   - 赤隼巡视机器人 RF-R6：六轮摇臂底盘，在碎石坡和冻土上自己找路。参数：整机 86 kg，最大速度 1.8 m/s，越障 35 cm，续航 14 h / 42 km，IP67，工作温度 -40～55℃。\n   - 赤壤三维地形平台 Terra 3：把无人机、卫星和机器人的数据合成一张能量算的三维地图，按天比较地表变化。单场景 10 亿点，配准误差小于 3 cm，支持私有化部署。\n   - 赤链通信中继 RL-2：机器人沿途自动投放的小型中继节点，组成自愈的网状网络。单跳 600 m，带宽 80 Mbps，重 1.2 kg，待机 30 天，最多 64 个节点。\n5. 四个解决方案：露天矿边坡巡检（巡检一次 6 h，可识别 4 mm 位移）、极地与高原科考（-62℃ 工作，单季自主行驶 320 km）、隧道与地下管廊（单次深入 5.4 km，人员进入 0 次）、地灾应急勘察（2 h 出第一版地图，单日覆盖 12 km²）。每个方案写清「现在的难处、我们怎么做、用到的产品」。\n6. 五个客户案例，每个都有详情页，写清难处、实施步骤和结果，底部带一个按钮跳到联系页：西山露天煤矿（38 公里边坡每天巡检一遍）、某极地考察站（零下 62 度机器人先走）、城市地铁集团（5.4 公里隧道无人进洞检测）、省地质灾害应急中心（滑坡后两小时出第一版三维地图）、高原输电公司（海拔 4800 米的塔基巡检）。案例列表可以按行业筛选。\n7. 新闻动态 5 条，可以按类别筛选；关于我们放理念、2021～2026 年的发展历程、4 位核心成员和招聘入口。\n8. 联系我们：预约表单（称呼、手机号、公司、现场地点、补充说明），手机号和必填项要校验，填错时说清是哪一项；示例站没有后端，提交后只在页面上显示「已收到」。\n视觉和动效：\n- 首页首屏做成火星：镜头在近地轨道上，能看到弯曲的地平线、发光的大气层和撞击坑，天上持续有陨石雨坠落；每隔几秒有一颗大火流星，中途碎裂、沿途掉火星，撞到地平线时炸出闪光。陨石经过标题时要自动压暗，保证文字清楚。产品页首屏用同一颗火星的轨道视角，关于我们用黄昏视角，内页页头用安静的地形等高线背景。\n- 配色取自火星：暖黑的夜空、铁锈红的地表、日落时偏金的大气，强调色用橙金色，只用在重点数字和高亮文字上。\n- 不支持 WebGL 时退回静态的发光地平线；系统开启「减少动态效果」时只显示静止画面。\n产品图：三件产品各需要一张产品渲染图，请用 ChatGPT 的图片生成（GPT Image）生成，3:2 横图，三张用同一套灯光和材质，看起来是一个系列，保存为 public/products/rover.webp、terrain.webp、relay.webp。共用的画面要求：高端写实的 CGI 产品渲染，像工业机器人或航天产品的发布页；产品居中，四周留足空白；深炭灰背景渐暗到接近纯黑，右后方强烈的暖橙色轮廓光，左侧柔和的冷蓝补光，深色哑光地面上撒着细细的红色火星土，有淡淡的倒影；材质是哑光石墨、拉丝钛、深色阳极氧化铝，点缀少量发光的橙色 LED；画面里不要有文字、字母、数字、logo、水印和人。三张图各自的内容：\n   - 赤隼巡视机器人：一台紧凑的六轮自主巡视机器人，摇臂悬挂，粗齿越野轮，细长的激光雷达桅杆顶着双目相机，车头有一只折叠的小机械臂，大小和一条大型犬差不多，前侧 45 度视角。\n   - 赤壤三维地形平台：把地形软件表现成一件实物：一块细长的深色玻璃加钛金属底座，上方悬浮着发光的点云山体（像露天矿的台阶），点云是暖琥珀色和白色的点，带等高线；山坡上有一小块更亮的橙色高亮，表示检测到地表位移，45 度视角。\n   - 赤链通信中继：一个坚固小巧的网状通信中继节点，六边形加固外壳，短天线，橡胶防撞角，一颗橙色状态灯，放在昏暗隧道的碎石地面上；后方还有两个同样的节点，稍微虚化，之间有淡淡的橙色光束相连，45 度视角。\n工程要求：用 React、TypeScript 和 Vite 做成一个正式的前端项目，不要做成单个 HTML 文件；全站文案和数据集中放在一个内容文件里，方便以后换成别的公司；做完执行构建确认没有报错，再截 390 和 1440 两种宽度的截图给我检查。\n",
+    "files": {
+      "zip": {
+        "asset": "tech-site-motion.zip",
+        "name": "赤原科技示例官网.zip",
+        "sha256": "b1b887bd01d9af845ba4519e3325db26424d8a43edbbae54e4b899fd064ffb99"
+      }
+    },
+    "pages": [
+      {
+        "image": "tech-site-motion-01.webp",
+        "thumbnail": "tech-site-motion-01-thumb.webp",
+        "image_sha256": "123f33f45dea31804e2995cf7d2aec8e1e31aeccce9155c0e8c10afc4efe21f1",
+        "thumbnail_sha256": "13a75608607a4e4550016424b95414a0174ff8bbcbd94dc2b11459fb891e5702"
+      },
+      {
+        "image": "tech-site-motion-02.webp",
+        "thumbnail": "tech-site-motion-02-thumb.webp",
+        "image_sha256": "805cfc0e79dc0c1316f02f829c88ef10f232a0fda5235f40f85933e7801157fc",
+        "thumbnail_sha256": "f7da7237d600ec9901d0cca9ac2ec0c456249ea1bc48c3fa3ffea68972796e10"
+      },
+      {
+        "image": "tech-site-motion-03.webp",
+        "thumbnail": "tech-site-motion-03-thumb.webp",
+        "image_sha256": "8e4849e7d5e3e3227246d605ad0f51222374d4803587918af0481b163994baab",
+        "thumbnail_sha256": "93302daf6aab7c0dbfca0d808b6ee28161c70cea418e1d15e3c7c5885a170886"
+      },
+      {
+        "image": "tech-site-motion-04.webp",
+        "thumbnail": "tech-site-motion-04-thumb.webp",
+        "image_sha256": "4eb89d31b2a1d3ffb745464b7040766435fb0c9cc6773593e34e0d89727905c9",
+        "thumbnail_sha256": "3c1685fb0d725d8071fc35ce78eafa9c76849080367ce9df60829ec815f86b55"
+      },
+      {
+        "image": "tech-site-motion-05.webp",
+        "thumbnail": "tech-site-motion-05-thumb.webp",
+        "image_sha256": "b88b133c0f59b181eb5e145e155e79be77467d84db7c2846cae0388c25b4999c",
+        "thumbnail_sha256": "8a3144c2915997964e6e08c97a8e864dc96a967a8939c313c109576ea49916e2"
+      },
+      {
+        "image": "tech-site-motion-06.webp",
+        "thumbnail": "tech-site-motion-06-thumb.webp",
+        "image_sha256": "8b1b1863e8cd029d443061ba076918d6a7342d529fe994692eff06b90088a752",
+        "thumbnail_sha256": "c403b6ddbf4444961764678cb43e1e751061b13460ec7514a005656eb477ff88"
+      },
+      {
+        "image": "tech-site-motion-07.webp",
+        "thumbnail": "tech-site-motion-07-thumb.webp",
+        "image_sha256": "66c2a309a60aa281489cc62756d614f21d9796bdc9b28636ef1f3f3a8447b887",
+        "thumbnail_sha256": "623df496fc4d2643caa3b364e8100ce8f5e314c7afd08c80a297153a44c0b333"
+      },
+      {
+        "image": "tech-site-motion-08.webp",
+        "thumbnail": "tech-site-motion-08-thumb.webp",
+        "image_sha256": "f0d89380974bcc030e47445e116f2b3362d740d932ffee6fd016e5fbcc7b97ca",
+        "thumbnail_sha256": "75b5ee54f655a04a8a6ec5cd48b663290b38ac3a9b0b4f3cfbca3c633c0e197a"
+      },
+      {
+        "image": "tech-site-motion-09.webp",
+        "thumbnail": "tech-site-motion-09-thumb.webp",
+        "image_sha256": "87b3c423bc0417311032beca6dacba4cf9af8853ce8ae3642e1d541cd320d046",
+        "thumbnail_sha256": "8c0bf6326d1aa17ebbbc9ee1740afe8820b35a8427bfc958e0c8bc7e2260f6cc"
+      },
+      {
+        "image": "tech-site-motion-10.webp",
+        "thumbnail": "tech-site-motion-10-thumb.webp",
+        "image_sha256": "ae8e9e5588ffc1217673f0198f99de04b28147c2249d58d5bd614ed690f545c3",
+        "thumbnail_sha256": "d019871f664d2694bc2bd36bdce7f9fc56b734f3edab8633118c5f9e48f45585"
+      },
+      {
+        "image": "tech-site-motion-11.webp",
+        "thumbnail": "tech-site-motion-11-thumb.webp",
+        "image_sha256": "400de3c6edf1dcdf31562e11f468da0ebfa99bf3cfc3edf3d961f76be3a18df5",
+        "thumbnail_sha256": "91ec7c7b00d02d575d13a61e014ba054e2dda4c677099400837dfdfe9c3da082"
+      },
+      {
+        "image": "tech-site-motion-12.webp",
+        "thumbnail": "tech-site-motion-12-thumb.webp",
+        "image_sha256": "ed370b243a0b01dfd7faa194e5026a1a18f68ba1dbe417f64a2271370a602ecb",
+        "thumbnail_sha256": "f543381d549087febac3c466f4c4578b4927bf2380fa8012a626d6d47cbf372a"
+      },
+      {
+        "image": "tech-site-motion-13.webp",
+        "thumbnail": "tech-site-motion-13-thumb.webp",
+        "image_sha256": "7791ec2acd92252a43058e63597e8aa46f628f27e99649d3007b38b756551dd6",
+        "thumbnail_sha256": "e20daf424b372e2babaa2217103fc77e8b1dac25b231e57dec90d4b704dbf0a7"
+      },
+      {
+        "image": "tech-site-motion-14.webp",
+        "thumbnail": "tech-site-motion-14-thumb.webp",
+        "image_sha256": "c143f79e5dd26e4bb62c3dad59807f3c9a07cf007ae0c94c1ed7260b6185f506",
+        "thumbnail_sha256": "83be5e9fcd768e22ce034a8bd57953a6f0d76380b6856d275a7b2cb0d68ce974"
+      },
+      {
+        "image": "tech-site-motion-15.webp",
+        "thumbnail": "tech-site-motion-15-thumb.webp",
+        "image_sha256": "503829f3e4b9459457448b46bb31d2a17af810ddfd914e66f5ee1e57a1c68180",
+        "thumbnail_sha256": "d62d63a4df91e5b20061ebdf792f23d20c20c459ff5160c14b4ec80225ca592e"
+      }
+    ]
   }
 }

@@ -1,4 +1,4 @@
-# ReadyAgent集成说明
+# ReadyAgent 集成说明
 来源：https://github.com/alchaincyf/huashu-design
 快照版本：2026.11.28
 适用场景：适合工作汇报、述职、项目进度汇报和产品功能演示。以 HTML 呈现重点、数据与演示内容。

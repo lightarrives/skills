@@ -1,6 +1,6 @@
 # 贡献指南
 
-欢迎为ReadyAgent社区贡献技能、修复问题、补充示例和完善文档。一个 PR 尽量解决一个明确问题；新增分类、修改目录格式或改变已有技能职责前，请先通过 [Issue](https://github.com/lightarrives/skills/issues) 说明场景和方案。
+欢迎为 ReadyAgent 社区贡献技能、修复问题、补充示例和完善文档。一个 PR 尽量解决一个明确问题；新增分类、修改目录格式或改变已有技能职责前，请先通过 [Issue](https://github.com/lightarrives/skills/issues) 说明场景和方案。
 
 ## 从哪里开始
 

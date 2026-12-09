@@ -1,4 +1,4 @@
-# ReadyAgent集成说明
+# ReadyAgent 集成说明
 来源：https://github.com/ningzimu/codex-ppt-skill
 快照版本：2026.11.28
 适用场景：适合直播大屏、发布会开场、线下活动播放、海报式展示。交付图片式 PPTX，页面文字不能单独编辑。

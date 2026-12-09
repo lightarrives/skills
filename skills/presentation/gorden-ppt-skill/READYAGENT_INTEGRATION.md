@@ -1,4 +1,4 @@
-# ReadyAgent集成说明
+# ReadyAgent 集成说明
 来源：https://github.com/GordenSun/GordenPPTSkill
 快照版本：2026.11.28
 适用场景：适合新员工培训、制度宣讲、部门例会汇报。使用你有权使用的 PPTX 模板替换文案，保留原版式。
