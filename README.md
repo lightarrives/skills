@@ -1,8 +1,8 @@
 # ReadyAgent 官方技能
 
-当前发布目录包含六个 PPT 与演示技能和一个官网技能，与客户端展示内容一致：
+当前发布目录包含六个「生成 PPT」技能和一个「生成官网」技能，与客户端展示内容一致：
 
-**PPT 与演示**
+**生成 PPT**
 
 - [baoyu-slide-deck](skills/presentation/baoyu-slide-deck/SKILL.md)
 - [dashi-ppt](skills/presentation/dashi-ppt/SKILL.md)
@@ -11,7 +11,7 @@
 - [ppt-master](skills/presentation/ppt-master/SKILL.md)
 - [codex-ppt](skills/presentation/codex-ppt/SKILL.md)
 
-**官网与网站**
+**生成官网**
 
 - [tech-site-motion](skills/web-design/tech-site-motion/SKILL.md)：带高级首屏动效的科技企业官网，附完整示例官网工程
 
@@ -30,8 +30,8 @@ python3 scripts/build.py --check
 python3 scripts/build.py
 ```
 
-构建结果位于 `_site/`，不提交生成物。客户端匿名读取 [技能目录](https://lightarrives.github.io/skills/catalog/v1/skills.json)、同站 `packages/`、`assets/` 和 `examples/`；目录 `collection_version: 2` 标识本次精选资源，避免旧目录恢复到客户端。
+构建结果位于 `_site/`。社区版优先读取[阿里云技能目录](https://file.zbwork.cn/readyagent/skills/catalog/v1/skills.json)，请求失败时使用 [GitHub Pages 技能目录](https://lightarrives.github.io/skills/catalog/v1/skills.json)。客户端缓存目录 24 小时。仅修改分类名称时，保留 `collection_version: 2` 和现有技能包版本。
 
-PR CI 只校验。main 推送或手动 Deploy Pages 才会发布。先发布 skills，再发布 [agents](https://github.com/lightarrives/agents)。不创建 Release 或标签。远端推送由仓库所有者执行。
+PR CI 执行构建校验。合并到 main 后，等待 Deploy Pages 成功，再由维护者使用本地发布工具同步到阿里云 OSS。先同步技能包、图标和示例，再更新目录。发布完成后，从上面两个公开地址核对目录内容一致。如需发布引用新技能的[数字员工](https://github.com/lightarrives/agents)，请在两个地址都通过校验后进行。
 
 维护前请阅读 [贡献指南](CONTRIBUTING.md)。保留现有 code 和 skill_uuid；修改技能内容时提升版本，修改示例时同步摘要与提示词。当前页面的样式由客户端负责，资源仓库不携带页面布局代码。

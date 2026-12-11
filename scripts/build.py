@@ -1,5 +1,5 @@
 """Validate editable resources and build a local static resource export."""
-import argparse, hashlib, io, json, pathlib, re, shutil, zipfile
+import argparse, hashlib, io, json, os, pathlib, re, shutil, zipfile
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def sha(body):return hashlib.sha256(body).hexdigest()
 def dump(path,data):
@@ -10,6 +10,17 @@ def zip_bytes(files):
         for name,body,mode in files:
             i=zipfile.ZipInfo(name,(2020,1,1,0,0,0));i.compress_type=zipfile.ZIP_DEFLATED;i.external_attr=(0o100000|mode)<<16;z.writestr(i,body)
     return output.getvalue()
+def skill_files(folder):
+    paths = []
+    for parent, directories, filenames in os.walk(folder):
+        # Example projects may have dependencies installed for local previews.
+        directories[:] = [name for name in directories if name != 'node_modules']
+        for name in directories + filenames:
+            path = pathlib.Path(parent) / name
+            if path.is_symlink():
+                raise ValueError('Symlink not allowed: ' + str(path))
+        paths.extend(pathlib.Path(parent) / name for name in filenames)
+    return sorted(paths)
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--check',action='store_true');ap.add_argument('--local',action='store_true');args=ap.parse_args()
     config=json.loads((ROOT/'resource.json').read_text());repo=config['repository']
@@ -32,8 +43,7 @@ def main():
         folder=ROOT/source
         if folder.is_symlink() or not folder.resolve().is_relative_to((ROOT/'skills').resolve()):raise ValueError('Skill source escapes skill root')
         files=[];seen=set()
-        for path in sorted(folder.rglob('*')):
-            if path.is_symlink():raise ValueError('Symlink not allowed: '+str(path))
+        for path in skill_files(folder):
             if not path.is_file():continue
             name=path.relative_to(folder).as_posix()
             if any(p in ('','.','..') for p in name.split('/')) or '\\' in name or name.lower() in seen:raise ValueError('Unsafe/duplicate path')

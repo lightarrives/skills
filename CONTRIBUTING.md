@@ -68,13 +68,13 @@ description: 从用户授权的会议记录中提取行动项，核对负责人�
 | `skill_uuid` | 新技能生成新的 UUID；发布后保持不变，数字员工通过它引用技能 |
 | `code`、`source_path` | code 全仓唯一；路径为 `skills/<category>/<skill-code>`，必须与实际目录一致 |
 | `name`、`description`、`usage_example` | 面向用户写清用途和触发示例，不宣称尚未具备的能力 |
-| `category_id` | 当前 PPT 与演示为 `1`，code 为 `presentation` |
+| `category_id` | 当前「生成 PPT」为 `1`，code 为 `presentation`；「生成官网」为 `2`，code 为 `website` |
 | `latest_version`、`latest_version_uuid` | 新技能从明确版本开始；每次技能包内容变更提升版本，并分配新的版本 UUID |
 | `source`、`kind`、`sort_order` | 沿用同类记录的字段约定；新增类型先与维护者讨论 |
 | `install_count` | 新技能填 `0`；不要人为提高已有技能的安装数 |
 | `icon_url` | 可留空；有图标时使用仓库内 `assets/skills/<文件SHA-256>/<原文件名>` |
 
-UUID 可用 `python3 -c "import uuid; print(uuid.uuid4())"` 生成。分别生成技能 UUID 和版本 UUID，不复用其他条目的值。同时在根 `README.md` 补充技能链接；当前发布范围固定为六个技能，扩展范围先与维护者确认。
+技能和版本各自使用独立的 UUID，可用 `python3 -c "import uuid; print(uuid.uuid4())"` 生成。新增技能前请先与维护者确认，并在根 `README.md` 补充技能链接。
 
 `bundle_url`、`bundle_sha256` 和导出目录总数由构建生成，不手工维护。图片摘要按文件原始字节计算，例如 `shasum -a 256 path/to/icon.png`。
 
