@@ -5,7 +5,7 @@ Required: Python 3.9+, FFmpeg/ffprobe, numpy, Pillow, Playwright + Chromium, fas
 Optional add-ons unlock extra features. Some optional models have NON-COMMERCIAL licences: fine for
 personal use, never bundled in this MIT repo - install them yourself if you want them.
 """
-import importlib, shutil, subprocess, sys
+import os, importlib, shutil, subprocess, sys
 import sys as _sys
 for _st in (_sys.stdout, _sys.stderr):  # UTF-8 output on Windows (Devanagari logs)
     if hasattr(_st, "reconfigure"):
@@ -47,10 +47,18 @@ for mod, fix in [("numpy", "pip install numpy"), ("PIL", "pip install pillow"),
                  ("playwright", "pip install playwright && python -m playwright install chromium"),
                  ("faster_whisper", "pip install faster-whisper")]:
     report(mod, has_mod(mod), fix)
+# ReadyAgent: optionally reuse an installed desktop browser via Playwright.
+def _browser_options():
+    channel = os.environ.get("READYAGENT_VIDEO_BROWSER")
+    if channel not in (None, "", "chrome", "msedge"):
+        raise ValueError("READYAGENT_VIDEO_BROWSER must be chrome or msedge")
+    return {"channel": channel} if channel else {}
+
+
 try:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        b = p.chromium.launch(); b.close()
+        b = p.chromium.launch(**_browser_options()); b.close()
     report("chromium for playwright", True)
 except Exception:
     report("chromium for playwright", False, "python -m playwright install chromium")

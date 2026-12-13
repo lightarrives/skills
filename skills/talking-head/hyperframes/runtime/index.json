@@ -1,0 +1,3169 @@
+{
+ "revision": "1ccf052187333196ec95fbfea80356e99970173c",
+ "sha256": "fcce057c62abaff349a55cdd0757b9eb2a6daaa276f1deb48a1f314550b6d709",
+ "items": {
+  "ai-answer-rank": {
+   "folder": "registry/blocks/ai-answer-rank",
+   "entry": "ai-answer-rank.html",
+   "missing": [
+    "TEMPLATE.md"
+   ]
+  },
+  "ai-chat-reveal": {
+   "folder": "registry/blocks/ai-chat-reveal",
+   "entry": "ai-chat-reveal.html",
+   "missing": [
+    "assets/hyperframes-logo-white.svg",
+    "TEMPLATE.md"
+   ]
+  },
+  "app-showcase": {
+   "folder": "registry/blocks/app-showcase",
+   "entry": "app-showcase.html",
+   "missing": []
+  },
+  "apple-money-count": {
+   "folder": "registry/blocks/apple-money-count",
+   "entry": "apple-money-count.html",
+   "missing": [
+    "assets/sfx-production.wav"
+   ]
+  },
+  "aurora": {
+   "folder": "registry/blocks/aurora",
+   "entry": "aurora.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "avatar-match-cut": {
+   "folder": "registry/blocks/avatar-match-cut",
+   "entry": "avatar-match-cut.html",
+   "missing": []
+  },
+  "bar-chart-race": {
+   "folder": "registry/blocks/bar-chart-race",
+   "entry": "bar-chart-race.html",
+   "missing": []
+  },
+  "beat-freeze-cut": {
+   "folder": "registry/blocks/beat-freeze-cut",
+   "entry": "beat-freeze-cut.html",
+   "missing": []
+  },
+  "blob": {
+   "folder": "registry/blocks/blob",
+   "entry": "blob.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "blue-sweater-intro-video": {
+   "folder": "registry/blocks/blue-sweater-intro-video",
+   "entry": "blue-sweater-intro-video.html",
+   "missing": [
+    "assets/joe-sai-avatar.png",
+    "assets/sfx/integrated-melodic-tech-mix.wav"
+   ]
+  },
+  "camcorder-hud": {
+   "folder": "registry/blocks/camcorder-hud",
+   "entry": "camcorder-hud.html",
+   "missing": []
+  },
+  "camera-dolly-zoom": {
+   "folder": "registry/blocks/camera-dolly-zoom",
+   "entry": "camera-dolly-zoom.html",
+   "missing": []
+  },
+  "canopy-part-title": {
+   "folder": "registry/blocks/canopy-part-title",
+   "entry": "canopy-part-title.html",
+   "missing": [
+    "assets/leaf-surface-color.webp",
+    "assets/leaf-surface-normal.webp",
+    "SKILL.md"
+   ]
+  },
+  "carousel-circle-1": {
+   "folder": "registry/blocks/carousel-circle-1",
+   "entry": "carousel-circle-1.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-circle-2": {
+   "folder": "registry/blocks/carousel-circle-2",
+   "entry": "carousel-circle-2.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-circle-3": {
+   "folder": "registry/blocks/carousel-circle-3",
+   "entry": "carousel-circle-3.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-circle-4": {
+   "folder": "registry/blocks/carousel-circle-4",
+   "entry": "carousel-circle-4.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-circle-5": {
+   "folder": "registry/blocks/carousel-circle-5",
+   "entry": "carousel-circle-5.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-orbit-1": {
+   "folder": "registry/blocks/carousel-orbit-1",
+   "entry": "carousel-orbit-1.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg",
+    "assets/carousel-images/pl-chb-2.jpg",
+    "assets/carousel-images/pl-chb.jpg",
+    "assets/carousel-images/pl-homework.jpg",
+    "assets/carousel-images/pl-sleeping.jpg",
+    "assets/carousel-images/pl-y2k.jpg",
+    "assets/carousel-images/track-back-together.jpg",
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+    "assets/carousel-images/track-cleaning-windows.jpg",
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+    "assets/carousel-images/track-far-east-man.jpg",
+    "assets/carousel-images/track-funky-shit.jpg"
+   ]
+  },
+  "carousel-orbit-2": {
+   "folder": "registry/blocks/carousel-orbit-2",
+   "entry": "carousel-orbit-2.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg",
+    "assets/carousel-images/pl-chb-2.jpg",
+    "assets/carousel-images/pl-chb.jpg",
+    "assets/carousel-images/pl-homework.jpg",
+    "assets/carousel-images/pl-sleeping.jpg",
+    "assets/carousel-images/pl-y2k.jpg",
+    "assets/carousel-images/track-back-together.jpg",
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+    "assets/carousel-images/track-cleaning-windows.jpg",
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+    "assets/carousel-images/track-far-east-man.jpg",
+    "assets/carousel-images/track-funky-shit.jpg"
+   ]
+  },
+  "carousel-orbit-3": {
+   "folder": "registry/blocks/carousel-orbit-3",
+   "entry": "carousel-orbit-3.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg",
+    "assets/carousel-images/pl-chb-2.jpg",
+    "assets/carousel-images/pl-chb.jpg",
+    "assets/carousel-images/pl-homework.jpg",
+    "assets/carousel-images/pl-sleeping.jpg",
+    "assets/carousel-images/pl-y2k.jpg",
+    "assets/carousel-images/track-back-together.jpg",
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+    "assets/carousel-images/track-cleaning-windows.jpg",
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+    "assets/carousel-images/track-far-east-man.jpg",
+    "assets/carousel-images/track-funky-shit.jpg"
+   ]
+  },
+  "carousel-orbit-4": {
+   "folder": "registry/blocks/carousel-orbit-4",
+   "entry": "carousel-orbit-4.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg",
+    "assets/carousel-images/pl-chb-2.jpg",
+    "assets/carousel-images/pl-chb.jpg",
+    "assets/carousel-images/pl-homework.jpg",
+    "assets/carousel-images/pl-sleeping.jpg",
+    "assets/carousel-images/pl-y2k.jpg",
+    "assets/carousel-images/track-back-together.jpg",
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+    "assets/carousel-images/track-cleaning-windows.jpg",
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+    "assets/carousel-images/track-far-east-man.jpg",
+    "assets/carousel-images/track-funky-shit.jpg"
+   ]
+  },
+  "carousel-orbit-5": {
+   "folder": "registry/blocks/carousel-orbit-5",
+   "entry": "carousel-orbit-5.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg",
+    "assets/carousel-images/pl-chb-2.jpg",
+    "assets/carousel-images/pl-chb.jpg",
+    "assets/carousel-images/pl-homework.jpg",
+    "assets/carousel-images/pl-sleeping.jpg",
+    "assets/carousel-images/pl-y2k.jpg",
+    "assets/carousel-images/track-back-together.jpg",
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+    "assets/carousel-images/track-cleaning-windows.jpg",
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+    "assets/carousel-images/track-far-east-man.jpg",
+    "assets/carousel-images/track-funky-shit.jpg"
+   ]
+  },
+  "carousel-path-1": {
+   "folder": "registry/blocks/carousel-path-1",
+   "entry": "carousel-path-1.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg",
+    "assets/carousel-images/pl-chb-2.jpg",
+    "assets/carousel-images/pl-chb.jpg",
+    "assets/carousel-images/pl-homework.jpg",
+    "assets/carousel-images/pl-sleeping.jpg",
+    "assets/carousel-images/pl-y2k.jpg",
+    "assets/carousel-images/track-back-together.jpg",
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+    "assets/carousel-images/track-cleaning-windows.jpg",
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+    "assets/carousel-images/track-far-east-man.jpg",
+    "assets/carousel-images/track-funky-shit.jpg"
+   ]
+  },
+  "carousel-path-2": {
+   "folder": "registry/blocks/carousel-path-2",
+   "entry": "carousel-path-2.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-path-3": {
+   "folder": "registry/blocks/carousel-path-3",
+   "entry": "carousel-path-3.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-path-4": {
+   "folder": "registry/blocks/carousel-path-4",
+   "entry": "carousel-path-4.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg",
+    "assets/carousel-images/pl-chb-2.jpg",
+    "assets/carousel-images/pl-chb.jpg",
+    "assets/carousel-images/pl-homework.jpg",
+    "assets/carousel-images/pl-sleeping.jpg",
+    "assets/carousel-images/pl-y2k.jpg",
+    "assets/carousel-images/track-back-together.jpg",
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+    "assets/carousel-images/track-cleaning-windows.jpg",
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+    "assets/carousel-images/track-far-east-man.jpg",
+    "assets/carousel-images/track-funky-shit.jpg"
+   ]
+  },
+  "carousel-path-5": {
+   "folder": "registry/blocks/carousel-path-5",
+   "entry": "carousel-path-5.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg",
+    "assets/carousel-images/pl-chb-2.jpg",
+    "assets/carousel-images/pl-chb.jpg",
+    "assets/carousel-images/pl-homework.jpg",
+    "assets/carousel-images/pl-sleeping.jpg",
+    "assets/carousel-images/pl-y2k.jpg",
+    "assets/carousel-images/track-back-together.jpg",
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+    "assets/carousel-images/track-cleaning-windows.jpg",
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+    "assets/carousel-images/track-far-east-man.jpg",
+    "assets/carousel-images/track-funky-shit.jpg"
+   ]
+  },
+  "carousel-text-circle-1": {
+   "folder": "registry/blocks/carousel-text-circle-1",
+   "entry": "carousel-text-circle-1.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-text-circle-2": {
+   "folder": "registry/blocks/carousel-text-circle-2",
+   "entry": "carousel-text-circle-2.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-text-circle-3": {
+   "folder": "registry/blocks/carousel-text-circle-3",
+   "entry": "carousel-text-circle-3.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-text-circle-4": {
+   "folder": "registry/blocks/carousel-text-circle-4",
+   "entry": "carousel-text-circle-4.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-text-circle-5": {
+   "folder": "registry/blocks/carousel-text-circle-5",
+   "entry": "carousel-text-circle-5.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-vision-1": {
+   "folder": "registry/blocks/carousel-vision-1",
+   "entry": "carousel-vision-1.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-vision-2": {
+   "folder": "registry/blocks/carousel-vision-2",
+   "entry": "carousel-vision-2.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-vision-3": {
+   "folder": "registry/blocks/carousel-vision-3",
+   "entry": "carousel-vision-3.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-vision-4": {
+   "folder": "registry/blocks/carousel-vision-4",
+   "entry": "carousel-vision-4.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "carousel-vision-5": {
+   "folder": "registry/blocks/carousel-vision-5",
+   "entry": "carousel-vision-5.html",
+   "missing": [
+    "assets/carousel-images/artist-bob-seger.jpg",
+    "assets/carousel-images/artist-dire-straits.jpg",
+    "assets/carousel-images/artist-faces.jpg",
+    "assets/carousel-images/artist-little-feat.jpg",
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+    "assets/carousel-images/artist-sea-level.jpg",
+    "assets/carousel-images/artist-taj-mahal.jpg",
+    "assets/carousel-images/artist-tool.jpg",
+    "assets/carousel-images/artist-van-morrison.jpg",
+    "assets/carousel-images/pl-10-songs.jpg",
+    "assets/carousel-images/pl-bangers.jpg",
+    "assets/carousel-images/pl-bhindi-bhagee.jpg"
+   ]
+  },
+  "chatgpt-exchange": {
+   "folder": "registry/blocks/chatgpt-exchange",
+   "entry": "chatgpt-exchange.html",
+   "missing": [
+    "assets/fonts/inter-latin-400-normal.woff2",
+    "assets/fonts/inter-latin-500-normal.woff2",
+    "assets/fonts/inter-latin-600-normal.woff2",
+    "assets/fonts/inter-LICENSE.txt",
+    "TEMPLATE.md"
+   ]
+  },
+  "chromatic-radial-split": {
+   "folder": "registry/blocks/chromatic-radial-split",
+   "entry": "chromatic-radial-split.html",
+   "missing": []
+  },
+  "chrome-orb": {
+   "folder": "registry/blocks/chrome-orb",
+   "entry": "chrome-orb.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "cinemagraph": {
+   "folder": "registry/blocks/cinemagraph",
+   "entry": "cinemagraph.html",
+   "missing": []
+  },
+  "cinematic-zoom": {
+   "folder": "registry/blocks/cinematic-zoom",
+   "entry": "cinematic-zoom.html",
+   "missing": []
+  },
+  "claude-exchange": {
+   "folder": "registry/blocks/claude-exchange",
+   "entry": "claude-exchange.html",
+   "missing": [
+    "assets/fonts/eb-garamond-latin-400-normal.woff2",
+    "assets/fonts/eb-garamond-latin-700-normal.woff2",
+    "assets/fonts/inter-latin-400-normal.woff2",
+    "assets/fonts/inter-latin-500-normal.woff2",
+    "assets/fonts/inter-latin-600-normal.woff2",
+    "assets/fonts/inter-LICENSE.txt",
+    "assets/fonts/eb-garamond-LICENSE.txt",
+    "TEMPLATE.md"
+   ]
+  },
+  "code-3d-extrude": {
+   "folder": "registry/blocks/code-3d-extrude",
+   "entry": "code-3d-extrude.html",
+   "missing": []
+  },
+  "code-diff": {
+   "folder": "registry/blocks/code-diff",
+   "entry": "code-diff.html",
+   "missing": []
+  },
+  "code-highlight": {
+   "folder": "registry/blocks/code-highlight",
+   "entry": "code-highlight.html",
+   "missing": []
+  },
+  "code-morph": {
+   "folder": "registry/blocks/code-morph",
+   "entry": "code-morph.html",
+   "missing": []
+  },
+  "code-particle-assemble": {
+   "folder": "registry/blocks/code-particle-assemble",
+   "entry": "code-particle-assemble.html",
+   "missing": []
+  },
+  "code-scroll": {
+   "folder": "registry/blocks/code-scroll",
+   "entry": "code-scroll.html",
+   "missing": []
+  },
+  "code-shader-dissolve": {
+   "folder": "registry/blocks/code-shader-dissolve",
+   "entry": "code-shader-dissolve.html",
+   "missing": []
+  },
+  "code-slice-hero": {
+   "folder": "registry/blocks/code-slice-hero",
+   "entry": "code-slice-hero.html",
+   "missing": [
+    "assets/Geist-Bold.ttf",
+    "assets/Geist-OFL.txt",
+    "assets/gsap-3.14.2.min.js",
+    "assets/GSAP-NOTICE.txt",
+    "SKILL.md"
+   ]
+  },
+  "code-snippet-apple-terminal-pro": {
+   "folder": "registry/blocks/code-snippet-apple-terminal-pro",
+   "entry": "code-snippet-apple-terminal-pro.html",
+   "missing": []
+  },
+  "code-snippet-dark-2026": {
+   "folder": "registry/blocks/code-snippet-dark-2026",
+   "entry": "code-snippet-dark-2026.html",
+   "missing": [
+    "background.jpeg"
+   ]
+  },
+  "code-snippet-dark-modern": {
+   "folder": "registry/blocks/code-snippet-dark-modern",
+   "entry": "code-snippet-dark-modern.html",
+   "missing": [
+    "background.jpeg"
+   ]
+  },
+  "code-typing": {
+   "folder": "registry/blocks/code-typing",
+   "entry": "code-typing.html",
+   "missing": []
+  },
+  "color-wheel": {
+   "folder": "registry/blocks/color-wheel",
+   "entry": "color-wheel.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "converge-to-mark": {
+   "folder": "registry/blocks/converge-to-mark",
+   "entry": "converge-to-mark.html",
+   "missing": []
+  },
+  "cosmic-orb": {
+   "folder": "registry/blocks/cosmic-orb",
+   "entry": "cosmic-orb.html",
+   "missing": []
+  },
+  "cross-warp-morph": {
+   "folder": "registry/blocks/cross-warp-morph",
+   "entry": "cross-warp-morph.html",
+   "missing": []
+  },
+  "cuboid-carousel": {
+   "folder": "registry/blocks/cuboid-carousel",
+   "entry": "cuboid-carousel.html",
+   "missing": [
+    "assets/Three-LICENSE.txt",
+    "assets/addons/environments/RoomEnvironment.js",
+    "assets/addons/utils/BufferGeometryUtils.js",
+    "assets/gsap-3.14.2.min.js",
+    "assets/GSAP-NOTICE.txt",
+    "assets/three.core.min.js",
+    "assets/three.module.min.js",
+    "SKILL.md"
+   ]
+  },
+  "data-chart": {
+   "folder": "registry/blocks/data-chart",
+   "entry": "data-chart.html",
+   "missing": []
+  },
+  "domain-warp-dissolve": {
+   "folder": "registry/blocks/domain-warp-dissolve",
+   "entry": "domain-warp-dissolve.html",
+   "missing": []
+  },
+  "editorial-flash-overlay": {
+   "folder": "registry/blocks/editorial-flash-overlay",
+   "entry": "editorial-flash-overlay.html",
+   "missing": []
+  },
+  "exploded-stack": {
+   "folder": "registry/blocks/exploded-stack",
+   "entry": "exploded-stack.html",
+   "missing": []
+  },
+  "extruded-logo": {
+   "folder": "registry/blocks/extruded-logo",
+   "entry": "extruded-logo.html",
+   "missing": [
+    "assets/fonts/Geist-OFL.txt"
+   ]
+  },
+  "falling-lines": {
+   "folder": "registry/blocks/falling-lines",
+   "entry": "falling-lines.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "flash-through-white": {
+   "folder": "registry/blocks/flash-through-white",
+   "entry": "flash-through-white.html",
+   "missing": []
+  },
+  "flowchart": {
+   "folder": "registry/blocks/flowchart",
+   "entry": "flowchart.html",
+   "missing": []
+  },
+  "flowchart-vertical": {
+   "folder": "registry/blocks/flowchart-vertical",
+   "entry": "flowchart-vertical.html",
+   "missing": []
+  },
+  "flowing-gradient": {
+   "folder": "registry/blocks/flowing-gradient",
+   "entry": "flowing-gradient.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "fractal-noise": {
+   "folder": "registry/blocks/fractal-noise",
+   "entry": "fractal-noise.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "freeze-frame-dressing": {
+   "folder": "registry/blocks/freeze-frame-dressing",
+   "entry": "freeze-frame-dressing.html",
+   "missing": []
+  },
+  "frost": {
+   "folder": "registry/blocks/frost",
+   "entry": "frost.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "frost-sequence-camera-orbit": {
+   "folder": "registry/blocks/frost-sequence-camera-orbit",
+   "entry": "frost-sequence-camera-orbit.html",
+   "missing": [
+    "assets/example-logo.svg",
+    "assets/fonts/Geist-Bold.ttf",
+    "assets/fonts/Geist-OFL.txt",
+    "assets/fonts/Geist-Regular.ttf",
+    "assets/fonts/Geist-SemiBold.ttf",
+    "assets/frost.js",
+    "assets/Three-LICENSE.txt",
+    "assets/ThreeMeshBVH-LICENSE.txt",
+    "assets/OpentypeJS-LICENSE.txt",
+    "assets/Clipper-LICENSE.txt",
+    "assets/gsap-3.14.2.min.js",
+    "assets/GSAP-NOTICE.txt",
+    "assets/logo.svg",
+    "assets/shards-atlas.png",
+    "assets/test-mark.svg",
+    "assets/textures/bluenoise64.png",
+    "assets/textures/ice-inclusions-generated.png",
+    "SKILL.md"
+   ]
+  },
+  "gabor-noise": {
+   "folder": "registry/blocks/gabor-noise",
+   "entry": "gabor-noise.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "gallery-tunnel": {
+   "folder": "registry/blocks/gallery-tunnel",
+   "entry": "gallery-tunnel.html",
+   "missing": []
+  },
+  "glass-hero": {
+   "folder": "registry/blocks/glass-hero",
+   "entry": "glass-hero.html",
+   "missing": []
+  },
+  "glass-shard-title": {
+   "folder": "registry/blocks/glass-shard-title",
+   "entry": "glass-shard-title.html",
+   "missing": [
+    "assets/ferndale_studio_01_1k.hdr",
+    "assets/fonts/Geist-Bold.ttf",
+    "assets/fonts/Geist-Regular.ttf",
+    "assets/fonts/Geist-SemiBold.ttf",
+    "assets/fonts/Geist-OFL.txt",
+    "assets/fonts/cormorant-garamond.woff2",
+    "assets/fonts/CormorantGaramond-OFL.txt",
+    "assets/Three-LICENSE.txt",
+    "assets/matcap-1.png",
+    "SKILL.md"
+   ]
+  },
+  "glitch": {
+   "folder": "registry/blocks/glitch",
+   "entry": "glitch.html",
+   "missing": []
+  },
+  "godrays": {
+   "folder": "registry/blocks/godrays",
+   "entry": "godrays.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "goo": {
+   "folder": "registry/blocks/goo",
+   "entry": "goo.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "gooey-split": {
+   "folder": "registry/blocks/gooey-split",
+   "entry": "gooey-split.html",
+   "missing": []
+  },
+  "gravitational-lens": {
+   "folder": "registry/blocks/gravitational-lens",
+   "entry": "gravitational-lens.html",
+   "missing": []
+  },
+  "halftone-field": {
+   "folder": "registry/blocks/halftone-field",
+   "entry": "halftone-field.html",
+   "missing": []
+  },
+  "heatmap": {
+   "folder": "registry/blocks/heatmap",
+   "entry": "heatmap.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "heygen-avatar-promo-card": {
+   "folder": "registry/blocks/heygen-avatar-promo-card",
+   "entry": "heygen-avatar-promo-card.html",
+   "missing": [
+    "assets/av_r1k1.mp4",
+    "assets/av_r1k3.mp4",
+    "assets/av_r1k4.mp4",
+    "assets/av_r2k0.mp4",
+    "assets/av_r2k2.mp4",
+    "assets/bgm.m4a",
+    "assets/heygen-logo.svg",
+    "assets/fonts/inter-latin-400-normal.woff2",
+    "assets/fonts/inter-latin-500-normal.woff2",
+    "assets/fonts/inter-latin-600-normal.woff2",
+    "assets/fonts/inter-LICENSE.txt",
+    "assets/fonts/eb-garamond-latin-400-normal.woff2",
+    "assets/fonts/eb-garamond-latin-700-normal.woff2",
+    "assets/fonts/eb-garamond-LICENSE.txt",
+    "TEMPLATE.md"
+   ]
+  },
+  "hologram": {
+   "folder": "registry/blocks/hologram",
+   "entry": "hologram.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "holographic": {
+   "folder": "registry/blocks/holographic",
+   "entry": "holographic.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "hw-frame": {
+   "folder": "registry/blocks/hw-frame",
+   "entry": "hw-frame.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-path-text": {
+   "folder": "registry/blocks/hw-path-text",
+   "entry": "hw-path-text.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-pipeline": {
+   "folder": "registry/blocks/hw-pipeline",
+   "entry": "hw-pipeline.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-scribble-transition": {
+   "folder": "registry/blocks/hw-scribble-transition",
+   "entry": "hw-scribble-transition.html",
+   "missing": []
+  },
+  "hw-text-cloud": {
+   "folder": "registry/blocks/hw-text-cloud",
+   "entry": "hw-text-cloud.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-title": {
+   "folder": "registry/blocks/hw-title",
+   "entry": "hw-title.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-write-title": {
+   "folder": "registry/blocks/hw-write-title",
+   "entry": "hw-write-title.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "instagram-follow": {
+   "folder": "registry/blocks/instagram-follow",
+   "entry": "instagram-follow.html",
+   "missing": [
+    "assets/avatar.jpg"
+   ]
+  },
+  "ios26-liquid-glass": {
+   "folder": "registry/blocks/ios26-liquid-glass",
+   "entry": "ios26-liquid-glass.html",
+   "missing": [
+    "models/iphone.glb",
+    "lib/liquid-glass.iife.js",
+    "assets/icons/weather.jpg",
+    "assets/icons/stocks.jpg",
+    "assets/icons/find-my.jpg",
+    "assets/icons/home.jpg",
+    "assets/icons/books.jpg",
+    "assets/icons/itunes-store.jpg",
+    "assets/icons/fitness.jpg",
+    "assets/icons/watch.jpg",
+    "assets/icons/contacts.jpg",
+    "assets/icons/files.jpg",
+    "assets/icons/translate.jpg",
+    "assets/icons/calendar.jpg",
+    "assets/icons/chatgpt.jpg",
+    "assets/icons/slack.jpg",
+    "assets/icons/instagram.jpg",
+    "assets/icons/x.jpg",
+    "assets/icons/proton-mail.jpg",
+    "assets/icons/gmail.jpg",
+    "assets/icons/revolut.jpg",
+    "assets/icons/photos.jpg",
+    "assets/icons/phone.jpg",
+    "assets/icons/brave.jpg",
+    "assets/icons/messages.jpg",
+    "assets/icons/whatsapp.jpg",
+    "assets/icons/notify-messages.jpg",
+    "assets/icons/music.jpg"
+   ]
+  },
+  "lens-flare": {
+   "folder": "registry/blocks/lens-flare",
+   "entry": "lens-flare.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "light-edge": {
+   "folder": "registry/blocks/light-edge",
+   "entry": "light-edge.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "light-leak": {
+   "folder": "registry/blocks/light-leak",
+   "entry": "light-leak.html",
+   "missing": []
+  },
+  "liquid-glass-notification": {
+   "folder": "registry/blocks/liquid-glass-notification",
+   "entry": "liquid-glass-notification.html",
+   "missing": [
+    "assets/hyperframes-logo-dark.svg",
+    "lib/liquid-glass.iife.js"
+   ]
+  },
+  "liquid-glass-widgets": {
+   "folder": "registry/blocks/liquid-glass-widgets",
+   "entry": "liquid-glass-widgets.html",
+   "missing": [
+    "assets/hyperframes-logo-dark.svg",
+    "lib/liquid-glass.iife.js"
+   ]
+  },
+  "liquid-metal": {
+   "folder": "registry/blocks/liquid-metal",
+   "entry": "liquid-metal.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "logo-outro": {
+   "folder": "registry/blocks/logo-outro",
+   "entry": "logo-outro.html",
+   "missing": []
+  },
+  "lottie-character-walk": {
+   "folder": "registry/blocks/lottie-character-walk",
+   "entry": "lottie-character-walk.html",
+   "missing": []
+  },
+  "lower-third-bild": {
+   "folder": "registry/blocks/lower-third-bild",
+   "entry": "lower-third-bild.html",
+   "missing": [
+    "assets/fonts/BarlowCondensed-Bold.woff2",
+    "assets/fonts/BarlowCondensed-ExtraBold.woff2"
+   ]
+  },
+  "lt-accent-underline": {
+   "folder": "registry/blocks/lt-accent-underline",
+   "entry": "lt-accent-underline.html",
+   "missing": []
+  },
+  "lt-bold-block": {
+   "folder": "registry/blocks/lt-bold-block",
+   "entry": "lt-bold-block.html",
+   "missing": []
+  },
+  "lt-clean-bar": {
+   "folder": "registry/blocks/lt-clean-bar",
+   "entry": "lt-clean-bar.html",
+   "missing": []
+  },
+  "lt-color-block": {
+   "folder": "registry/blocks/lt-color-block",
+   "entry": "lt-color-block.html",
+   "missing": []
+  },
+  "lt-dark-card": {
+   "folder": "registry/blocks/lt-dark-card",
+   "entry": "lt-dark-card.html",
+   "missing": []
+  },
+  "lt-kicker-name": {
+   "folder": "registry/blocks/lt-kicker-name",
+   "entry": "lt-kicker-name.html",
+   "missing": []
+  },
+  "lt-mask-reveal": {
+   "folder": "registry/blocks/lt-mask-reveal",
+   "entry": "lt-mask-reveal.html",
+   "missing": []
+  },
+  "lt-neon-border": {
+   "folder": "registry/blocks/lt-neon-border",
+   "entry": "lt-neon-border.html",
+   "missing": []
+  },
+  "lt-side-rule": {
+   "folder": "registry/blocks/lt-side-rule",
+   "entry": "lt-side-rule.html",
+   "missing": []
+  },
+  "lt-soft-pill": {
+   "folder": "registry/blocks/lt-soft-pill",
+   "entry": "lt-soft-pill.html",
+   "missing": []
+  },
+  "lt-stack-bars": {
+   "folder": "registry/blocks/lt-stack-bars",
+   "entry": "lt-stack-bars.html",
+   "missing": []
+  },
+  "macos-notification": {
+   "folder": "registry/blocks/macos-notification",
+   "entry": "macos-notification.html",
+   "missing": []
+  },
+  "macos-tahoe-liquid-glass": {
+   "folder": "registry/blocks/macos-tahoe-liquid-glass",
+   "entry": "macos-tahoe-liquid-glass.html",
+   "missing": [
+    "models/macbook.glb",
+    "assets/wallpapers/golden-gate-bridge-san-francisco-5k-0g.jpg",
+    "assets/icons/finder.png",
+    "assets/icons/safari.jpg",
+    "assets/icons/mail.jpg",
+    "assets/icons/calendar.jpg",
+    "assets/icons/photos.jpg",
+    "assets/icons/messages.jpg",
+    "assets/icons/toast-messages.jpg",
+    "assets/icons/music.jpg",
+    "assets/icons/brave.jpg",
+    "assets/icons/slack.jpg",
+    "assets/icons/files.jpg",
+    "assets/icons/dock-finder.png",
+    "assets/icons/dock-safari.jpg",
+    "assets/icons/dock-mail.jpg",
+    "assets/icons/dock-photos.jpg",
+    "assets/icons/dock-music.jpg"
+   ]
+  },
+  "marble": {
+   "folder": "registry/blocks/marble",
+   "entry": "marble.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "mark-to-wordmark": {
+   "folder": "registry/blocks/mark-to-wordmark",
+   "entry": "mark-to-wordmark.html",
+   "missing": []
+  },
+  "mesh-gradient": {
+   "folder": "registry/blocks/mesh-gradient",
+   "entry": "mesh-gradient.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "message-thread-reveal": {
+   "folder": "registry/blocks/message-thread-reveal",
+   "entry": "message-thread-reveal.html",
+   "missing": [
+    "assets/card-image.jpg",
+    "assets/hyperframes-logo-black.svg",
+    "TEMPLATE.md"
+   ]
+  },
+  "mk-background": {
+   "folder": "registry/blocks/mk-background",
+   "entry": "mk-background.html",
+   "missing": []
+  },
+  "mk-callout-highlight": {
+   "folder": "registry/blocks/mk-callout-highlight",
+   "entry": "mk-callout-highlight.html",
+   "missing": []
+  },
+  "mk-clone-wall-transition": {
+   "folder": "registry/blocks/mk-clone-wall-transition",
+   "entry": "mk-clone-wall-transition.html",
+   "missing": []
+  },
+  "mk-line-graph": {
+   "folder": "registry/blocks/mk-line-graph",
+   "entry": "mk-line-graph.html",
+   "missing": []
+  },
+  "mk-placeholder-grid": {
+   "folder": "registry/blocks/mk-placeholder-grid",
+   "entry": "mk-placeholder-grid.html",
+   "missing": []
+  },
+  "mk-progress-stat": {
+   "folder": "registry/blocks/mk-progress-stat",
+   "entry": "mk-progress-stat.html",
+   "missing": []
+  },
+  "mk-specs-list": {
+   "folder": "registry/blocks/mk-specs-list",
+   "entry": "mk-specs-list.html",
+   "missing": []
+  },
+  "nebula": {
+   "folder": "registry/blocks/nebula",
+   "entry": "nebula.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "news-ticker": {
+   "folder": "registry/blocks/news-ticker",
+   "entry": "news-ticker.html",
+   "missing": []
+  },
+  "north-korea-locked-down": {
+   "folder": "registry/blocks/north-korea-locked-down",
+   "entry": "north-korea-locked-down.html",
+   "missing": [
+    "assets/korea-map.png"
+   ]
+  },
+  "notes-reveal": {
+   "folder": "registry/blocks/notes-reveal",
+   "entry": "notes-reveal.html",
+   "missing": [
+    "assets/permanent-marker-400.woff2",
+    "assets/courier-prime-400.woff2",
+    "assets/courier-prime-700.woff2",
+    "assets/hyperframes-logo-black.svg",
+    "TEMPLATE.md"
+   ]
+  },
+  "notification-cascade": {
+   "folder": "registry/blocks/notification-cascade",
+   "entry": "notification-cascade.html",
+   "missing": [
+    "assets/desk-backdrop.jpg",
+    "assets/hyperframes-logo-white.svg",
+    "TEMPLATE.md"
+   ]
+  },
+  "nyc-paris-flight": {
+   "folder": "registry/blocks/nyc-paris-flight",
+   "entry": "nyc-paris-flight.html",
+   "missing": [
+    "assets/map-nyc-paris.png",
+    "assets/sfx-mix.wav"
+   ]
+  },
+  "obsidian": {
+   "folder": "registry/blocks/obsidian",
+   "entry": "obsidian.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "orbit-card": {
+   "folder": "registry/blocks/orbit-card",
+   "entry": "orbit-card.html",
+   "missing": [
+    "assets/Archivo-LICENSE.txt",
+    "assets/Three-LICENSE.txt",
+    "assets/archivo-regular.ttf",
+    "assets/archivo-semibold.ttf",
+    "assets/gsap-3.14.2.min.js",
+    "assets/GSAP-NOTICE.txt",
+    "assets/three.core.min.js",
+    "assets/three.module.min.js",
+    "SKILL.md"
+   ]
+  },
+  "organic-light-leak-overlay": {
+   "folder": "registry/blocks/organic-light-leak-overlay",
+   "entry": "organic-light-leak-overlay.html",
+   "missing": []
+  },
+  "oscilloscope-trace": {
+   "folder": "registry/blocks/oscilloscope-trace",
+   "entry": "oscilloscope-trace.html",
+   "missing": []
+  },
+  "plasma": {
+   "folder": "registry/blocks/plasma",
+   "entry": "plasma.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "plastic": {
+   "folder": "registry/blocks/plastic",
+   "entry": "plastic.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "prism": {
+   "folder": "registry/blocks/prism",
+   "entry": "prism.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "product-turntable": {
+   "folder": "registry/blocks/product-turntable",
+   "entry": "product-turntable.html",
+   "missing": []
+  },
+  "rack-focus": {
+   "folder": "registry/blocks/rack-focus",
+   "entry": "rack-focus.html",
+   "missing": []
+  },
+  "reddit-post": {
+   "folder": "registry/blocks/reddit-post",
+   "entry": "reddit-post.html",
+   "missing": []
+  },
+  "ridged-burn": {
+   "folder": "registry/blocks/ridged-burn",
+   "entry": "ridged-burn.html",
+   "missing": []
+  },
+  "ripple-waves": {
+   "folder": "registry/blocks/ripple-waves",
+   "entry": "ripple-waves.html",
+   "missing": []
+  },
+  "ripples": {
+   "folder": "registry/blocks/ripples",
+   "entry": "ripples.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "sdf-iris": {
+   "folder": "registry/blocks/sdf-iris",
+   "entry": "sdf-iris.html",
+   "missing": []
+  },
+  "share-sheet-carousel": {
+   "folder": "registry/blocks/share-sheet-carousel",
+   "entry": "share-sheet-carousel.html",
+   "missing": [
+    "assets/slide-01.jpg",
+    "assets/slide-02.jpg",
+    "assets/slide-03.jpg",
+    "assets/slide-04.jpg",
+    "assets/hyperframes-logo-black.svg",
+    "TEMPLATE.md"
+   ]
+  },
+  "sine-wave": {
+   "folder": "registry/blocks/sine-wave",
+   "entry": "sine-wave.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "slack-notification-ad": {
+   "folder": "registry/blocks/slack-notification-ad",
+   "entry": "slack-notification-ad.html",
+   "missing": [
+    "assets/img/heygen-mark.svg",
+    "assets/img/slack-mark.svg",
+    "assets/fonts/inter-latin-400-normal.woff2",
+    "assets/fonts/inter-latin-500-normal.woff2",
+    "assets/fonts/inter-latin-600-normal.woff2",
+    "assets/fonts/inter-LICENSE.txt",
+    "TEMPLATE.md"
+   ]
+  },
+  "snow": {
+   "folder": "registry/blocks/snow",
+   "entry": "snow.html",
+   "missing": []
+  },
+  "spain-map": {
+   "folder": "registry/blocks/spain-map",
+   "entry": "spain-map.html",
+   "missing": []
+  },
+  "spiral": {
+   "folder": "registry/blocks/spiral",
+   "entry": "spiral.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "spiral-galaxy": {
+   "folder": "registry/blocks/spiral-galaxy",
+   "entry": "spiral-galaxy.html",
+   "missing": []
+  },
+  "split-flap-board": {
+   "folder": "registry/blocks/split-flap-board",
+   "entry": "split-flap-board.html",
+   "missing": []
+  },
+  "spotify-card": {
+   "folder": "registry/blocks/spotify-card",
+   "entry": "spotify-card.html",
+   "missing": []
+  },
+  "starfield": {
+   "folder": "registry/blocks/starfield",
+   "entry": "starfield.html",
+   "missing": []
+  },
+  "strands": {
+   "folder": "registry/blocks/strands",
+   "entry": "strands.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "stripes": {
+   "folder": "registry/blocks/stripes",
+   "entry": "stripes.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "sun-burst": {
+   "folder": "registry/blocks/sun-burst",
+   "entry": "sun-burst.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "swirl": {
+   "folder": "registry/blocks/swirl",
+   "entry": "swirl.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "swirl-vortex": {
+   "folder": "registry/blocks/swirl-vortex",
+   "entry": "swirl-vortex.html",
+   "missing": []
+  },
+  "thermal-distortion": {
+   "folder": "registry/blocks/thermal-distortion",
+   "entry": "thermal-distortion.html",
+   "missing": []
+  },
+  "thin-film": {
+   "folder": "registry/blocks/thin-film",
+   "entry": "thin-film.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "thread-message-stack": {
+   "folder": "registry/blocks/thread-message-stack",
+   "entry": "thread-message-stack.html",
+   "missing": []
+  },
+  "tiktok-follow": {
+   "folder": "registry/blocks/tiktok-follow",
+   "entry": "tiktok-follow.html",
+   "missing": [
+    "assets/avatar.jpg"
+   ]
+  },
+  "transitions-3d": {
+   "folder": "registry/blocks/transitions-3d",
+   "entry": "transitions-3d.html",
+   "missing": []
+  },
+  "transitions-blur": {
+   "folder": "registry/blocks/transitions-blur",
+   "entry": "transitions-blur.html",
+   "missing": []
+  },
+  "transitions-cover": {
+   "folder": "registry/blocks/transitions-cover",
+   "entry": "transitions-cover.html",
+   "missing": []
+  },
+  "transitions-destruction": {
+   "folder": "registry/blocks/transitions-destruction",
+   "entry": "transitions-destruction.html",
+   "missing": []
+  },
+  "transitions-dissolve": {
+   "folder": "registry/blocks/transitions-dissolve",
+   "entry": "transitions-dissolve.html",
+   "missing": []
+  },
+  "transitions-distortion": {
+   "folder": "registry/blocks/transitions-distortion",
+   "entry": "transitions-distortion.html",
+   "missing": []
+  },
+  "transitions-grid": {
+   "folder": "registry/blocks/transitions-grid",
+   "entry": "transitions-grid.html",
+   "missing": []
+  },
+  "transitions-light": {
+   "folder": "registry/blocks/transitions-light",
+   "entry": "transitions-light.html",
+   "missing": []
+  },
+  "transitions-mechanical": {
+   "folder": "registry/blocks/transitions-mechanical",
+   "entry": "transitions-mechanical.html",
+   "missing": []
+  },
+  "transitions-other": {
+   "folder": "registry/blocks/transitions-other",
+   "entry": "transitions-other.html",
+   "missing": []
+  },
+  "transitions-push": {
+   "folder": "registry/blocks/transitions-push",
+   "entry": "transitions-push.html",
+   "missing": []
+  },
+  "transitions-radial": {
+   "folder": "registry/blocks/transitions-radial",
+   "entry": "transitions-radial.html",
+   "missing": []
+  },
+  "transitions-scale": {
+   "folder": "registry/blocks/transitions-scale",
+   "entry": "transitions-scale.html",
+   "missing": []
+  },
+  "ui-3d-reveal": {
+   "folder": "registry/blocks/ui-3d-reveal",
+   "entry": "ui-3d-reveal.html",
+   "missing": []
+  },
+  "us-map": {
+   "folder": "registry/blocks/us-map",
+   "entry": "us-map.html",
+   "missing": []
+  },
+  "us-map-bubble": {
+   "folder": "registry/blocks/us-map-bubble",
+   "entry": "us-map-bubble.html",
+   "missing": []
+  },
+  "us-map-flow": {
+   "folder": "registry/blocks/us-map-flow",
+   "entry": "us-map-flow.html",
+   "missing": []
+  },
+  "us-map-hex": {
+   "folder": "registry/blocks/us-map-hex",
+   "entry": "us-map-hex.html",
+   "missing": []
+  },
+  "vfx-anamorphic-flare": {
+   "folder": "registry/blocks/vfx-anamorphic-flare",
+   "entry": "vfx-anamorphic-flare.html",
+   "missing": []
+  },
+  "vfx-iphone-device": {
+   "folder": "registry/blocks/vfx-iphone-device",
+   "entry": "vfx-iphone-device.html",
+   "missing": [
+    "models/iphone.glb",
+    "models/macbook.glb",
+    "models/hyperframes-mobile.png",
+    "models/hyperframes-desktop.png"
+   ]
+  },
+  "vfx-liquid-background": {
+   "folder": "registry/blocks/vfx-liquid-background",
+   "entry": "vfx-liquid-background.html",
+   "missing": []
+  },
+  "vfx-liquid-glass": {
+   "folder": "registry/blocks/vfx-liquid-glass",
+   "entry": "vfx-liquid-glass.html",
+   "missing": []
+  },
+  "vfx-magnetic": {
+   "folder": "registry/blocks/vfx-magnetic",
+   "entry": "vfx-magnetic.html",
+   "missing": []
+  },
+  "vfx-portal": {
+   "folder": "registry/blocks/vfx-portal",
+   "entry": "vfx-portal.html",
+   "missing": []
+  },
+  "vfx-shatter": {
+   "folder": "registry/blocks/vfx-shatter",
+   "entry": "vfx-shatter.html",
+   "missing": []
+  },
+  "vfx-text-cursor": {
+   "folder": "registry/blocks/vfx-text-cursor",
+   "entry": "vfx-text-cursor.html",
+   "missing": []
+  },
+  "voronoi": {
+   "folder": "registry/blocks/voronoi",
+   "entry": "voronoi.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "vpn-youtube-spot": {
+   "folder": "registry/blocks/vpn-youtube-spot",
+   "entry": "vpn-youtube-spot.html",
+   "missing": [
+    "assets/vpn-sfx.wav"
+   ]
+  },
+  "water": {
+   "folder": "registry/blocks/water",
+   "entry": "water.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "waveform": {
+   "folder": "registry/blocks/waveform",
+   "entry": "waveform.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "week-in-merges": {
+   "folder": "registry/blocks/week-in-merges",
+   "entry": "week-in-merges.html",
+   "missing": []
+  },
+  "weight-wave": {
+   "folder": "registry/blocks/weight-wave",
+   "entry": "weight-wave.html",
+   "missing": [
+    "assets/fonts/Recursive-wght-slnt-latin.woff2",
+    "assets/fonts/OFL.txt"
+   ]
+  },
+  "whip-pan": {
+   "folder": "registry/blocks/whip-pan",
+   "entry": "whip-pan.html",
+   "missing": []
+  },
+  "wireframe-portal-title": {
+   "folder": "registry/blocks/wireframe-portal-title",
+   "entry": "wireframe-portal-title.html",
+   "missing": [
+    "assets/fonts/Geist-Bold.ttf",
+    "assets/fonts/Geist-Regular.ttf",
+    "assets/fonts/Geist-SemiBold.ttf",
+    "assets/fonts/Geist-OFL.txt",
+    "SKILL.md"
+   ]
+  },
+  "world-map": {
+   "folder": "registry/blocks/world-map",
+   "entry": "world-map.html",
+   "missing": []
+  },
+  "worley-noise": {
+   "folder": "registry/blocks/worley-noise",
+   "entry": "worley-noise.html",
+   "missing": [
+    "lib/shaders.iife.js",
+    "lib/shaders.THIRD-PARTY-LICENSES.txt"
+   ]
+  },
+  "x-post": {
+   "folder": "registry/blocks/x-post",
+   "entry": "x-post.html",
+   "missing": []
+  },
+  "yt-comment-card": {
+   "folder": "registry/blocks/yt-comment-card",
+   "entry": "yt-comment-card.html",
+   "missing": []
+  },
+  "yt-lcd-background": {
+   "folder": "registry/blocks/yt-lcd-background",
+   "entry": "yt-lcd-background.html",
+   "missing": []
+  },
+  "yt-logo-intro": {
+   "folder": "registry/blocks/yt-logo-intro",
+   "entry": "yt-logo-intro.html",
+   "missing": []
+  },
+  "yt-lower-third": {
+   "folder": "registry/blocks/yt-lower-third",
+   "entry": "yt-lower-third.html",
+   "missing": [
+    "assets/avatar.jpg"
+   ]
+  },
+  "yt-prism-title": {
+   "folder": "registry/blocks/yt-prism-title",
+   "entry": "yt-prism-title.html",
+   "missing": []
+  },
+  "yt-vertical-fill": {
+   "folder": "registry/blocks/yt-vertical-fill",
+   "entry": "yt-vertical-fill.html",
+   "missing": []
+  },
+  "agent-cursor": {
+   "folder": "registry/components/agent-cursor",
+   "entry": "agent-cursor.html",
+   "missing": []
+  },
+  "animated-bar-chart": {
+   "folder": "registry/components/animated-bar-chart",
+   "entry": "animated-bar-chart.html",
+   "missing": []
+  },
+  "arc-motion-path": {
+   "folder": "registry/components/arc-motion-path",
+   "entry": "arc-motion-path.html",
+   "missing": []
+  },
+  "ascii-render-pass": {
+   "folder": "registry/components/ascii-render-pass",
+   "entry": "ascii-render-pass.html",
+   "missing": []
+  },
+  "ascii-trail-reveal": {
+   "folder": "registry/components/ascii-trail-reveal",
+   "entry": "ascii-trail-reveal.html",
+   "missing": []
+  },
+  "aurora-drift": {
+   "folder": "registry/components/aurora-drift",
+   "entry": "aurora-drift.html",
+   "missing": []
+  },
+  "avatar-cloud": {
+   "folder": "registry/components/avatar-cloud",
+   "entry": "avatar-cloud.html",
+   "missing": []
+  },
+  "avatar-group-hover": {
+   "folder": "registry/components/avatar-group-hover",
+   "entry": "avatar-group-hover.html",
+   "missing": []
+  },
+  "badge-pop": {
+   "folder": "registry/components/badge-pop",
+   "entry": "badge-pop.html",
+   "missing": []
+  },
+  "beat-accent": {
+   "folder": "registry/components/beat-accent",
+   "entry": "beat-accent.html",
+   "missing": []
+  },
+  "beat-pulse-background": {
+   "folder": "registry/components/beat-pulse-background",
+   "entry": "beat-pulse-background.html",
+   "missing": []
+  },
+  "beat-timeline": {
+   "folder": "registry/components/beat-timeline",
+   "entry": "beat-timeline.html",
+   "missing": []
+  },
+  "before-after-wipe": {
+   "folder": "registry/components/before-after-wipe",
+   "entry": "before-after-wipe.html",
+   "missing": []
+  },
+  "blur-in": {
+   "folder": "registry/components/blur-in",
+   "entry": "blur-in.html",
+   "missing": []
+  },
+  "blur-out-up": {
+   "folder": "registry/components/blur-out-up",
+   "entry": "blur-out-up.html",
+   "missing": []
+  },
+  "bottom-up-letters": {
+   "folder": "registry/components/bottom-up-letters",
+   "entry": "bottom-up-letters.html",
+   "missing": []
+  },
+  "browser-device-stage": {
+   "folder": "registry/components/browser-device-stage",
+   "entry": "browser-device-stage.html",
+   "missing": []
+  },
+  "camera-rig-depth-stack": {
+   "folder": "registry/components/camera-rig-depth-stack",
+   "entry": "camera-rig-depth-stack.html",
+   "missing": []
+  },
+  "camera-scan-gate": {
+   "folder": "registry/components/camera-scan-gate",
+   "entry": "camera-scan-gate.html",
+   "missing": []
+  },
+  "camera-shake": {
+   "folder": "registry/components/camera-shake",
+   "entry": "camera-shake.html",
+   "missing": []
+  },
+  "caption-blend-difference": {
+   "folder": "registry/components/caption-blend-difference",
+   "entry": "caption-blend-difference.html",
+   "missing": []
+  },
+  "caption-camera-follow": {
+   "folder": "registry/components/caption-camera-follow",
+   "entry": "caption-camera-follow.html",
+   "missing": []
+  },
+  "caption-clip-wipe": {
+   "folder": "registry/components/caption-clip-wipe",
+   "entry": "caption-clip-wipe.html",
+   "missing": []
+  },
+  "caption-editorial-emphasis": {
+   "folder": "registry/components/caption-editorial-emphasis",
+   "entry": "caption-editorial-emphasis.html",
+   "missing": []
+  },
+  "caption-emoji-pop": {
+   "folder": "registry/components/caption-emoji-pop",
+   "entry": "caption-emoji-pop.html",
+   "missing": []
+  },
+  "caption-glitch-rgb": {
+   "folder": "registry/components/caption-glitch-rgb",
+   "entry": "caption-glitch-rgb.html",
+   "missing": []
+  },
+  "caption-gradient-fill": {
+   "folder": "registry/components/caption-gradient-fill",
+   "entry": "caption-gradient-fill.html",
+   "missing": []
+  },
+  "caption-highlight": {
+   "folder": "registry/components/caption-highlight",
+   "entry": "caption-highlight.html",
+   "missing": []
+  },
+  "caption-kinetic-slam": {
+   "folder": "registry/components/caption-kinetic-slam",
+   "entry": "caption-kinetic-slam.html",
+   "missing": []
+  },
+  "caption-matrix-decode": {
+   "folder": "registry/components/caption-matrix-decode",
+   "entry": "caption-matrix-decode.html",
+   "missing": []
+  },
+  "caption-neon-accent": {
+   "folder": "registry/components/caption-neon-accent",
+   "entry": "caption-neon-accent.html",
+   "missing": []
+  },
+  "caption-neon-glow": {
+   "folder": "registry/components/caption-neon-glow",
+   "entry": "caption-neon-glow.html",
+   "missing": []
+  },
+  "caption-parallax-layers": {
+   "folder": "registry/components/caption-parallax-layers",
+   "entry": "caption-parallax-layers.html",
+   "missing": []
+  },
+  "caption-particle-burst": {
+   "folder": "registry/components/caption-particle-burst",
+   "entry": "caption-particle-burst.html",
+   "missing": []
+  },
+  "caption-pill-karaoke": {
+   "folder": "registry/components/caption-pill-karaoke",
+   "entry": "caption-pill-karaoke.html",
+   "missing": []
+  },
+  "caption-texture": {
+   "folder": "registry/components/caption-texture",
+   "entry": "caption-texture.html",
+   "missing": [
+    "lava.png",
+    "marble-012.png",
+    "metal-046-b.png",
+    "wood-066.png",
+    "concrete-042-a.png",
+    "rock-058.png"
+   ]
+  },
+  "caption-weight-shift": {
+   "folder": "registry/components/caption-weight-shift",
+   "entry": "caption-weight-shift.html",
+   "missing": []
+  },
+  "card-resize": {
+   "folder": "registry/components/card-resize",
+   "entry": "card-resize.html",
+   "missing": []
+  },
+  "caret-swap": {
+   "folder": "registry/components/caret-swap",
+   "entry": "caret-swap.html",
+   "missing": [
+    "Geist-Latin.woff2",
+    "Geist-OFL.txt"
+   ]
+  },
+  "char-slam-explode": {
+   "folder": "registry/components/char-slam-explode",
+   "entry": "char-slam-explode.html",
+   "missing": []
+  },
+  "chart-story": {
+   "folder": "registry/components/chart-story",
+   "entry": "chart-story.html",
+   "missing": []
+  },
+  "chat-message": {
+   "folder": "registry/components/chat-message",
+   "entry": "chat-message.html",
+   "missing": []
+  },
+  "chat-thread": {
+   "folder": "registry/components/chat-thread",
+   "entry": "chat-thread.html",
+   "missing": []
+  },
+  "chromatic-aberration-wipe": {
+   "folder": "registry/components/chromatic-aberration-wipe",
+   "entry": "chromatic-aberration-wipe.html",
+   "missing": []
+  },
+  "code-terminal-run": {
+   "folder": "registry/components/code-terminal-run",
+   "entry": "code-terminal-run.html",
+   "missing": []
+  },
+  "colorama-wipe": {
+   "folder": "registry/components/colorama-wipe",
+   "entry": "colorama-wipe.html",
+   "missing": []
+  },
+  "comparison-split": {
+   "folder": "registry/components/comparison-split",
+   "entry": "comparison-split.html",
+   "missing": []
+  },
+  "confetti": {
+   "folder": "registry/components/confetti",
+   "entry": "confetti.html",
+   "missing": []
+  },
+  "conic-progress-ring": {
+   "folder": "registry/components/conic-progress-ring",
+   "entry": "conic-progress-ring.html",
+   "missing": []
+  },
+  "constellation-hub": {
+   "folder": "registry/components/constellation-hub",
+   "entry": "constellation-hub.html",
+   "missing": []
+  },
+  "count-up": {
+   "folder": "registry/components/count-up",
+   "entry": "count-up.html",
+   "missing": []
+  },
+  "cta-close": {
+   "folder": "registry/components/cta-close",
+   "entry": "cta-close.html",
+   "missing": []
+  },
+  "cta-lockup": {
+   "folder": "registry/components/cta-lockup",
+   "entry": "cta-lockup.html",
+   "missing": []
+  },
+  "cursor-annotate": {
+   "folder": "registry/components/cursor-annotate",
+   "entry": "cursor-annotate.html",
+   "missing": []
+  },
+  "cursor-context-menu": {
+   "folder": "registry/components/cursor-context-menu",
+   "entry": "cursor-context-menu.html",
+   "missing": []
+  },
+  "cursor-drag-drop": {
+   "folder": "registry/components/cursor-drag-drop",
+   "entry": "cursor-drag-drop.html",
+   "missing": []
+  },
+  "cursor-glyph-trail": {
+   "folder": "registry/components/cursor-glyph-trail",
+   "entry": "cursor-glyph-trail.html",
+   "missing": []
+  },
+  "cursor-marquee-select": {
+   "folder": "registry/components/cursor-marquee-select",
+   "entry": "cursor-marquee-select.html",
+   "missing": []
+  },
+  "cursor-text-select": {
+   "folder": "registry/components/cursor-text-select",
+   "entry": "cursor-text-select.html",
+   "missing": []
+  },
+  "cursor-zoom-follow": {
+   "folder": "registry/components/cursor-zoom-follow",
+   "entry": "cursor-zoom-follow.html",
+   "missing": []
+  },
+  "curtain-reveal": {
+   "folder": "registry/components/curtain-reveal",
+   "entry": "curtain-reveal.html",
+   "missing": []
+  },
+  "cut-the-curve": {
+   "folder": "registry/components/cut-the-curve",
+   "entry": "cut-the-curve.html",
+   "missing": []
+  },
+  "dart-cursor": {
+   "folder": "registry/components/dart-cursor",
+   "entry": "dart-cursor.html",
+   "missing": []
+  },
+  "decline-chart": {
+   "folder": "registry/components/decline-chart",
+   "entry": "decline-chart.html",
+   "missing": []
+  },
+  "device-frame-stage": {
+   "folder": "registry/components/device-frame-stage",
+   "entry": "device-frame-stage.html",
+   "missing": []
+  },
+  "directional-wipe": {
+   "folder": "registry/components/directional-wipe",
+   "entry": "directional-wipe.html",
+   "missing": []
+  },
+  "drift-hold": {
+   "folder": "registry/components/drift-hold",
+   "entry": "drift-hold.html",
+   "missing": []
+  },
+  "dynamic-grid": {
+   "folder": "registry/components/dynamic-grid",
+   "entry": "dynamic-grid.html",
+   "missing": []
+  },
+  "echo-smear": {
+   "folder": "registry/components/echo-smear",
+   "entry": "echo-smear.html",
+   "missing": []
+  },
+  "echo-trail": {
+   "folder": "registry/components/echo-trail",
+   "entry": "echo-trail.html",
+   "missing": []
+  },
+  "extended-keyframe": {
+   "folder": "registry/components/extended-keyframe",
+   "entry": "extended-keyframe.html",
+   "missing": []
+  },
+  "facet-morph": {
+   "folder": "registry/components/facet-morph",
+   "entry": "facet-morph.html",
+   "missing": []
+  },
+  "fade-through": {
+   "folder": "registry/components/fade-through",
+   "entry": "fade-through.html",
+   "missing": []
+  },
+  "filmed-screen": {
+   "folder": "registry/components/filmed-screen",
+   "entry": "filmed-screen.html",
+   "missing": []
+  },
+  "focus-blur-resolve": {
+   "folder": "registry/components/focus-blur-resolve",
+   "entry": "focus-blur-resolve.html",
+   "missing": []
+  },
+  "focus-rack": {
+   "folder": "registry/components/focus-rack",
+   "entry": "focus-rack.html",
+   "missing": []
+  },
+  "focus-swap": {
+   "folder": "registry/components/focus-swap",
+   "entry": "focus-swap.html",
+   "missing": []
+  },
+  "gesture-tap": {
+   "folder": "registry/components/gesture-tap",
+   "entry": "gesture-tap.html",
+   "missing": []
+  },
+  "gloss-sweep": {
+   "folder": "registry/components/gloss-sweep",
+   "entry": "gloss-sweep.html",
+   "missing": []
+  },
+  "grade-split-reveal": {
+   "folder": "registry/components/grade-split-reveal",
+   "entry": "grade-split-reveal.html",
+   "missing": []
+  },
+  "grain-field": {
+   "folder": "registry/components/grain-field",
+   "entry": "grain-field.html",
+   "missing": []
+  },
+  "grain-overlay": {
+   "folder": "registry/components/grain-overlay",
+   "entry": "grain-overlay.html",
+   "missing": []
+  },
+  "grid-card-assemble": {
+   "folder": "registry/components/grid-card-assemble",
+   "entry": "grid-card-assemble.html",
+   "missing": []
+  },
+  "grid-pixelate-wipe": {
+   "folder": "registry/components/grid-pixelate-wipe",
+   "entry": "grid-pixelate-wipe.html",
+   "missing": []
+  },
+  "halftone-dissolve": {
+   "folder": "registry/components/halftone-dissolve",
+   "entry": "halftone-dissolve.html",
+   "missing": []
+  },
+  "headline-slam": {
+   "folder": "registry/components/headline-slam",
+   "entry": "headline-slam.html",
+   "missing": []
+  },
+  "hw-arrow": {
+   "folder": "registry/components/hw-arrow",
+   "entry": "hw-arrow.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-boil": {
+   "folder": "registry/components/hw-boil",
+   "entry": "hw-boil.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-box-label": {
+   "folder": "registry/components/hw-box-label",
+   "entry": "hw-box-label.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-callout-circle": {
+   "folder": "registry/components/hw-callout-circle",
+   "entry": "hw-callout-circle.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "hw-underline": {
+   "folder": "registry/components/hw-underline",
+   "entry": "hw-underline.html",
+   "missing": [
+    "assets/fonts/Caveat-700-latin.woff2"
+   ]
+  },
+  "icon-morph-beat": {
+   "folder": "registry/components/icon-morph-beat",
+   "entry": "icon-morph-beat.html",
+   "missing": []
+  },
+  "icon-swap": {
+   "folder": "registry/components/icon-swap",
+   "entry": "icon-swap.html",
+   "missing": []
+  },
+  "ink-bleed-reveal": {
+   "folder": "registry/components/ink-bleed-reveal",
+   "entry": "ink-bleed-reveal.html",
+   "missing": []
+  },
+  "inline-highlight": {
+   "folder": "registry/components/inline-highlight",
+   "entry": "inline-highlight.html",
+   "missing": []
+  },
+  "input-feedback": {
+   "folder": "registry/components/input-feedback",
+   "entry": "input-feedback.html",
+   "missing": []
+  },
+  "iris-reveal": {
+   "folder": "registry/components/iris-reveal",
+   "entry": "iris-reveal.html",
+   "missing": []
+  },
+  "keyframe-scrub-stack": {
+   "folder": "registry/components/keyframe-scrub-stack",
+   "entry": "keyframe-scrub-stack.html",
+   "missing": []
+  },
+  "kinetic-center-build": {
+   "folder": "registry/components/kinetic-center-build",
+   "entry": "kinetic-center-build.html",
+   "missing": []
+  },
+  "kinetic-type-swap": {
+   "folder": "registry/components/kinetic-type-swap",
+   "entry": "kinetic-type-swap.html",
+   "missing": []
+  },
+  "light-sweep-pass": {
+   "folder": "registry/components/light-sweep-pass",
+   "entry": "light-sweep-pass.html",
+   "missing": []
+  },
+  "line-by-line-slide": {
+   "folder": "registry/components/line-by-line-slide",
+   "entry": "line-by-line-slide.html",
+   "missing": []
+  },
+  "line-swap": {
+   "folder": "registry/components/line-swap",
+   "entry": "line-swap.html",
+   "missing": []
+  },
+  "locked-nucleus-orbit": {
+   "folder": "registry/components/locked-nucleus-orbit",
+   "entry": "locked-nucleus-orbit.html",
+   "missing": []
+  },
+  "logo-brand-close": {
+   "folder": "registry/components/logo-brand-close",
+   "entry": "logo-brand-close.html",
+   "missing": []
+  },
+  "logo-sting": {
+   "folder": "registry/components/logo-sting",
+   "entry": "logo-sting.html",
+   "missing": []
+  },
+  "logo-wall": {
+   "folder": "registry/components/logo-wall",
+   "entry": "logo-wall.html",
+   "missing": []
+  },
+  "magnetic-cursor": {
+   "folder": "registry/components/magnetic-cursor",
+   "entry": "magnetic-cursor.html",
+   "missing": []
+  },
+  "marker-checklist-card": {
+   "folder": "registry/components/marker-checklist-card",
+   "entry": "marker-checklist-card.html",
+   "missing": [
+    "assets/fonts/permanent-marker-400.woff2",
+    "assets/fonts/courier-prime-700.woff2"
+   ]
+  },
+  "marker-highlight": {
+   "folder": "registry/components/marker-highlight",
+   "entry": "marker-highlight.html",
+   "missing": []
+  },
+  "match-cut": {
+   "folder": "registry/components/match-cut",
+   "entry": "match-cut.html",
+   "missing": []
+  },
+  "matrix-decode": {
+   "folder": "registry/components/matrix-decode",
+   "entry": "matrix-decode.html",
+   "missing": []
+  },
+  "menu-morph": {
+   "folder": "registry/components/menu-morph",
+   "entry": "menu-morph.html",
+   "missing": []
+  },
+  "mesh-gradient-bg": {
+   "folder": "registry/components/mesh-gradient-bg",
+   "entry": "mesh-gradient-bg.html",
+   "missing": []
+  },
+  "micro-transitions": {
+   "folder": "registry/components/micro-transitions",
+   "entry": "micro-transitions.html",
+   "missing": []
+  },
+  "mk-emphasis-type": {
+   "folder": "registry/components/mk-emphasis-type",
+   "entry": "mk-emphasis-type.html",
+   "missing": []
+  },
+  "mk-usage-arc": {
+   "folder": "registry/components/mk-usage-arc",
+   "entry": "mk-usage-arc.html",
+   "missing": []
+  },
+  "modal-morph": {
+   "folder": "registry/components/modal-morph",
+   "entry": "modal-morph.html",
+   "missing": []
+  },
+  "morph-swap": {
+   "folder": "registry/components/morph-swap",
+   "entry": "morph-swap.html",
+   "missing": []
+  },
+  "morph-text": {
+   "folder": "registry/components/morph-text",
+   "entry": "morph-text.html",
+   "missing": []
+  },
+  "motion-blur": {
+   "folder": "registry/components/motion-blur",
+   "entry": "motion-blur.html",
+   "missing": []
+  },
+  "multi-device-splay": {
+   "folder": "registry/components/multi-device-splay",
+   "entry": "multi-device-splay.html",
+   "missing": []
+  },
+  "multiplayer-cursors": {
+   "folder": "registry/components/multiplayer-cursors",
+   "entry": "multiplayer-cursors.html",
+   "missing": []
+  },
+  "native-notification-pop": {
+   "folder": "registry/components/native-notification-pop",
+   "entry": "native-notification-pop.html",
+   "missing": []
+  },
+  "notes-typing": {
+   "folder": "registry/components/notes-typing",
+   "entry": "notes-typing.html",
+   "missing": []
+  },
+  "notification-pileup": {
+   "folder": "registry/components/notification-pileup",
+   "entry": "notification-pileup.html",
+   "missing": []
+  },
+  "notification-stack": {
+   "folder": "registry/components/notification-stack",
+   "entry": "notification-stack.html",
+   "missing": []
+  },
+  "number-pop-in": {
+   "folder": "registry/components/number-pop-in",
+   "entry": "number-pop-in.html",
+   "missing": []
+  },
+  "number-wheel": {
+   "folder": "registry/components/number-wheel",
+   "entry": "number-wheel.html",
+   "missing": []
+  },
+  "offset-path-traveler": {
+   "folder": "registry/components/offset-path-traveler",
+   "entry": "offset-path-traveler.html",
+   "missing": []
+  },
+  "onboarding-stepper-flow": {
+   "folder": "registry/components/onboarding-stepper-flow",
+   "entry": "onboarding-stepper-flow.html",
+   "missing": []
+  },
+  "ordered-dither-pass": {
+   "folder": "registry/components/ordered-dither-pass",
+   "entry": "ordered-dither-pass.html",
+   "missing": []
+  },
+  "outline-draw": {
+   "folder": "registry/components/outline-draw",
+   "entry": "outline-draw.html",
+   "missing": []
+  },
+  "oversized-cursor": {
+   "folder": "registry/components/oversized-cursor",
+   "entry": "oversized-cursor.html",
+   "missing": []
+  },
+  "overwhelm-surround": {
+   "folder": "registry/components/overwhelm-surround",
+   "entry": "overwhelm-surround.html",
+   "missing": []
+  },
+  "page-slide": {
+   "folder": "registry/components/page-slide",
+   "entry": "page-slide.html",
+   "missing": []
+  },
+  "pan-stations": {
+   "folder": "registry/components/pan-stations",
+   "entry": "pan-stations.html",
+   "missing": []
+  },
+  "panel-reveal": {
+   "folder": "registry/components/panel-reveal",
+   "entry": "panel-reveal.html",
+   "missing": []
+  },
+  "paper-collage-reveal": {
+   "folder": "registry/components/paper-collage-reveal",
+   "entry": "paper-collage-reveal.html",
+   "missing": []
+  },
+  "parallax-device-dive": {
+   "folder": "registry/components/parallax-device-dive",
+   "entry": "parallax-device-dive.html",
+   "missing": []
+  },
+  "parallax-unzoom": {
+   "folder": "registry/components/parallax-unzoom",
+   "entry": "parallax-unzoom.html",
+   "missing": []
+  },
+  "parallax-zoom": {
+   "folder": "registry/components/parallax-zoom",
+   "entry": "parallax-zoom.html",
+   "missing": []
+  },
+  "particle-image-reveal": {
+   "folder": "registry/components/particle-image-reveal",
+   "entry": "particle-image-reveal.html",
+   "missing": []
+  },
+  "particle-text-dissolve": {
+   "folder": "registry/components/particle-text-dissolve",
+   "entry": "particle-text-dissolve.html",
+   "missing": []
+  },
+  "pendulum-swing": {
+   "folder": "registry/components/pendulum-swing",
+   "entry": "pendulum-swing.html",
+   "missing": []
+  },
+  "per-word-crossfade": {
+   "folder": "registry/components/per-word-crossfade",
+   "entry": "per-word-crossfade.html",
+   "missing": []
+  },
+  "per-word-rise": {
+   "folder": "registry/components/per-word-rise",
+   "entry": "per-word-rise.html",
+   "missing": []
+  },
+  "perspective-marquee": {
+   "folder": "registry/components/perspective-marquee",
+   "entry": "perspective-marquee.html",
+   "missing": []
+  },
+  "physical-exit": {
+   "folder": "registry/components/physical-exit",
+   "entry": "physical-exit.html",
+   "missing": []
+  },
+  "press-ripple": {
+   "folder": "registry/components/press-ripple",
+   "entry": "press-ripple.html",
+   "missing": []
+  },
+  "pull-back-reveal": {
+   "folder": "registry/components/pull-back-reveal",
+   "entry": "pull-back-reveal.html",
+   "missing": []
+  },
+  "pull-to-refresh": {
+   "folder": "registry/components/pull-to-refresh",
+   "entry": "pull-to-refresh.html",
+   "missing": []
+  },
+  "push-in": {
+   "folder": "registry/components/push-in",
+   "entry": "push-in.html",
+   "missing": []
+  },
+  "radial-surround": {
+   "folder": "registry/components/radial-surround",
+   "entry": "radial-surround.html",
+   "missing": []
+  },
+  "rgb-glitch-text": {
+   "folder": "registry/components/rgb-glitch-text",
+   "entry": "rgb-glitch-text.html",
+   "missing": []
+  },
+  "rubber-band-bumper": {
+   "folder": "registry/components/rubber-band-bumper",
+   "entry": "rubber-band-bumper.html",
+   "missing": []
+  },
+  "scan-band": {
+   "folder": "registry/components/scan-band",
+   "entry": "scan-band.html",
+   "missing": []
+  },
+  "scramble-reveal": {
+   "folder": "registry/components/scramble-reveal",
+   "entry": "scramble-reveal.html",
+   "missing": []
+  },
+  "screen-flow-carousel": {
+   "folder": "registry/components/screen-flow-carousel",
+   "entry": "screen-flow-carousel.html",
+   "missing": []
+  },
+  "scroll-camera-story": {
+   "folder": "registry/components/scroll-camera-story",
+   "entry": "scroll-camera-story.html",
+   "missing": []
+  },
+  "scroll-feed": {
+   "folder": "registry/components/scroll-feed",
+   "entry": "scroll-feed.html",
+   "missing": []
+  },
+  "segmentation-flood": {
+   "folder": "registry/components/segmentation-flood",
+   "entry": "segmentation-flood.html",
+   "missing": []
+  },
+  "separator": {
+   "folder": "registry/components/separator",
+   "entry": "separator.html",
+   "missing": []
+  },
+  "settings-toggle-flow": {
+   "folder": "registry/components/settings-toggle-flow",
+   "entry": "settings-toggle-flow.html",
+   "missing": []
+  },
+  "shared-axis-y": {
+   "folder": "registry/components/shared-axis-y",
+   "entry": "shared-axis-y.html",
+   "missing": []
+  },
+  "shared-axis-z": {
+   "folder": "registry/components/shared-axis-z",
+   "entry": "shared-axis-z.html",
+   "missing": []
+  },
+  "sheet-spring-up": {
+   "folder": "registry/components/sheet-spring-up",
+   "entry": "sheet-spring-up.html",
+   "missing": []
+  },
+  "shimmer-sweep": {
+   "folder": "registry/components/shimmer-sweep",
+   "entry": "shimmer-sweep.html",
+   "missing": []
+  },
+  "shutter-slam": {
+   "folder": "registry/components/shutter-slam",
+   "entry": "shutter-slam.html",
+   "missing": []
+  },
+  "signup-flow": {
+   "folder": "registry/components/signup-flow",
+   "entry": "signup-flow.html",
+   "missing": []
+  },
+  "skeleton-reveal": {
+   "folder": "registry/components/skeleton-reveal",
+   "entry": "skeleton-reveal.html",
+   "missing": []
+  },
+  "slit-scan-reveal": {
+   "folder": "registry/components/slit-scan-reveal",
+   "entry": "slit-scan-reveal.html",
+   "missing": []
+  },
+  "slot-machine-roll": {
+   "folder": "registry/components/slot-machine-roll",
+   "entry": "slot-machine-roll.html",
+   "missing": []
+  },
+  "social-proof-card": {
+   "folder": "registry/components/social-proof-card",
+   "entry": "social-proof-card.html",
+   "missing": []
+  },
+  "soft-blob-touch": {
+   "folder": "registry/components/soft-blob-touch",
+   "entry": "soft-blob-touch.html",
+   "missing": []
+  },
+  "soft-blur-in": {
+   "folder": "registry/components/soft-blur-in",
+   "entry": "soft-blur-in.html",
+   "missing": []
+  },
+  "split-tilt-cards": {
+   "folder": "registry/components/split-tilt-cards",
+   "entry": "split-tilt-cards.html",
+   "missing": []
+  },
+  "spotlight-card": {
+   "folder": "registry/components/spotlight-card",
+   "entry": "spotlight-card.html",
+   "missing": []
+  },
+  "spring-pop": {
+   "folder": "registry/components/spring-pop",
+   "entry": "spring-pop.html",
+   "missing": []
+  },
+  "spring-stack-shuffle": {
+   "folder": "registry/components/spring-stack-shuffle",
+   "entry": "spring-stack-shuffle.html",
+   "missing": []
+  },
+  "stagger-cascade": {
+   "folder": "registry/components/stagger-cascade",
+   "entry": "stagger-cascade.html",
+   "missing": []
+  },
+  "stagger-lattice": {
+   "folder": "registry/components/stagger-lattice",
+   "entry": "stagger-lattice.html",
+   "missing": []
+  },
+  "staggered-fade-up": {
+   "folder": "registry/components/staggered-fade-up",
+   "entry": "staggered-fade-up.html",
+   "missing": []
+  },
+  "star-rating-fill": {
+   "folder": "registry/components/star-rating-fill",
+   "entry": "star-rating-fill.html",
+   "missing": []
+  },
+  "state-chip-rail": {
+   "folder": "registry/components/state-chip-rail",
+   "entry": "state-chip-rail.html",
+   "missing": []
+  },
+  "sticky-mock-swap": {
+   "folder": "registry/components/sticky-mock-swap",
+   "entry": "sticky-mock-swap.html",
+   "missing": []
+  },
+  "stitched-text-draw": {
+   "folder": "registry/components/stitched-text-draw",
+   "entry": "stitched-text-draw.html",
+   "missing": []
+  },
+  "stop-motion-cadence": {
+   "folder": "registry/components/stop-motion-cadence",
+   "entry": "stop-motion-cadence.html",
+   "missing": []
+  },
+  "store-badge-lockup": {
+   "folder": "registry/components/store-badge-lockup",
+   "entry": "store-badge-lockup.html",
+   "missing": []
+  },
+  "streaming-text": {
+   "folder": "registry/components/streaming-text",
+   "entry": "streaming-text.html",
+   "missing": []
+  },
+  "strikethrough-replace": {
+   "folder": "registry/components/strikethrough-replace",
+   "entry": "strikethrough-replace.html",
+   "missing": []
+  },
+  "success-check": {
+   "folder": "registry/components/success-check",
+   "entry": "success-check.html",
+   "missing": []
+  },
+  "svg-line-draw-loader": {
+   "folder": "registry/components/svg-line-draw-loader",
+   "entry": "svg-line-draw-loader.html",
+   "missing": []
+  },
+  "svg-mask-reveal": {
+   "folder": "registry/components/svg-mask-reveal",
+   "entry": "svg-mask-reveal.html",
+   "missing": []
+  },
+  "svg-stroke-trace": {
+   "folder": "registry/components/svg-stroke-trace",
+   "entry": "svg-stroke-trace.html",
+   "missing": []
+  },
+  "swipe-rail": {
+   "folder": "registry/components/swipe-rail",
+   "entry": "swipe-rail.html",
+   "missing": []
+  },
+  "tabs-slide-indicator": {
+   "folder": "registry/components/tabs-slide-indicator",
+   "entry": "tabs-slide-indicator.html",
+   "missing": []
+  },
+  "telemetry-hud": {
+   "folder": "registry/components/telemetry-hud",
+   "entry": "telemetry-hud.html",
+   "missing": []
+  },
+  "terminal-simulator": {
+   "folder": "registry/components/terminal-simulator",
+   "entry": "terminal-simulator.html",
+   "missing": []
+  },
+  "testimonial-card": {
+   "folder": "registry/components/testimonial-card",
+   "entry": "testimonial-card.html",
+   "missing": []
+  },
+  "testimonial-proof-card": {
+   "folder": "registry/components/testimonial-proof-card",
+   "entry": "testimonial-proof-card.html",
+   "missing": []
+  },
+  "text-match-cut": {
+   "folder": "registry/components/text-match-cut",
+   "entry": "text-match-cut.html",
+   "missing": []
+  },
+  "text-shimmer": {
+   "folder": "registry/components/text-shimmer",
+   "entry": "text-shimmer.html",
+   "missing": []
+  },
+  "text-stagger": {
+   "folder": "registry/components/text-stagger",
+   "entry": "text-stagger.html",
+   "missing": []
+  },
+  "text-state-swap": {
+   "folder": "registry/components/text-state-swap",
+   "entry": "text-state-swap.html",
+   "missing": []
+  },
+  "texture-mask-text": {
+   "folder": "registry/components/texture-mask-text",
+   "entry": "texture-mask-text.html",
+   "missing": [
+    "masks/lava.png",
+    "masks/rock.png",
+    "masks/concrete.png",
+    "masks/brick.png",
+    "masks/wood.png",
+    "masks/onyx.png",
+    "masks/carpet.png",
+    "masks/metal.png",
+    "masks/snow.png",
+    "masks/bricks-104.png",
+    "masks/ground-103.png",
+    "masks/grass-005.png",
+    "masks/rock-063.png",
+    "masks/wood-094.png",
+    "masks/road-012-a.png",
+    "masks/wood-092.png",
+    "masks/metal-049-a.png",
+    "masks/wood-floor-051.png",
+    "masks/paving-stones-150.png",
+    "masks/road-008-a.png",
+    "masks/road-007.png",
+    "masks/metal-055-a.png",
+    "masks/concrete-034.png",
+    "masks/grass-001.png",
+    "masks/wood-051.png",
+    "masks/asphalt-031.png",
+    "masks/wood-floor-064.png",
+    "masks/concrete-047-a.png",
+    "masks/metal-046-b.png",
+    "masks/grass-004.png",
+    "masks/marble-012.png",
+    "masks/ground-037.png",
+    "masks/tiles-138.png",
+    "masks/wood-066.png",
+    "masks/concrete-046.png",
+    "masks/wood-049.png",
+    "masks/road-013-a.png",
+    "masks/plaster-001.png",
+    "masks/snow-015.png",
+    "masks/road-012-b.png",
+    "masks/concrete-042-a.png",
+    "masks/bricks-102.png",
+    "masks/rock-058.png",
+    "masks/wood-floor-070.png",
+    "masks/bricks-101.png",
+    "masks/travertine-009.png",
+    "masks/ground-054.png",
+    "masks/wood-058.png",
+    "masks/ground-104.png",
+    "masks/painted-plaster-017.png",
+    "masks/paving-stones-138.png",
+    "masks/ground-068.png",
+    "masks/bricks-075-a.png",
+    "masks/ground-080.png",
+    "masks/road-009-c.png",
+    "masks/bark-014.png",
+    "masks/marble-016.png",
+    "masks/fabric-083.png",
+    "masks/metal-061-b.png",
+    "masks/metal-048-a.png",
+    "masks/metal-032.png",
+    "masks/metal-041-a.png",
+    "masks/metal-038.png",
+    "masks/diamond-plate-009.png",
+    "masks/leather-037.png",
+    "masks/fabric-080.png"
+   ]
+  },
+  "three-orbiting-cards": {
+   "folder": "registry/components/three-orbiting-cards",
+   "entry": "three-orbiting-cards.html",
+   "missing": []
+  },
+  "ticker-takeover": {
+   "folder": "registry/components/ticker-takeover",
+   "entry": "ticker-takeover.html",
+   "missing": []
+  },
+  "tilt-card": {
+   "folder": "registry/components/tilt-card",
+   "entry": "tilt-card.html",
+   "missing": []
+  },
+  "titlecard-calm": {
+   "folder": "registry/components/titlecard-calm",
+   "entry": "titlecard-calm.html",
+   "missing": []
+  },
+  "titlecard-lockup": {
+   "folder": "registry/components/titlecard-lockup",
+   "entry": "titlecard-lockup.html",
+   "missing": []
+  },
+  "toggle-flip": {
+   "folder": "registry/components/toggle-flip",
+   "entry": "toggle-flip.html",
+   "missing": []
+  },
+  "top-down-letters": {
+   "folder": "registry/components/top-down-letters",
+   "entry": "top-down-letters.html",
+   "missing": []
+  },
+  "torn-paper-rip": {
+   "folder": "registry/components/torn-paper-rip",
+   "entry": "torn-paper-rip.html",
+   "missing": []
+  },
+  "touch-indicator": {
+   "folder": "registry/components/touch-indicator",
+   "entry": "touch-indicator.html",
+   "missing": []
+  },
+  "tracing-beam": {
+   "folder": "registry/components/tracing-beam",
+   "entry": "tracing-beam.html",
+   "missing": []
+  },
+  "tracking-in": {
+   "folder": "registry/components/tracking-in",
+   "entry": "tracking-in.html",
+   "missing": []
+  },
+  "trust-strip": {
+   "folder": "registry/components/trust-strip",
+   "entry": "trust-strip.html",
+   "missing": []
+  },
+  "type-match-cut": {
+   "folder": "registry/components/type-match-cut",
+   "entry": "type-match-cut.html",
+   "missing": []
+  },
+  "typed-prompt": {
+   "folder": "registry/components/typed-prompt",
+   "entry": "typed-prompt.html",
+   "missing": []
+  },
+  "typewriter": {
+   "folder": "registry/components/typewriter",
+   "entry": "typewriter.html",
+   "missing": []
+  },
+  "typing-indicator": {
+   "folder": "registry/components/typing-indicator",
+   "entry": "typing-indicator.html",
+   "missing": []
+  },
+  "ui-focus-zoom": {
+   "folder": "registry/components/ui-focus-zoom",
+   "entry": "ui-focus-zoom.html",
+   "missing": []
+  },
+  "variable-axis-type": {
+   "folder": "registry/components/variable-axis-type",
+   "entry": "variable-axis-type.html",
+   "missing": []
+  },
+  "variable-font-flex": {
+   "folder": "registry/components/variable-font-flex",
+   "entry": "variable-font-flex.html",
+   "missing": []
+  },
+  "vector-editor-rig": {
+   "folder": "registry/components/vector-editor-rig",
+   "entry": "vector-editor-rig.html",
+   "missing": []
+  },
+  "velocity-throw-snap": {
+   "folder": "registry/components/velocity-throw-snap",
+   "entry": "velocity-throw-snap.html",
+   "missing": []
+  },
+  "vignette": {
+   "folder": "registry/components/vignette",
+   "entry": "vignette.html",
+   "missing": []
+  },
+  "vox-annotate": {
+   "folder": "registry/components/vox-annotate",
+   "entry": "vox-annotate.html",
+   "missing": []
+  },
+  "whip-pan-cut": {
+   "folder": "registry/components/whip-pan-cut",
+   "entry": "whip-pan-cut.html",
+   "missing": []
+  },
+  "whiteboard-ink": {
+   "folder": "registry/components/whiteboard-ink",
+   "entry": "whiteboard-ink.html",
+   "missing": []
+  },
+  "wordmark-tiles": {
+   "folder": "registry/components/wordmark-tiles",
+   "entry": "wordmark-tiles.html",
+   "missing": []
+  },
+  "x-follow-card": {
+   "folder": "registry/components/x-follow-card",
+   "entry": "x-follow-card.html",
+   "missing": []
+  },
+  "yt-camera-move": {
+   "folder": "registry/components/yt-camera-move",
+   "entry": "yt-camera-move.html",
+   "missing": []
+  },
+  "yt-circle-pointer": {
+   "folder": "registry/components/yt-circle-pointer",
+   "entry": "yt-circle-pointer.html",
+   "missing": []
+  },
+  "yt-feather-highlight": {
+   "folder": "registry/components/yt-feather-highlight",
+   "entry": "yt-feather-highlight.html",
+   "missing": []
+  },
+  "yt-screen-warp": {
+   "folder": "registry/components/yt-screen-warp",
+   "entry": "yt-screen-warp.html",
+   "missing": []
+  },
+  "zoom-through-transition": {
+   "folder": "registry/components/zoom-through-transition",
+   "entry": "zoom-through-transition.html",
+   "missing": []
+  },
+  "decision-tree": {
+   "folder": "registry/examples/decision-tree",
+   "entry": "compositions/decision_tree.html",
+   "missing": []
+  },
+  "kinetic-type": {
+   "folder": "registry/examples/kinetic-type",
+   "entry": "compositions/main-graphics.html",
+   "missing": []
+  },
+  "nyt-graph": {
+   "folder": "registry/examples/nyt-graph",
+   "entry": "compositions/nyt-chart.html",
+   "missing": []
+  },
+  "path-traced-3d": {
+   "folder": "registry/examples/path-traced-3d",
+   "entry": "index.html",
+   "missing": [
+    "assets/render.js",
+    "assets/vendor/README.md",
+    "assets/vendor/three-gpu-pathtracer.LICENSE.txt",
+    "assets/vendor/three-mesh-bvh.LICENSE.txt",
+    "assets/vendor/three-path-tracer.min.js",
+    "assets/vendor/three.LICENSE.txt"
+   ]
+  },
+  "play-mode": {
+   "folder": "registry/examples/play-mode",
+   "entry": "compositions/captions.html",
+   "missing": []
+  },
+  "product-promo": {
+   "folder": "registry/examples/product-promo",
+   "entry": "compositions/scene1-logo-intro.html",
+   "missing": [
+    "assets/figma-cursors.svg",
+    "assets/figma-logo-pieces.svg",
+    "assets/figma-logo-pills.svg"
+   ]
+  },
+  "swiss-grid": {
+   "folder": "registry/examples/swiss-grid",
+   "entry": "compositions/captions.html",
+   "missing": [
+    "assets/swiss-grid.svg"
+   ]
+  },
+  "vignelli": {
+   "folder": "registry/examples/vignelli",
+   "entry": "compositions/captions.html",
+   "missing": []
+  },
+  "warm-grain": {
+   "folder": "registry/examples/warm-grain",
+   "entry": "compositions/captions.html",
+   "missing": []
+  }
+ }
+}

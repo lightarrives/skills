@@ -96,8 +96,16 @@ except ImportError:
     die("playwright not installed. Run: pip install playwright && python -m playwright install chromium")
 
 
+# ReadyAgent: optionally reuse an installed desktop browser via Playwright.
+def _browser_options():
+    channel = os.environ.get("READYAGENT_VIDEO_BROWSER")
+    if channel not in (None, "", "chrome", "msedge"):
+        raise ValueError("READYAGENT_VIDEO_BROWSER must be chrome or msedge")
+    return {"channel": channel} if channel else {}
+
+
 def open_page(pw):
-    br = pw.chromium.launch(args=["--allow-file-access-from-files", "--disable-web-security", "--font-render-hinting=none"])
+    br = pw.chromium.launch(**_browser_options(), args=["--allow-file-access-from-files", "--disable-web-security", "--font-render-hinting=none"])
     pg = br.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
     pg.on("console", lambda m: m.type == "error" and log(f"page error: {m.text}"))
     pg.on("pageerror", lambda e: log(f"page exception: {e}"))

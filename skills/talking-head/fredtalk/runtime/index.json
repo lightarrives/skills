@@ -1,0 +1,981 @@
+{
+ "revision": "61064de4c3b9ae6fd8e01264d8e7231aafecb2b2",
+ "sha256": "8ecdcca883fbc9997daea9ebea4b0f279d4445a2939b295266dae1ce72f34e10",
+ "items": {
+  "T01j": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/120/src/index.tsx",
+   "composition": "EP120-FULL"
+  },
+  "T02k": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/114/src/index.tsx",
+   "composition": "EP114-FULL"
+  },
+  "T02l": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/117/src/index.tsx",
+   "composition": "EP117-FULL"
+  },
+  "T02m": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/118/src/index.tsx",
+   "composition": "EP118-FULL"
+  },
+  "T03g": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/113/src/index.tsx",
+   "composition": "EP113-FULL"
+  },
+  "T03h": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/113/src/index.tsx",
+   "composition": "EP113-FULL"
+  },
+  "T03i": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/121/src/index.tsx",
+   "composition": "EP121-FULL"
+  },
+  "T03j": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/125/src/index.tsx",
+   "composition": "EP125-FULL"
+  },
+  "T04j": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/113/src/index.tsx",
+   "composition": "EP113-FULL"
+  },
+  "T04k": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/112/src/index.tsx",
+   "composition": "S16"
+  },
+  "T05q": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/117/src/index.tsx",
+   "composition": "EP117-FULL"
+  },
+  "T05r": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/121/src/index.tsx",
+   "composition": "EP121-FULL"
+  },
+  "T08k": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/114/src/index.tsx",
+   "composition": "EP114-FULL"
+  },
+  "T08n": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/116/src/index.tsx",
+   "composition": "EP116-FULL"
+  },
+  "T08o": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/118/src/index.tsx",
+   "composition": "EP118-FULL"
+  },
+  "T08p": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/118/src/index.tsx",
+   "composition": "EP118-FULL"
+  },
+  "T10i": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/114/src/index.tsx",
+   "composition": "EP114-FULL"
+  },
+  "T10j": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/115/src/index.tsx",
+   "composition": "EP115-FULL"
+  },
+  "T10k": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/123/src/index.tsx",
+   "composition": "EP123-30"
+  },
+  "T11n": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/116/src/index.tsx",
+   "composition": "EP116-FULL"
+  },
+  "T11o": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/121/src/index.tsx",
+   "composition": "EP121-FULL"
+  },
+  "T11p": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/125/src/index.tsx",
+   "composition": "EP125-FULL"
+  },
+  "T13g": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/113/src/index.tsx",
+   "composition": "EP113-FULL"
+  },
+  "T13h": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/118/src/index.tsx",
+   "composition": "EP118-FULL"
+  },
+  "T14k": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/117/src/index.tsx",
+   "composition": "EP117-FULL"
+  },
+  "T14l": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/120/src/index.tsx",
+   "composition": "EP120-FULL"
+  },
+  "T14m": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/120/src/index.tsx",
+   "composition": "EP120-FULL"
+  },
+  "T14n": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/121/src/index.tsx",
+   "composition": "EP121-FULL"
+  },
+  "T15p": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/120/src/index.tsx",
+   "composition": "EP120-FULL"
+  },
+  "T16f": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/121/src/index.tsx",
+   "composition": "EP121-FULL"
+  },
+  "T16g": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/125/src/index.tsx",
+   "composition": "EP125-FULL"
+  },
+  "T17h": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/114/src/index.tsx",
+   "composition": "EP114-FULL"
+  },
+  "T17i": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/117/src/index.tsx",
+   "composition": "EP117-FULL"
+  },
+  "T17j": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/117/src/index.tsx",
+   "composition": "EP117-FULL"
+  },
+  "T17k": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/112/src/index.tsx",
+   "composition": "S19"
+  },
+  "T18j": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/121/src/index.tsx",
+   "composition": "EP121-FULL"
+  },
+  "T18k": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/125/src/index.tsx",
+   "composition": "EP125-FULL"
+  },
+  "T20s": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/115/src/index.tsx",
+   "composition": "EP115-FULL"
+  },
+  "T20t": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/115/src/index.tsx",
+   "composition": "EP115-FULL"
+  },
+  "T20u": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/119/src/index.tsx",
+   "composition": "EP119-FULL"
+  },
+  "T20v": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/121/src/index.tsx",
+   "composition": "EP121-FULL"
+  },
+  "T20w": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/122/src/index.tsx",
+   "composition": "EP122-1080x60"
+  },
+  "T20x": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/125/src/index.tsx",
+   "composition": "EP125-FULL"
+  },
+  "T21f": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/117/src/index.tsx",
+   "composition": "EP117-FULL"
+  },
+  "T21g": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/120/src/index.tsx",
+   "composition": "EP120-FULL"
+  },
+  "T22f": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/121/src/index.tsx",
+   "composition": "EP121-FULL"
+  },
+  "T22g": {
+   "folder": "episode-scenes-112-125-20261018",
+   "entry": "episodes/125/src/index.tsx",
+   "composition": "EP125-FULL"
+  },
+  "T12k": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12k-FlipClock"
+  },
+  "T12l": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12l-IrisBadge"
+  },
+  "T12m": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12m-CubeTurn"
+  },
+  "T12n": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12n-DeckPull"
+  },
+  "T12o": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12o-ZoomThrough"
+  },
+  "T12p": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12p-Blinds"
+  },
+  "T12q": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12q-Decode"
+  },
+  "T12r": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12r-PillCarousel"
+  },
+  "T12s": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12s-MergeHalves"
+  },
+  "T12t": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T12t-SplitScreen"
+  },
+  "T20h": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20h-WindowStack"
+  },
+  "T20i": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20i-PullBack"
+  },
+  "T20j": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20j-KineticWords"
+  },
+  "T20k": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20k-ScreenRise"
+  },
+  "T20l": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20l-Coverflow"
+  },
+  "T20m": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20m-PillToWindow"
+  },
+  "T20n": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20n-AvatarAsk"
+  },
+  "T20o": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20o-StatSlam"
+  },
+  "T20p": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20p-TileFlip"
+  },
+  "T20q": {
+   "folder": "fred-chapter-transitions-20-20261014",
+   "entry": "src/index.tsx",
+   "composition": "T20q-TextMask"
+  },
+  "T12u": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T12u-FillUp"
+  },
+  "T12v": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T12v-KeyPress"
+  },
+  "T12w": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T12w-RingProgress"
+  },
+  "T12x": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T12x-PageTurn"
+  },
+  "T12z": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T12z-Elevator"
+  },
+  "T23a": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T23a-AgendaTick"
+  },
+  "T23b": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T23b-NewTab"
+  },
+  "T23c": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T23c-Notify"
+  },
+  "T23d": {
+   "folder": "fred-chapter-transitions-wave2-20261014",
+   "entry": "source/src/index.tsx",
+   "composition": "T23d-HorizonLine"
+  },
+  "109-05-v2": {
+   "folder": "fred-legacy-fix-20261018",
+   "entry": "sources/109-05/patch-entry.tsx",
+   "composition": "T02r4p-LineFocus"
+  },
+  "L81-B018-v2": {
+   "folder": "fred-legacy-fix-20261018",
+   "entry": "sources/L81-B018/groups/b/src/RebuiltBRepresentatives.tsx",
+   "composition": "B018"
+  },
+  "L81-B066-v2": {
+   "folder": "fred-legacy-fix-20261018",
+   "entry": "sources/L81-B066/groups/b/src/RebuiltB066.tsx",
+   "composition": "B066Fred"
+  },
+  "L81-R005-v2": {
+   "folder": "fred-legacy-fix-20261018",
+   "entry": "sources/L81-R005/groups/r/legacy/src/CountV3.tsx",
+   "composition": "Library120-ReferenceCount"
+  },
+  "R017-v2": {
+   "folder": "fred-legacy-fix-20261018",
+   "entry": "sources/R017/src/BatchA.tsx",
+   "composition": "Motion017"
+  },
+  "X014-v2": {
+   "folder": "fred-legacy-fix-20261018",
+   "entry": "sources/X014/src/RebuiltX014.tsx",
+   "composition": "X014"
+  },
+  "T09a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09a-ClickPath"
+  },
+  "T09d": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09d-TaskRunStatus"
+  },
+  "T05b": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05b-BeforeNow"
+  },
+  "T05c": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05c-RewriteLine"
+  },
+  "T05d": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05d-ToolFaceOff"
+  },
+  "T20a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T20a-ResultFirstHook"
+  },
+  "T12a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T12a-PartTitle"
+  },
+  "T02a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T02a-AgendaThree"
+  },
+  "T14c": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T14c-PriceLand"
+  },
+  "T14a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T14a-ABTimeRace"
+  },
+  "T01d": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T01d-VerdictCard"
+  },
+  "T04a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T04a-MetaphorMap"
+  },
+  "T17b": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T17b-TerminalRun"
+  },
+  "T17a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T17a-ConfigFocus"
+  },
+  "T18a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T18a-ToolCard"
+  },
+  "T19a": {
+   "folder": "fred-native-16-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T19a-PainPoint"
+  },
+  "T09q": {
+   "folder": "fred-recording-8-20261018",
+   "entry": "source/src/index.tsx",
+   "composition": "T09q-JumpCutMarks"
+  },
+  "T09r": {
+   "folder": "fred-recording-8-20261018",
+   "entry": "source/src/index.tsx",
+   "composition": "T09r-SpeedRamp"
+  },
+  "T09s": {
+   "folder": "fred-recording-8-20261018",
+   "entry": "source/src/index.tsx",
+   "composition": "T09s-ClickTrail"
+  },
+  "T09t": {
+   "folder": "fred-recording-8-20261018",
+   "entry": "source/src/index.tsx",
+   "composition": "T09t-DragIntoChat"
+  },
+  "T09v": {
+   "folder": "fred-recording-8-20261018",
+   "entry": "source/src/index.tsx",
+   "composition": "T09v-PickerSwitch"
+  },
+  "T09w": {
+   "folder": "fred-recording-8-20261018",
+   "entry": "source/src/index.tsx",
+   "composition": "T09w-ParallelRuns"
+  },
+  "T09z": {
+   "folder": "fred-recording-8-20261018",
+   "entry": "source/src/index.tsx",
+   "composition": "T09z-MentionChip"
+  },
+  "T08l": {
+   "folder": "fred-recording-8-20261018",
+   "entry": "source/src/index.tsx",
+   "composition": "T08l-MinimapJump"
+  },
+  "T14a2": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T14a2-ABTimeRace"
+  },
+  "T09d2": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09d2-TaskRunStatus"
+  },
+  "T20a2": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T20a2-ResultFirstHook"
+  },
+  "T05g": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05g-NotEqual"
+  },
+  "T12d": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T12d-PhaseCapsules"
+  },
+  "T12e": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T12e-ChapterBar"
+  },
+  "T01f": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T01f-DotToLine"
+  },
+  "T01e": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T01e-ConditionCapsule"
+  },
+  "T01g": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T01g-DarkWindowType"
+  },
+  "T02e": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T02e-ThreeMerge"
+  },
+  "T02f": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T02f-BlurList"
+  },
+  "T03e": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T03e-StepChain"
+  },
+  "T04d": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T04d-CategoryFocus"
+  },
+  "T03c": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T03c-Cycle"
+  },
+  "T11c": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T11c-FourClips"
+  },
+  "T11d": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T11d-AlternateFocus"
+  },
+  "T05f": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05f-PhoneTriptych"
+  },
+  "T20d": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T20d-PosterReveal"
+  },
+  "T09c": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09c-FormFill"
+  },
+  "T09g": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09g-ScreenSideNotes"
+  },
+  "T09b": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09b-EnableAuth"
+  },
+  "T09f": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09f-BatchQueue"
+  },
+  "T14d": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T14d-ValueShift"
+  },
+  "T15a": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T15a-ScoreBars"
+  },
+  "T15d": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T15d-CostLedger"
+  },
+  "T12b": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T12b-StepNumber"
+  },
+  "T12c": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T12c-CaseTurn"
+  },
+  "T12g": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T12g-ChapterRecap"
+  },
+  "T01b": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T01b-TermDefine"
+  },
+  "T01c": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T01c-PrincipleLines"
+  },
+  "T06b": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T06b-MythFlip"
+  },
+  "T04b": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T04b-RoleSplit"
+  },
+  "T03d": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T03d-CauseChain"
+  },
+  "T05a": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05a-SliderCompare"
+  },
+  "T05e": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05e-FitOrNot"
+  },
+  "T20c": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T20c-UpdateFlash"
+  },
+  "T20b": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T20b-PainContrast"
+  },
+  "T21a": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T21a-MethodRecap"
+  },
+  "T18c": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T18c-ProductPage"
+  },
+  "T19c": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T19c-ReactionCard"
+  },
+  "T08b": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T08b-ReadmeScroll"
+  },
+  "T08d": {
+   "folder": "fred-wave2-42-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T08d-RegionMarks"
+  },
+  "T05b2": {
+   "folder": "fred-wave2-fix5-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05b2-BeforeNow"
+  },
+  "T09e": {
+   "folder": "fred-wave2-fix5-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09e-ResultBrowse"
+  },
+  "T14b": {
+   "folder": "fred-wave2-fix5-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T14b-SpecLand"
+  },
+  "T15b": {
+   "folder": "fred-wave2-fix5-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T15b-TableRowFocus"
+  },
+  "T18b": {
+   "folder": "fred-wave2-fix5-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T18b-ToolChain"
+  },
+  "T08e": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T08e-CommentPull"
+  },
+  "T21b": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T21b-QAResolve"
+  },
+  "T02g": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T02g-RoleRoadmap"
+  },
+  "T12h": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T12h-RoleSwitch"
+  },
+  "T12i": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T12i-QuestionBeat"
+  },
+  "T09i": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09i-PickRow"
+  },
+  "T18d": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T18d-RepoCard"
+  },
+  "T04e": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T04e-PackOpen"
+  },
+  "T05h": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05h-SyncVsCopy"
+  },
+  "T05i": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T05i-UnboxResult"
+  },
+  "T09j": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09j-DeviceCode"
+  },
+  "T04f": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T04f-KeyUnlock"
+  },
+  "T09k": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09k-FileFilter"
+  },
+  "T02h": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T02h-FileTrio"
+  },
+  "T17c": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T17c-FileTree"
+  },
+  "T09l": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09l-LinkCarry"
+  },
+  "T09n": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09n-WaitSkip"
+  },
+  "T09m": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09m-Keycap"
+  },
+  "T15e": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T15e-TrendLine"
+  },
+  "T15f": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T15f-DonutShare"
+  },
+  "T14e": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T14e-StatTriplet"
+  },
+  "T14f": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T14f-Gauge"
+  },
+  "T15g": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T15g-RankReveal"
+  },
+  "T15h": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T15h-BenchmarkTable"
+  },
+  "T15i": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T15i-PlanTable"
+  },
+  "T16a": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T16a-Timeline"
+  },
+  "T16b": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T16b-VersionStack"
+  },
+  "T18f": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T18f-LogoGrid"
+  },
+  "T22a": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T22a-PostCard"
+  },
+  "T22b": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T22b-NewsStack"
+  },
+  "T18e": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T18e-LogoVersus"
+  },
+  "T13a": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T13a-StackLayers"
+  },
+  "T13b": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T13b-MetaphorMorph"
+  },
+  "T13c": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T13c-CapacityFit"
+  },
+  "T13d": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T13d-RequestTrip"
+  },
+  "T04g": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T04g-DecisionTree"
+  },
+  "T09o": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T09o-ZoomLens"
+  },
+  "T20f": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T20f-ResultFirst"
+  },
+  "T01h": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T01h-CautionTag"
+  },
+  "T21d": {
+   "folder": "fred-wave3-40-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T21d-SaveChecklist"
+  },
+  "T08i": {
+   "folder": "fred-wave3-extra2-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T08i-FrostedFact"
+  },
+  "T10a": {
+   "folder": "fred-wave3-extra2-20261012",
+   "entry": "src/index.tsx",
+   "composition": "T10a-ChatExtract"
+  }
+ }
+}

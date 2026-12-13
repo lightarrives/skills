@@ -1,6 +1,6 @@
 # ReadyAgent 官方技能
 
-当前发布目录包含六个「生成 PPT」技能和一个「生成官网」技能，与客户端展示内容一致：
+当前目录共 11 个技能，覆盖生成 PPT、生成官网、AI 剪口播三个分类。
 
 **生成 PPT**
 
@@ -15,13 +15,20 @@
 
 - [tech-site-motion](skills/web-design/tech-site-motion/SKILL.md)：带高级首屏动效的科技企业官网，附完整示例官网工程
 
+**AI 剪口播**
+
+- [FredTalk](skills/talking-head/fredtalk/SKILL.md) 包含三套模板所需的组件源码和部分其他组件。预览库未全部打包。
+- [HyperFrames](skills/talking-head/hyperframes/SKILL.md) 包含 460 个条目的 HTML 入口。部分素材需要自备。
+- [Viprasol](skills/talking-head/claude-video-editing-skills/SKILL.md) 包含人脸检测和人像分割模型。转写模型按需从国内下载。
+- [MotionGit](skills/talking-head/motiongit/SKILL.md) 供桌面助手使用。个人模板和权限由用户本人通过官方服务获取。
+
 旧技能已从当前目录和源码移除，可在 Git 历史中查阅。各技能完整源码、附属资源、来源及许可文件保留在独立目录中。
 
 ## 内容与发布
 
 - `catalog/v1/skills.json`：稳定标识、名称、作者、标签、场景、提示词、来源和版本。
 - `assets/skills/<SHA-256>/`：当前客户端使用的原始图标；保留文件名和字节。
-- `examples/manifest.json`：七组提示词、逐页预览图与缩略图、成品文件（PPT 为 PPTX/PDF，官网为工程 ZIP）及 SHA-256。
+- `examples/manifest.json`：示例提示词、预览和成品清单。外部视频及封面的 SHA-256 和大小记录在 `examples/external-media.json`。
 - `examples/`：真实成品和预览资源，按需下载；不会在加载列表时下载全部成品。
 - `scripts/build.py`：校验元数据、提示词对应关系、文件摘要、路径和完整性，构建确定性的版本化技能包。
 
@@ -30,10 +37,14 @@ python3 scripts/build.py --check
 python3 scripts/build.py
 ```
 
-构建结果位于 `_site/`。社区版优先读取[阿里云技能目录](https://file.zbwork.cn/readyagent/skills/catalog/v1/skills.json)，请求失败时使用 [GitHub Pages 技能目录](https://lightarrives.github.io/skills/catalog/v1/skills.json)。客户端缓存目录 24 小时。仅修改分类名称时，保留 `collection_version: 2` 和现有技能包版本。
+构建结果位于 `_site/`。国内分发使用[阿里云技能目录](https://file.zbwork.cn/readyagent/skills/catalog/v1/skills.json)。已安装的旧版可能仍使用 GitHub Pages 备用地址，保留兼容站点。安装后优先复用本机已有工具。需要 Node 或 Python 依赖时，可仅在项目内设置 npm 的 `--registry=https://registry.npmmirror.com` 或 pip 的 `-i https://mirrors.aliyun.com/pypi/simple/`。外部模型、素材和服务仍受各自使用条件限制。
 
-PR CI 执行构建校验。合并到 main 后，等待 Deploy Pages 成功，再由维护者使用本地发布工具同步到阿里云 OSS。先同步技能包、图标和示例，再更新目录。发布完成后，从上面两个公开地址核对目录内容一致。如需发布引用新技能的[数字员工](https://github.com/lightarrives/agents)，请在两个地址都通过校验后进行。
+## 发布和恢复
 
-验收时使用客户端访问的原始目录 URL。若 OSS 源站已更新，但下载域名仍返回旧分类，请在管理 `file.zbwork.cn` 的 CDN 控制台刷新该目录 URL，再用不带查询参数的链接复查。带版本参数的链接仅用于排查缓存。
+以本仓库的提交、同版本清单和 Release 附件为准。PR CI 负责构建校验。维护者直接从本地已提交的版本构建，核对外部媒体和模型清单后，先发布带摘要的文件，再发布示例清单，最后更新技能目录。不要在客户端读取 Release。发布后核对 OSS 和 CDN，包含客户端使用的每小时时间参数和无参数请求。客户端还可能保留 24 小时本地目录。
+
+- [05e57c3 版完整发布快照](https://github.com/lightarrives/skills/releases/tag/backup-skills-05e57c3) 保留源码和原始发布文件。维护者合并所有按文件名升序排列的密文分卷，使用 age 身份文件解密，在空目录解压后用 SHA256SUMS 和 files.json 核对。恢复时以目标提交重新构建，旧快照只提供摘要匹配的外部资源。不要将解密密钥或个人模板加入仓库。
+- [Whisper 转写模型备份](https://github.com/lightarrives/skills/releases/tag/runtime-faster-whisper-small-536b0662) 保留 MIT 声明和未修改的模型文件。按发布说明合并权重，使用 Viprasol 技能的 `runtime/asr.json` 核对摘要与大小，再恢复到相同的国内地址。
+- 新增或替换外部资源时，另存对应版本的备份，异地取回校验后再切换目录。已有 OSS 对象和缓存不充当唯一备份。
 
 维护前请阅读 [贡献指南](CONTRIBUTING.md)。保留现有 code 和 skill_uuid；修改技能内容时提升版本，修改示例时同步摘要与提示词。当前页面的样式由客户端负责，资源仓库不携带页面布局代码。

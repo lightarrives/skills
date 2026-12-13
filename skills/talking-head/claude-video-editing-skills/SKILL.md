@@ -7,6 +7,15 @@ description: Viprasol 视频剪辑技能合集，35 种适合真人口播的整�
 
 `video-studio/` 是上游 Video Studio 插件原文（MIT）。每种风格是 `video-studio/skills/<风格>/` 下的一个子技能，共用 `video-studio/skills/video-studio-core/` 的转写、剪辑和渲染引擎。
 
+## 国内运行准备
+
+先复用本机工具和缓存。缺依赖时告诉用户用途，由助手在工程虚拟环境安装，不改系统配置。下列脚本从技能目录执行。
+
+- 在虚拟环境使用 `python -m pip install -i https://mirrors.aliyun.com/pypi/simple/ faster-whisper playwright numpy Pillow`，人像跟踪或抠像按需加 mediapipe。需 FFmpeg 和 ffprobe。优先用 Playwright 已安装的 Chromium。只有系统 Chrome 或 Edge 时，为本次运行设置 `READYAGENT_VIDEO_BROWSER=chrome` 或 `msedge`，无需另下浏览器。
+- 需要自动转写且没有已有转写或合适的本机模型时，运行 `python runtime/prepare.py asr`，将打印的目录作为 transcribe.py 的 `--model` 参数，设置 `HF_HUB_OFFLINE=1`。首次从国内 CDN 下载约 486 MB，按 SHA-256 校验。再次使用会复用，`--offline` 可禁止联网。
+- 用 track.py 前运行 `python runtime/prepare.py face --offline`，用 matte.py 的 MediaPipe 抠像前运行 `python runtime/prepare.py matte --offline`。这两个模型随包提供。缓存冲突不覆盖，不自动改用其他模型、收费服务或第三方网盘。
+- 上游文档中可选的第三方语音、音乐等模型另有授权，未打包。不要默认下载或调用。
+
 ## 怎么用
 
 1. 先读 `video-studio/skills/video-studio-core/SKILL.md`，按它的要求装好依赖（Python、Whisper、FFmpeg、浏览器渲染）。首次联网安装前告诉用户用途。
