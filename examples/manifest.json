@@ -678,5 +678,504 @@
         "thumbnail_sha256": "d62d63a4df91e5b20061ebdf792f23d20c20c459ff5160c14b4ec80225ca592e"
       }
     ]
+  },
+  "fredtalk": {
+    "title": "AI剪口播",
+    "kind": "video",
+    "prompt": "用 FredTalk 组件库把这条口播剪成横屏知识视频，画幅和原片一样，套用「人像与白卡交替」模板。这套模板的画面全部由 FredTalk 官方组件拼成：每一处讲解都复制下表组件的官方源码进工程，只改文字、素材和时间点；不要自己另画讲解卡、胶囊或图表，也不要用自写组件代替表里的组件。官方组件查不到或跑不起来时，换同一分组里最接近的官方组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 开场「关于如何评测 PPT Skill」：T20j 黑底快切，「评测」「PPT」「Skill」三个词连续砸出合成一句。\n2. 「整理了 9 个」：T20o 数字狂跳，大数字跳到 9 再让位。\n3. 「PPT Skill」：T18f 矩阵，3×3 排开 素材-PPT示例/ 里的 9 张 PPT 页面。\n4. 「分为公共题考试与专属题两部分」：T12d 阶段胶囊，两枚胶囊，聚焦第一枚。\n5. 「公共题考试就是」：T12l 黑圆扩散进入第一部分；回到人像时用 T01f 把关键句胀成胶囊叠在人像上。\n6. 「同一个模型、同一套提示词、同一套素材」：T01c 原则口诀，三句依次锁定。\n7. 「资料文档和产品图片」：T09t 一份文档、一张产品图拖进对话框落成附件。\n8. 「评分对比」：T15a 跑分条形图，条依次长出，只作示意，不写具体分数。\n9. 「主要看五项」：T02a 五张卡依次立起：内容、好看、能改、听话、稳定。\n10. 每说到「一」到「五」：T12b 大号步骤号，五项统一用它。\n11. 第一项内容：T21g 成绩单，「内容对不对」「逻辑顺不顺」「有没有瞎编数据」随口播逐条打勾；说到标题时用 T05c 原句改写，标签式标题划掉，换成直接说结论的标题。\n12. 第二项好看：T08d 在一张 素材-PPT示例/ 的页面上依次标出整体风格、标题字号、正文字号。\n13. 第三项能不能改：T06b 反常识，「看着精美」被划掉，「每页是一张图片」落定；说到中文时用 T09o 放大镜扫过一页中文 PPT。\n14. 第四项听话：说到页数时用 T14n 十个计数点逐个点亮；说到「只改第三页」用 T09i 在页面列表里只选中第 3 页。\n15. 第五项稳定：T09w 同一个窗口复制成几份同时跑；最后一句用 T15e 一条忽高忽低的折线停住收尾。\n\n人像和节奏：\n- 每个大段开头留 1–2 秒原片人像全屏，不裁、不调色；其余时间白卡全屏，人像缩成右下角小窗继续说话。\n- 每个组件按口播时长截短或停稳，不为了组件拉长或加快口播。\n- 字幕全片用得意黑；白卡上的字和口播是同一句时，那句不出字幕。\n- 只用 FredTalk 的黑白加紫色，重点词用紫色。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 18 个。最终答复逐条列出每处用的组件编号和起止时间。",
+    "pages": [
+      {
+        "image": "fredtalk-portrait-whitecard-cover-508b472a.webp",
+        "image_sha256": "508b472a1d5ede2f6b9f3190289fc0ce3e7ef517b9edac880f0377e376cea4e2",
+        "thumbnail": "fredtalk-portrait-whitecard-thumb-16375d15.webp",
+        "thumbnail_sha256": "16375d159ac5d9c4923170ebb88c8fdb1a4c6614c04086f51f74f2ad895d4767"
+      },
+      {
+        "image": "fredtalk-bottom-capsule-cover-51d7d8df.webp",
+        "image_sha256": "51d7d8dfbd9591498111d06a9593a1dd0f7d3a6dca07e1e7a2a1a3907287f83a",
+        "thumbnail": "fredtalk-bottom-capsule-thumb-b123a5bc.webp",
+        "thumbnail_sha256": "b123a5bc89235d2b5900ee37f073c73fbf574752dc751299987f5216029c8cdc"
+      },
+      {
+        "image": "fredtalk-white-split-cover-032246c8.webp",
+        "image_sha256": "032246c8783332e29b930538b639732666215e13eb43255bc810b163aad88172",
+        "thumbnail": "fredtalk-white-split-thumb-98555bee.webp",
+        "thumbnail_sha256": "98555bee4ef499a98d410500765e031c58619e9ff3fb4f5cb3464b5d0a203c3e"
+      }
+    ],
+    "files": {
+      "mp4": {
+        "asset": "fredtalk-portrait-whitecard-claude-code-8456a323.mp4",
+        "name": "人像与白卡交替-ClaudeCode版.mp4",
+        "sha256": "8456a32379153c55fdd0c366854306f48597fad2a00cc0b51a3e51206ecaef47"
+      }
+    },
+    "templates": [
+      {
+        "code": "portrait-whitecard",
+        "name": "人像与白卡交替",
+        "prompt": "用 FredTalk 组件库把这条口播剪成横屏知识视频，画幅和原片一样，套用「人像与白卡交替」模板。这套模板的画面全部由 FredTalk 官方组件拼成：每一处讲解都复制下表组件的官方源码进工程，只改文字、素材和时间点；不要自己另画讲解卡、胶囊或图表，也不要用自写组件代替表里的组件。官方组件查不到或跑不起来时，换同一分组里最接近的官方组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 开场「关于如何评测 PPT Skill」：T20j 黑底快切，「评测」「PPT」「Skill」三个词连续砸出合成一句。\n2. 「整理了 9 个」：T20o 数字狂跳，大数字跳到 9 再让位。\n3. 「PPT Skill」：T18f 矩阵，3×3 排开 素材-PPT示例/ 里的 9 张 PPT 页面。\n4. 「分为公共题考试与专属题两部分」：T12d 阶段胶囊，两枚胶囊，聚焦第一枚。\n5. 「公共题考试就是」：T12l 黑圆扩散进入第一部分；回到人像时用 T01f 把关键句胀成胶囊叠在人像上。\n6. 「同一个模型、同一套提示词、同一套素材」：T01c 原则口诀，三句依次锁定。\n7. 「资料文档和产品图片」：T09t 一份文档、一张产品图拖进对话框落成附件。\n8. 「评分对比」：T15a 跑分条形图，条依次长出，只作示意，不写具体分数。\n9. 「主要看五项」：T02a 五张卡依次立起：内容、好看、能改、听话、稳定。\n10. 每说到「一」到「五」：T12b 大号步骤号，五项统一用它。\n11. 第一项内容：T21g 成绩单，「内容对不对」「逻辑顺不顺」「有没有瞎编数据」随口播逐条打勾；说到标题时用 T05c 原句改写，标签式标题划掉，换成直接说结论的标题。\n12. 第二项好看：T08d 在一张 素材-PPT示例/ 的页面上依次标出整体风格、标题字号、正文字号。\n13. 第三项能不能改：T06b 反常识，「看着精美」被划掉，「每页是一张图片」落定；说到中文时用 T09o 放大镜扫过一页中文 PPT。\n14. 第四项听话：说到页数时用 T14n 十个计数点逐个点亮；说到「只改第三页」用 T09i 在页面列表里只选中第 3 页。\n15. 第五项稳定：T09w 同一个窗口复制成几份同时跑；最后一句用 T15e 一条忽高忽低的折线停住收尾。\n\n人像和节奏：\n- 每个大段开头留 1–2 秒原片人像全屏，不裁、不调色；其余时间白卡全屏，人像缩成右下角小窗继续说话。\n- 每个组件按口播时长截短或停稳，不为了组件拉长或加快口播。\n- 字幕全片用得意黑；白卡上的字和口播是同一句时，那句不出字幕。\n- 只用 FredTalk 的黑白加紫色，重点词用紫色。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 18 个。最终答复逐条列出每处用的组件编号和起止时间。",
+        "cover": "fredtalk-portrait-whitecard-cover-508b472a.webp",
+        "cover_sha256": "508b472a1d5ede2f6b9f3190289fc0ce3e7ef517b9edac880f0377e376cea4e2",
+        "videos": {
+          "claude_code": {
+            "asset": "fredtalk-portrait-whitecard-claude-code-8456a323.mp4",
+            "sha256": "8456a32379153c55fdd0c366854306f48597fad2a00cc0b51a3e51206ecaef47",
+            "name": "人像与白卡交替-ClaudeCode版.mp4"
+          },
+          "codex": {
+            "asset": "fredtalk-portrait-whitecard-codex-e36e7a51.mp4",
+            "sha256": "e36e7a51ee600cef6beddb72d989448a75867bb128290c616ca0f722cabb43d6",
+            "name": "人像与白卡交替-Codex版.mp4"
+          }
+        }
+      },
+      {
+        "code": "bottom-capsule",
+        "name": "整幅原片加底部黑胶囊",
+        "prompt": "用 FredTalk 组件库把这条口播剪成横屏视频，画幅和原片一样，套用「整幅原片加底部黑胶囊」模板。这套模板的画面全部由 FredTalk 官方组件拼成：每一处都复制下表组件的官方源码进工程，只改文字、素材和时间点；不要自己另画卡片、胶囊或图表，也不要用自写组件代替表里的组件。官方组件查不到或跑不起来时，换同一分组里最接近的官方组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 「关于如何评测 PPT Skill（第一帧起）」：T12s 左右合拢，「评测」和「PPT Skill」从两侧撞成一枚主题胶囊，留到第一句说完。\n2. 「分为公共题考试与专属题两部分」：T12d 阶段胶囊，两枚胶囊，聚焦「公共题考试」。\n3. 「同一个模型、同一套提示词、同一套素材」：T02e 三项汇聚长胶囊，三项依次出，汇成一枚长胶囊。\n4. 「包含资料文档和产品图片」：L81-B018-v2 逐项填入（横排），「资料文档」「产品图片」逐项填入。\n5. 「再把各自的结果进行评分对比」：T01f 圆点胀成关键句，圆点胀成「结果评分对比」。\n6. 「评分我们主要看五项」：T12r 胶囊轮播，五项横向滑过，当前一项放大到正中。\n7. 「说到「一」到「五」」：T12a 点长成黑胶囊，每项开头一次：「第 1 项 · 内容」……五次。\n8. 「内容对不对、逻辑顺不顺、有没有瞎编数据」：L81-B066-v2 逐个点亮，三枚胶囊说到哪亮到哪，当前一枚变紫。\n9. 「标题是不是直接说结论，还是只写个标签」：T05c 原句改写，「只写个标签」划掉，换成「直接说结论」。\n10. 「整体风格统不统一，字大小合不合适」：L81-B018-v2（第二次），「风格统一」「字号合适」逐项填入。\n11. 「其实每页是一张图片，一个字都改不了」：T06b 反常识，「看着精美」划掉，「每页是一张图片」落定。\n12. 「一上中文就字体乱、文字溢出」：T01e 条件黑胶囊，圆点展开，打出「一上中文」，再补「字体乱 · 文字溢出」。\n13. 「你说生成十页，看它是不是十页」：T14n 计数点，一排十个小点逐个点亮。\n14. 「你说只改第三页」：T09v 下拉切换，选择器展开，选中「第 3 页」。\n15. 「有时候好，有时候坏」：T05e 适用 / 不适用，「有时候好」「有时候坏」左右分开。\n16. 「最后一句」：T12s（第二次），收成一枚结论胶囊「评分看五项」。\n\n版式和节奏：\n- 原片整幅播放，不裁、不缩、不调色、不换背景。所有组件只放在画面下方一条（1080 高的画面里，距顶约 800–930 像素），组件背景改成透明后缩放进这一条，不挡脸。\n- 说到哪个词才展开哪枚胶囊，不先摆空胶囊；一组最多 4 枚，换话题时整组退场。\n- 得意黑字幕放在胶囊下方；胶囊已经写了和口播一样的话时，那句不出字幕。\n- 不用章节卡，不用白底卡，不加角标。胶囊出现时可以配很轻的提示音。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」，「五部」是「五项」，「看着经验」是「看着精美」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 13 个。最终答复逐条列出每处用的组件编号和起止时间。",
+        "cover": "fredtalk-bottom-capsule-cover-51d7d8df.webp",
+        "cover_sha256": "51d7d8dfbd9591498111d06a9593a1dd0f7d3a6dca07e1e7a2a1a3907287f83a",
+        "videos": {
+          "claude_code": {
+            "asset": "fredtalk-bottom-capsule-claude-code-045d9022.mp4",
+            "sha256": "045d90226636cddf952cd23a3e1c42dd3f340da20c4a6ba9dfb713cc7924952c",
+            "name": "整幅原片加底部黑胶囊-ClaudeCode版.mp4"
+          },
+          "codex": {
+            "asset": "fredtalk-bottom-capsule-codex-bd1eba4c.mp4",
+            "sha256": "bd1eba4c7ae79f024be0134232cd5ed62ed8e3d89507ecd9810212992e927532",
+            "name": "整幅原片加底部黑胶囊-Codex版.mp4"
+          }
+        }
+      },
+      {
+        "code": "white-split",
+        "name": "白底分屏",
+        "prompt": "用 FredTalk 组件库把这条口播剪成横屏知识视频，画幅和原片一样，套用「白底分屏」模板。这套模板的画面全部由 FredTalk 官方组件拼成：每一处都复制下表组件的官方源码进工程，只改文字、素材和时间点；不要自己另画卡片、胶囊或图表，也不要用自写组件代替表里的组件。官方组件查不到或跑不起来时，换同一分组里最接近的官方组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 「关于如何评测 PPT Skill」：人像全屏 → T20j 黑底快切，说完人像缩进右窗，左栏三个词砸出合成标题。\n2. 「整理了 9 个 PPT Skill」：T14b 单项参数落定，「9 个 PPT Skill」数字落定。\n3. 「分为公共题考试与专属题两部分」：T04d 展开分支后聚焦一类，两条分支，聚焦「公共题考试」。\n4. 「公共题考试就是」：T12q 解码定格，左栏标题乱码逐字锁定成「公共题考试」。\n5. 「同一个模型、同一套提示词、同一套素材」：T02e 三项汇聚长胶囊，三项依次出，汇成一枚长胶囊。\n6. 「包含资料文档和产品图片」：T04e 拆开看里面装了什么，素材包打开，露出文档和产品图。\n7. 「再把各自的结果进行评分对比」：T05d 工具并排，几列结果逐项比较，胜出格翻黑。\n8. 「评分我们主要看五项」：T12q（第二次）+ L81-B018-v2，标题锁定成「五项评分」，五项逐项填入清单。\n9. 「内容对不对、逻辑顺不顺、有没有瞎编数据」：T21b 问题逐个被回答，三个问题逐个出现、逐个被回答。\n10. 「标题是不是直接说结论」：R017-v2 收成一句公式，收成「标题 = 直接说结论」。\n11. 「好不好看，字大小合不合适」：X014-v2 报告卡局部放大，一页 PPT 示例，放大到标题和正文字号。\n12. 「看着精美，其实每页是一张图片」：T05g 不等号，「看着精美 ≠ 能改」。\n13. 「一上中文就字体乱、文字溢出」：T08i 毛玻璃要点卡，「字体乱」「文字溢出」两条要点。\n14. 「你说生成十页，看它是不是十页」：T09f 批量入队，页面逐个入队，计数跳到 10。\n15. 「你说只改第三页」：T15b 表格行聚焦，页面列表只聚焦第 3 行。\n16. 「同一道题多跑几遍，有时候好有时候坏」：T11o 四宫格，四次结果同时播放，逐格点亮，最后黑胶囊总结。\n17. 「最后一句」：人像全屏 + T21a 方法总结收尾，下方出黑色结论胶囊。\n\n版式和节奏：\n- 开场人像全屏说第一句；说完人像缩进右侧竖向圆角窗（圆角 24、柔和阴影、约占画面宽度 40%，脸和肩膀完整），讲解期间人一直在右侧不动。\n- 左侧 60% 是讲解区，组件缩放进左栏，左对齐，一次一个重点。表里要用 PPT 页面的地方，用 素材-PPT示例/ 里的图。\n- 得意黑字幕放在左栏底部，不压人像。黑白加紫色，左侧关键词用紫色。\n- 结尾人回到全屏说最后一句，下方出黑色结论胶囊。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」，「五部」是「五项」，「看着经验」是「看着精美」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 16 个。最终答复逐条列出每处用的组件编号和起止时间。",
+        "cover": "fredtalk-white-split-cover-032246c8.webp",
+        "cover_sha256": "032246c8783332e29b930538b639732666215e13eb43255bc810b163aad88172",
+        "videos": {
+          "claude_code": {
+            "asset": "fredtalk-white-split-claude-code-cc20c306.mp4",
+            "sha256": "cc20c306bafdca9dd8007fd23ac42ce030e15263f7af340528353beecb36e7f2",
+            "name": "白底分屏-ClaudeCode版.mp4"
+          },
+          "codex": {
+            "asset": "fredtalk-white-split-codex-43a2dfd9.mp4",
+            "sha256": "43a2dfd935dad657bf871384e1985d981f928beea505c455c66fab26140e2b4a",
+            "name": "白底分屏-Codex版.mp4"
+          }
+        }
+      }
+    ],
+    "library": {
+      "kind": "components",
+      "total": 432,
+      "groups": [
+        {
+          "name": "讲解段落",
+          "count": 234
+        },
+        {
+          "name": "内容交接",
+          "count": 54
+        },
+        {
+          "name": "录屏聚焦",
+          "count": 43
+        },
+        {
+          "name": "录屏与视频入场",
+          "count": 42
+        },
+        {
+          "name": "图片与作品",
+          "count": 40
+        },
+        {
+          "name": "数值与图表",
+          "count": 19
+        }
+      ],
+      "items": "fredtalk-library.json",
+      "items_sha256": "afb1ace51c37ee5d36e2c10054961ebc0b5dcf7365eb37eb2933f113dff9187a",
+      "official_template_note": "FredTalk 官方没有提供整套模板，只提供组件"
+    }
+  },
+  "hyperframes": {
+    "title": "AI剪口播",
+    "kind": "video",
+    "prompt": "用 HyperFrames 把这条口播剪成横屏知识视频，画幅和原片一样，套用「浅色纸感 · 人物卡片加便签」模板。这套模板的画面全部由 HyperFrames 官方注册表组件拼成：每一处都从本机 HyperFrames 源码的 registry/ 目录复制下表组件进工程（不联网，不用 hyperframes add），只改文字、素材、配色和时间点；不要自己另写同类效果代替表里的组件。某个组件跑不起来时，换注册表里最接近的组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 「关于如何评测 PPT Skill」：hw-write-title，手写写出标题，人物卡片从侧面滑入。\n2. 「第一句说完」：freeze-frame-dressing，人像定格一下，贴上纸片、胶带和闪光，再接着播。\n3. 「整理了 9 个」：number-pop-in，数字 9 弹出。\n4. 「PPT Skill」：stagger-cascade，9 张 PPT 示例页像便签一样依次落进网格。\n5. 「分为公共题考试与专属题两部分」：split-tilt-cards，两张卡从两侧翻开：公共题考试 / 专属题。\n6. 「换部分时」：transitions-push，全片唯一转场。\n7. 「同一个模型、同一套提示词、同一套素材」：marker-checklist-card，三行逐项打勾。\n8. 「包含资料文档和产品图片」：hw-frame，文档和产品图放进手绘边框，配手写说明。\n9. 「再把各自的结果进行评分对比」：star-rating-fill，一排星星填到评分（只示意，不写分数）。\n10. 「评分我们主要看五项」：grid-card-assemble，五张能力卡拼成网格：内容、好看、能改、听话、稳定。\n11. 「内容对不对、逻辑顺不顺」：hw-text-cloud，手绘气泡打出两个问题。\n12. 「有没有瞎编数据」：hw-underline，「瞎编数据」被手绘线划掉。\n13. 「标题是不是直接说结论」：strikethrough-replace，「只写个标签」划掉，换成「直接说结论」。\n14. 「字大小合不合适」：hw-callout-circle，在 PPT 示例页的标题上手绘圈出。\n15. 「其实每页是一张图片」：marker-highlight，荧光笔划过「每页是一张图片」。\n16. 「一上中文就字体乱、文字溢出」：vox-annotate，关键词加手绘标记，细线连到说明。\n17. 「你说生成十页」：conic-progress-ring，圆环走满，中间数到 10。\n18. 「你说只改第三页」：inline-highlight，「只改第三页」底下荧光高亮。\n19. 「有时候好，有时候坏」：morph-text，「有时候好」变形成「有时候坏」。\n20. 「全片字幕」：caption-pill-karaoke，深色胶囊字幕，跟读高亮。\n21. 「结尾」：lt-soft-pill，人物卡回到中间，下方名字条写一句话结论。\n\n版式和节奏：\n- 配色：薄荷绿到奶油色的纸感渐变底，主色深绿（#1F5E4A 左右），强调用嫩绿，用 editorial 主题。中文字体用苹方或冬青黑体。\n- 尺寸：讲解卡、便签和浮动卡片至少占画面一半（宽或高），卡上正文字号不小于 48 像素（按 1920×1080 画面算），标题更大；不留大片空着的底色。手机上要能看清。\n- 人物：原片放进带圆角和柔和阴影的卡片，靠画面一侧约占 55% 宽，脸完整；另一侧出便签卡，一次一张，说到哪出到哪。表里要用 PPT 页面的地方，用 素材-PPT示例/ 里的图。\n- 全片只用 transitions-push 一种转场；字幕用 caption-pill-karaoke，便签已经写了的那句不出字幕。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」，「五部」是「五项」，「看着经验」是「看着精美」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 19 个。最终答复逐条列出每处用的组件名和起止时间。",
+    "pages": [
+      {
+        "image": "hyperframes-paper-notes-cover-c01912de.webp",
+        "image_sha256": "c01912de94e8c9de9f5a05268fdc0c0b1d278a64c82adbdef2da34c2ec3ae364",
+        "thumbnail": "hyperframes-paper-notes-thumb-0c4fc58a.webp",
+        "thumbnail_sha256": "0c4fc58a65d95f8dc3745757f85844b1a2456577a98a1dfe04c473a068c0f90f"
+      },
+      {
+        "image": "hyperframes-dark-tech-cover-005024a5.webp",
+        "image_sha256": "005024a5835f36d1585c341e609c2bdee1551c3bbe2486d3c605ce0cb9f1f442",
+        "thumbnail": "hyperframes-dark-tech-thumb-30eeaf63.webp",
+        "thumbnail_sha256": "30eeaf63ef0e6fad7619e6ae432de7ff6a4b6aee88de29d2a038f3a54c671cf2"
+      },
+      {
+        "image": "hyperframes-news-take-cover-984b6da7.webp",
+        "image_sha256": "984b6da7e34f25ca0eb7d3f8e5e0c338a64462d2ed647baed832a977bdfc0c3b",
+        "thumbnail": "hyperframes-news-take-thumb-70368d3e.webp",
+        "thumbnail_sha256": "70368d3ebd05c1945af27a6f99f818a4261313f12dbbc065fcdd16769f9717fa"
+      }
+    ],
+    "files": {
+      "mp4": {
+        "asset": "hyperframes-paper-notes-claude-code-0b023d62.mp4",
+        "name": "知识口播 · 浅色纸感-ClaudeCode版.mp4",
+        "sha256": "0b023d6208789ed79fee5e7ffa2b906d0af199fae2922e45498b69ab126241a4"
+      }
+    },
+    "templates": [
+      {
+        "code": "paper-notes",
+        "name": "知识口播 · 浅色纸感",
+        "prompt": "用 HyperFrames 把这条口播剪成横屏知识视频，画幅和原片一样，套用「浅色纸感 · 人物卡片加便签」模板。这套模板的画面全部由 HyperFrames 官方注册表组件拼成：每一处都从本机 HyperFrames 源码的 registry/ 目录复制下表组件进工程（不联网，不用 hyperframes add），只改文字、素材、配色和时间点；不要自己另写同类效果代替表里的组件。某个组件跑不起来时，换注册表里最接近的组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 「关于如何评测 PPT Skill」：hw-write-title，手写写出标题，人物卡片从侧面滑入。\n2. 「第一句说完」：freeze-frame-dressing，人像定格一下，贴上纸片、胶带和闪光，再接着播。\n3. 「整理了 9 个」：number-pop-in，数字 9 弹出。\n4. 「PPT Skill」：stagger-cascade，9 张 PPT 示例页像便签一样依次落进网格。\n5. 「分为公共题考试与专属题两部分」：split-tilt-cards，两张卡从两侧翻开：公共题考试 / 专属题。\n6. 「换部分时」：transitions-push，全片唯一转场。\n7. 「同一个模型、同一套提示词、同一套素材」：marker-checklist-card，三行逐项打勾。\n8. 「包含资料文档和产品图片」：hw-frame，文档和产品图放进手绘边框，配手写说明。\n9. 「再把各自的结果进行评分对比」：star-rating-fill，一排星星填到评分（只示意，不写分数）。\n10. 「评分我们主要看五项」：grid-card-assemble，五张能力卡拼成网格：内容、好看、能改、听话、稳定。\n11. 「内容对不对、逻辑顺不顺」：hw-text-cloud，手绘气泡打出两个问题。\n12. 「有没有瞎编数据」：hw-underline，「瞎编数据」被手绘线划掉。\n13. 「标题是不是直接说结论」：strikethrough-replace，「只写个标签」划掉，换成「直接说结论」。\n14. 「字大小合不合适」：hw-callout-circle，在 PPT 示例页的标题上手绘圈出。\n15. 「其实每页是一张图片」：marker-highlight，荧光笔划过「每页是一张图片」。\n16. 「一上中文就字体乱、文字溢出」：vox-annotate，关键词加手绘标记，细线连到说明。\n17. 「你说生成十页」：conic-progress-ring，圆环走满，中间数到 10。\n18. 「你说只改第三页」：inline-highlight，「只改第三页」底下荧光高亮。\n19. 「有时候好，有时候坏」：morph-text，「有时候好」变形成「有时候坏」。\n20. 「全片字幕」：caption-pill-karaoke，深色胶囊字幕，跟读高亮。\n21. 「结尾」：lt-soft-pill，人物卡回到中间，下方名字条写一句话结论。\n\n版式和节奏：\n- 配色：薄荷绿到奶油色的纸感渐变底，主色深绿（#1F5E4A 左右），强调用嫩绿，用 editorial 主题。中文字体用苹方或冬青黑体。\n- 尺寸：讲解卡、便签和浮动卡片至少占画面一半（宽或高），卡上正文字号不小于 48 像素（按 1920×1080 画面算），标题更大；不留大片空着的底色。手机上要能看清。\n- 人物：原片放进带圆角和柔和阴影的卡片，靠画面一侧约占 55% 宽，脸完整；另一侧出便签卡，一次一张，说到哪出到哪。表里要用 PPT 页面的地方，用 素材-PPT示例/ 里的图。\n- 全片只用 transitions-push 一种转场；字幕用 caption-pill-karaoke，便签已经写了的那句不出字幕。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」，「五部」是「五项」，「看着经验」是「看着精美」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 19 个。最终答复逐条列出每处用的组件名和起止时间。",
+        "cover": "hyperframes-paper-notes-cover-c01912de.webp",
+        "cover_sha256": "c01912de94e8c9de9f5a05268fdc0c0b1d278a64c82adbdef2da34c2ec3ae364",
+        "videos": {
+          "claude_code": {
+            "asset": "hyperframes-paper-notes-claude-code-0b023d62.mp4",
+            "sha256": "0b023d6208789ed79fee5e7ffa2b906d0af199fae2922e45498b69ab126241a4",
+            "name": "知识口播 · 浅色纸感-ClaudeCode版.mp4"
+          },
+          "codex": {
+            "asset": "hyperframes-paper-notes-codex-fce1c00e.mp4",
+            "sha256": "fce1c00e6653944252de49636e1c8cad606c22d154ccda96d0f500a023c34daa",
+            "name": "知识口播 · 浅色纸感-Codex版.mp4"
+          }
+        }
+      },
+      {
+        "code": "dark-tech",
+        "name": "录屏教程 · 暗色科技",
+        "prompt": "用 HyperFrames 把这条口播剪成横屏教程视频，画幅和原片一样，套用「暗色科技 · 圆形头像画中画」模板。这套模板的画面全部由 HyperFrames 官方注册表组件拼成：每一处都从本机 HyperFrames 源码的 registry/ 目录复制下表组件进工程（不联网，不用 hyperframes add），只改文字、素材、配色和时间点；不要自己另写同类效果代替表里的组件。某个组件跑不起来时，换注册表里最接近的组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 「关于如何评测 PPT Skill」：wireframe-portal-title + starfield，线框传送门里冲出标题「评测 PPT SKILL」。\n2. 「分出两部分时的小标题」：scramble-reveal，小标题乱码逐字锁定。\n3. 「整理了 9 个」：number-wheel，数字滚轮转到 9。\n4. 「PPT Skill」：three-orbiting-cards，9 张 PPT 示例页在 3D 里绕圈。\n5. 「分为公共题考试与专属题两部分」：state-chip-rail，两枚状态胶囊，当前一枚点亮橘色。\n6. 「同一个模型、同一套提示词、同一套素材」：code-typing → code-highlight，三行像配置一样打出来，高亮带逐行扫过。\n7. 「包含资料文档和产品图片」：cursor-drag-drop，光标把文档和产品图拖进对话框。\n8. 「再把各自的结果进行评分对比」：bar-chart-race，几条结果条互相追赶（不显示数值）。\n9. 「评分我们主要看五项」：onboarding-stepper-flow，顶部常驻五步条，讲到哪步亮哪步。\n10. 「换步骤时」：transitions-scale，缩放转场。\n11. 「内容对不对、逻辑顺不顺、有没有瞎编数据」：tracing-beam，光束依次穿过三项，逐个点亮。\n12. 「标题是不是直接说结论」：comparison-split，左「只写个标签」，右「直接说结论」，分割线扫过。\n13. 「好不好看」：ui-3d-reveal，一页 PPT 在 3D 里立起来转正。\n14. 「字大小合不合适」：ui-focus-zoom + spotlight-card，PPT 页推近到标题字号，聚光扫过。\n15. 「看着精美，其实一个字都改不了」：cursor-text-select，光标想选一个字，结果整页图片被选中。\n16. 「一上中文就字体乱、文字溢出」：rgb-glitch-text，「字体乱」「文字溢出」色差抖动。\n17. 「你说生成十页」：terminal-simulator，终端里发出指令，输出 10 页。\n18. 「你说只改第三页」：code-diff，前后对比只有第 3 页变了。\n19. 「同一道题多跑几遍，有时候好有时候坏」：telemetry-hud，几次运行的读数：好、坏、好。\n20. 「结尾」：onboarding-stepper-flow 全亮 + headline-slam，五步全部点亮，一行大字总结砸下。\n\n版式和节奏：\n- 配色：深色底（#0B0F1A 左右）加稀疏星点，强调色橘色（#FF8A3D），用 bold 主题。中文字体用苹方或冬青黑体。\n- 尺寸：讲解卡、便签和浮动卡片至少占画面一半（宽或高），卡上正文字号不小于 48 像素（按 1920×1080 画面算），标题更大；不留大片空着的底色。手机上要能看清。\n- 人物：开场人像全屏说第一句；出现讲解组件时，人像缩成右下角圆形头像画中画（橘色细边），脸完整。表里要用 PPT 页面的地方，用 素材-PPT示例/ 里的图。\n- 转场只在换步骤时用 transitions-scale。字幕白字加深色半透明底，底部居中。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」，「五部」是「五项」，「看着经验」是「看着精美」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 19 个。最终答复逐条列出每处用的组件名和起止时间。",
+        "cover": "hyperframes-dark-tech-cover-005024a5.webp",
+        "cover_sha256": "005024a5835f36d1585c341e609c2bdee1551c3bbe2486d3c605ce0cb9f1f442",
+        "videos": {
+          "claude_code": {
+            "asset": "hyperframes-dark-tech-claude-code-fb30f1d9.mp4",
+            "sha256": "fb30f1d94d9fba2777b15e7b06c6e45b1b59fd781de257df020d861a1198fcac",
+            "name": "录屏教程 · 暗色科技-ClaudeCode版.mp4"
+          },
+          "codex": {
+            "asset": "hyperframes-dark-tech-codex-d96cd9d8.mp4",
+            "sha256": "d96cd9d8daacee372e082cef9f96278474336416911779c8343e9dc29bfa0667",
+            "name": "录屏教程 · 暗色科技-Codex版.mp4"
+          }
+        }
+      },
+      {
+        "code": "news-take",
+        "name": "观点快评 · 新闻包装",
+        "prompt": "用 HyperFrames 把这条口播剪成横屏观点快评，画幅和原片一样，套用「全幅人像 · 新闻快评」模板。这套模板的画面全部由 HyperFrames 官方注册表组件拼成：每一处都从本机 HyperFrames 源码的 registry/ 目录复制下表组件进工程（不联网，不用 hyperframes add），只改文字、素材、配色和时间点；不要自己另写同类效果代替表里的组件。某个组件跑不起来时，换注册表里最接近的组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 「开场」：caption-kinetic-slam，全屏大字砸出「一个字都改不了」，0.5 秒到位。\n2. 「关于如何评测 PPT Skill」：news-ticker，底部滚动条写话题，只出一次。\n3. 「整理了 9 个 PPT Skill」：split-flap-board，翻牌板翻出「9 PPT SKILL」。\n4. 「分为公共题考试与专属题两部分」：lt-stack-bars，两条叠放名条：公共题考试 / 专属题。\n5. 「公共题考试就是」：lt-dark-card，第一个话题条。\n6. 「同一个模型、同一套提示词、同一套素材」：tilt-card，脸旁浮动卡片，三行。\n7. 「再把各自的结果进行评分对比」：data-chart，柱状加折线（不显示具体分数）。\n8. 「评分我们主要看五项」：transitions-light + editorial-flash-overlay + lt-mask-reveal，光效转场加闪光换话题，名条扫出「五项评分」。\n9. 「五项」：ticker-takeover，滚过五项，锁定在「内容」放大全屏。\n10. 「有没有瞎编数据」：vox-annotate，「瞎编数据」加手绘标记。\n11. 「标题是不是直接说结论」：strikethrough-replace，「只写个标签」划掉换成「直接说结论」。\n12. 「整体风格统不统一」：mk-emphasis-type，超大的「统一」在人身后缓慢漂移。\n13. 「其实每页是一张图片」：char-slam-explode，字散开再砸回成一句。\n14. 「一上中文就字体乱」：rgb-glitch-text，「字体乱」色差抖动。\n15. 「你说生成十页」：count-up，脸旁数字数到 10。\n16. 「你说只改第三页」：lt-bold-block，黑块名条砸出「只改第 3 页」。\n17. 「有时候好，有时候坏」：decline-chart，一条往下掉的线，背景跟着变暗。\n18. 「结尾」：code-slice-hero，大字切片拼成一句总结「评分看五项」，压在人像下方，停稳 1.5 秒。\n\n版式和节奏：\n- 原片全幅播放，不调色；叠加层只用黑、白和正红（#E63946），用 neutral 主题。中文字体用苹方或冬青黑体。\n- 尺寸：人像在画面中间，浮动卡片放在脸旁边的空位上，高度至少占画面一半，宽度约占画面三分之一，不压到脸和肩膀；卡上正文字号不小于 48 像素（按 1920×1080 画面算），标题更大。手机上要能看清。\n- 以硬切为主，换话题时用一次光效转场。字幕白色小字加细黑描边，靠下；做了大字的那句不出字幕。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」，「五部」是「五项」，「看着经验」是「看着精美」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 16 个。最终答复逐条列出每处用的组件名和起止时间。",
+        "cover": "hyperframes-news-take-cover-984b6da7.webp",
+        "cover_sha256": "984b6da7e34f25ca0eb7d3f8e5e0c338a64462d2ed647baed832a977bdfc0c3b",
+        "videos": {
+          "claude_code": {
+            "asset": "hyperframes-news-take-claude-code-ff0b6277.mp4",
+            "sha256": "ff0b62779fd950f516d07a631bb3eea80976236ff36b4ef2a84bb621f49912e0",
+            "name": "观点快评 · 新闻包装-ClaudeCode版.mp4"
+          },
+          "codex": {
+            "asset": "hyperframes-news-take-codex-d2580242.mp4",
+            "sha256": "d2580242811b2e35d446979276d675d351f1d031669f769c96eab5d90d414ed6",
+            "name": "观点快评 · 新闻包装-Codex版.mp4"
+          }
+        }
+      }
+    ],
+    "library": {
+      "kind": "components",
+      "total": 460,
+      "groups": [
+        {
+          "name": "基础动效",
+          "count": 101
+        },
+        {
+          "name": "其他",
+          "count": 83
+        },
+        {
+          "name": "转场",
+          "count": 37
+        },
+        {
+          "name": "WebGPU 特效",
+          "count": 36
+        },
+        {
+          "name": "视频处理",
+          "count": 28
+        },
+        {
+          "name": "轮播",
+          "count": 25
+        },
+        {
+          "name": "字幕",
+          "count": 16
+        },
+        {
+          "name": "展示",
+          "count": 15
+        },
+        {
+          "name": "光标",
+          "count": 14
+        },
+        {
+          "name": "数据图表",
+          "count": 13
+        },
+        {
+          "name": "手写",
+          "count": 12
+        },
+        {
+          "name": "名条",
+          "count": 12
+        },
+        {
+          "name": "画面特效",
+          "count": 11
+        },
+        {
+          "name": "代码",
+          "count": 11
+        },
+        {
+          "name": "网页嵌入",
+          "count": 10
+        },
+        {
+          "name": "社交卡片",
+          "count": 9
+        },
+        {
+          "name": "道具",
+          "count": 8
+        },
+        {
+          "name": "3D 动效",
+          "count": 7
+        },
+        {
+          "name": "镜头",
+          "count": 6
+        },
+        {
+          "name": "文字排版",
+          "count": 6
+        }
+      ],
+      "items": "hyperframes-library-0542b282.json",
+      "items_sha256": "0542b28299c1059ee573ada4568d69d117727e855d8027e27e253274a6bd154f",
+      "official_template_note": "HyperFrames 官方没有提供整套模板，只提供组件"
+    }
+  },
+  "claude-video-editing-skills": {
+    "title": "AI剪口播",
+    "kind": "video",
+    "prompt": "用「split-proof」这套模板，把这条口播剪成可以直接发抖音的横屏知识短视频，画幅 16:9 和原片一样：加中文字幕；根据内容给重点做强调，该配信息卡或画面的地方配上，金句做大字；人物的位置和大小可以按模板调整，但不要裁掉人脸，也不要用卡片挡住脸；口误和多余停顿顺手去掉。不要加背景音乐，不要配音。\n\n用上下分屏。上半屏放深色点阵底，跟着口播切换短观点卡、数字和证据，下半屏放真人，脸部完整。把逐词高亮的中文字幕放在分界处。只从原片提炼要点，缺少证明图片时用原话提炼短标题。",
+    "pages": [
+      {
+        "image": "claude-video-editing-skills-split-proof-cover-b3026e91.webp",
+        "image_sha256": "b3026e91390e3e132639f9c1d8496282cb5fc146f163467d42c0410c5f3d4ec2",
+        "thumbnail": "claude-video-editing-skills-split-proof-thumb-2e11089d.webp",
+        "thumbnail_sha256": "2e11089d47663115b437d77b1dc379614039f2a2b0b246cc922493cf0f9d148e"
+      },
+      {
+        "image": "claude-video-editing-skills-full-chapter-cover-6c846aa4.webp",
+        "image_sha256": "6c846aa4c42e974d46efb041aea570ffb0b77e1c69f62a729d7554c9a728bea4",
+        "thumbnail": "claude-video-editing-skills-full-chapter-thumb-a55d11e4.webp",
+        "thumbnail_sha256": "a55d11e4f3b85dc0152218c37c58cf64dc1483ce9c474ede4de95a8fc4f561d5"
+      },
+      {
+        "image": "claude-video-editing-skills-news-studio-cover-6a94b5d6.webp",
+        "image_sha256": "6a94b5d60c42d9b0ef2ef31d672020ab0d4e4f10f5bc06643874dfadd65aaa53",
+        "thumbnail": "claude-video-editing-skills-news-studio-thumb-4b4ca3eb.webp",
+        "thumbnail_sha256": "4b4ca3eb9c1c3cfb3277f8d45d5504ddd95c64a5b2c0c22cc3608b56e02f9bcd"
+      }
+    ],
+    "files": {
+      "mp4": {
+        "asset": "claude-video-editing-skills-split-proof-codex-670262b8.mp4",
+        "name": "上下分屏证据卡-Codex版.mp4",
+        "sha256": "670262b805294b6f42ca2d7eac2fbd3efcfc1cb1b91680d3a267313f0f4e067f"
+      }
+    },
+    "templates": [
+      {
+        "code": "split-proof",
+        "name": "上下分屏证据卡",
+        "prompt": "用「split-proof」这套模板，把这条口播剪成可以直接发抖音的横屏知识短视频，画幅 16:9 和原片一样：加中文字幕；根据内容给重点做强调，该配信息卡或画面的地方配上，金句做大字；人物的位置和大小可以按模板调整，但不要裁掉人脸，也不要用卡片挡住脸；口误和多余停顿顺手去掉。不要加背景音乐，不要配音。\n\n用上下分屏。上半屏放深色点阵底，跟着口播切换短观点卡、数字和证据，下半屏放真人，脸部完整。把逐词高亮的中文字幕放在分界处。只从原片提炼要点，缺少证明图片时用原话提炼短标题。",
+        "cover": "claude-video-editing-skills-split-proof-cover-b3026e91.webp",
+        "cover_sha256": "b3026e91390e3e132639f9c1d8496282cb5fc146f163467d42c0410c5f3d4ec2",
+        "videos": {
+          "codex": {
+            "asset": "claude-video-editing-skills-split-proof-codex-670262b8.mp4",
+            "sha256": "670262b805294b6f42ca2d7eac2fbd3efcfc1cb1b91680d3a267313f0f4e067f",
+            "name": "上下分屏证据卡-Codex版.mp4"
+          },
+          "claude_code": {
+            "asset": "claude-video-editing-skills-split-proof-claude-code-38b8bcb1.mp4",
+            "sha256": "38b8bcb1f08d8bf9f1e6fdc7b4ef51802bc3f1afc19cbf9db9edfe7b0cb004ee",
+            "name": "上下分屏证据卡-ClaudeCode版.mp4"
+          }
+        }
+      },
+      {
+        "code": "full-chapter",
+        "name": "整屏章节",
+        "prompt": "用「chapter-pro」这套模板，把这条口播剪成可以直接发抖音的横屏知识短视频，画幅 16:9 和原片一样：加中文字幕；根据内容给重点做强调，该配信息卡或画面的地方配上，金句做大字；人物的位置和大小可以按模板调整，但不要裁掉人脸，也不要用卡片挡住脸；口误和多余停顿顺手去掉。不要加背景音乐，不要配音。\n\n按内容自然转折分章。每章开头用约两秒半的全屏章节页，给出简短编号和中文章名，再切回真人。开头用下三分之一标题介绍主题，平时用低调的底部字幕。",
+        "cover": "claude-video-editing-skills-full-chapter-cover-6c846aa4.webp",
+        "cover_sha256": "6c846aa4c42e974d46efb041aea570ffb0b77e1c69f62a729d7554c9a728bea4",
+        "videos": {
+          "codex": {
+            "asset": "claude-video-editing-skills-full-chapter-codex-a1630828.mp4",
+            "sha256": "a163082872ec331edb7adbedb431530c65d8774b5cfb2f62506705df8a772e87",
+            "name": "整屏章节-Codex版.mp4"
+          },
+          "claude_code": {
+            "asset": "claude-video-editing-skills-full-chapter-claude-code-02d42574.mp4",
+            "sha256": "02d4257440c6edd773fa7681f9fa2dc7aaaea91b27ee7a3f5f63e4a2d2246287",
+            "name": "整屏章节-ClaudeCode版.mp4"
+          }
+        }
+      },
+      {
+        "code": "news-studio",
+        "name": "新闻演播室",
+        "prompt": "用「news-desk」这套模板，把这条口播剪成可以直接发抖音的横屏知识短视频，画幅 16:9 和原片一样：加中文字幕；根据内容给重点做强调，该配信息卡或画面的地方配上，金句做大字；人物的位置和大小可以按模板调整，但不要裁掉人脸，也不要用卡片挡住脸；口误和多余停顿顺手去掉。不要加背景音乐，不要配音。\n\n做成新闻演播室风格。片头用红色快讯标题条，左上放栏目角标，底部滚动三四条来自原话的短标题，用圆点分隔。白底中文字幕放在滚动条上方。只用本条口播里的信息、数字和判断。",
+        "cover": "claude-video-editing-skills-news-studio-cover-6a94b5d6.webp",
+        "cover_sha256": "6a94b5d60c42d9b0ef2ef31d672020ab0d4e4f10f5bc06643874dfadd65aaa53",
+        "videos": {
+          "codex": {
+            "asset": "claude-video-editing-skills-news-studio-codex-0c86307c.mp4",
+            "sha256": "0c86307c922adc09ddcfa09cfb37c8ccad09a5b1b49adde9b3d60f701062b3e6",
+            "name": "新闻演播室-Codex版.mp4"
+          },
+          "claude_code": {
+            "asset": "claude-video-editing-skills-news-studio-claude-code-3403dd03.mp4",
+            "sha256": "3403dd0306a16d7d3d9284fd9255e8bfaad3804ce2508603b95165101ca0cbd1",
+            "name": "新闻演播室-ClaudeCode版.mp4"
+          }
+        }
+      }
+    ],
+    "library": {
+      "kind": "templates",
+      "total": 35,
+      "groups": [
+        {
+          "name": "剪辑风格",
+          "count": 35
+        }
+      ],
+      "items": "claude-video-editing-skills-library-1138bb04.json",
+      "items_sha256": "1138bb0404c520e6aa3b5d5dda6474edc85474c2a95a6a61dcfa80399c5f0cc6"
+    }
+  },
+  "motiongit": {
+    "title": "AI剪口播",
+    "kind": "video",
+    "prompt": "请使用 MotionGit 的「605 现代图文 · 口播讲解」模板（https://motiongit.com/adunext/template-01-integrated），参考这套模板的官方示例效果，把我上传的口播视频剪成一条完整的知识口播短视频。风格用模板原生的黑白大字、蓝色强调和图文矩阵，真人窗尽量大。保留原声，添加中文字幕，根据内容安排人物布局、重点大字、信息卡和转场，去掉口误和多余停顿，不遮挡人脸，不加背景音乐。请直接完成剪辑并导出成片。",
+    "pages": [
+      {
+        "image": "motiongit-modern-editorial-cover-8c4325ec.webp",
+        "image_sha256": "8c4325ecbf54bc0ecf5776eae924556da208df2dc34958f613937f0aa783d289",
+        "thumbnail": "motiongit-modern-editorial-thumb-81f77251.webp",
+        "thumbnail_sha256": "81f7725195c3278e9d95e9aab19f2c8cf5b0479efcd3f6bfe4a04ad658e66e53"
+      },
+      {
+        "image": "motiongit-paper-perspective-cover-9efa63a9.webp",
+        "image_sha256": "9efa63a9d6b0347aea547ae42272cc431d03162f0485f239f3bb159f733173b8",
+        "thumbnail": "motiongit-paper-perspective-thumb-bb078b89.webp",
+        "thumbnail_sha256": "bb078b89c7dfef0c43b17999de00d87f8d8aa4f32d5b472e64c1aee4f9e3d48f"
+      },
+      {
+        "image": "motiongit-tech-console-cover-ea0a592c.webp",
+        "image_sha256": "ea0a592c6f2b2d1ceac11d5b815645d0c1dff9e47534903b759c509eaf791318",
+        "thumbnail": "motiongit-tech-console-thumb-cf928eab.webp",
+        "thumbnail_sha256": "cf928eab63eb087423d536ca83441a169d90cfe73c54142b154778987fa46e77"
+      }
+    ],
+    "files": {
+      "mp4": {
+        "asset": "motiongit-modern-editorial-codex-c7c43a7d.mp4",
+        "name": "现代图文-Codex版.mp4",
+        "sha256": "c7c43a7d7f53b8091da48872d2206e7dfac743bd99cfaa3ff511ca9f82a09f65"
+      }
+    },
+    "templates": [
+      {
+        "code": "modern-editorial",
+        "name": "现代图文",
+        "prompt": "请使用 MotionGit 的「605 现代图文 · 口播讲解」模板（https://motiongit.com/adunext/template-01-integrated），参考这套模板的官方示例效果，把我上传的口播视频剪成一条完整的知识口播短视频。风格用模板原生的黑白大字、蓝色强调和图文矩阵，真人窗尽量大。保留原声，添加中文字幕，根据内容安排人物布局、重点大字、信息卡和转场，去掉口误和多余停顿，不遮挡人脸，不加背景音乐。请直接完成剪辑并导出成片。",
+        "cover": "motiongit-modern-editorial-cover-8c4325ec.webp",
+        "cover_sha256": "8c4325ecbf54bc0ecf5776eae924556da208df2dc34958f613937f0aa783d289",
+        "videos": {
+          "codex": {
+            "asset": "motiongit-modern-editorial-codex-c7c43a7d.mp4",
+            "sha256": "c7c43a7d7f53b8091da48872d2206e7dfac743bd99cfaa3ff511ca9f82a09f65",
+            "name": "现代图文-Codex版.mp4"
+          }
+        }
+      },
+      {
+        "code": "paper-perspective",
+        "name": "纸面透视",
+        "prompt": "请使用 MotionGit 的「607 纸面透视 · 口播讲解」模板（https://motiongit.com/adunext/template-02-expanded），参考这套模板的官方示例效果，把我上传的口播视频剪成一条完整的知识口播短视频。风格用模板原生的米白纸面、薄荷绿重点字和纸卡，真人窗与关键词左右接力。保留原声，添加中文字幕，根据内容安排人物布局、重点大字、信息卡和转场，去掉口误和多余停顿，不遮挡人脸，不加背景音乐。请直接完成剪辑并导出成片。",
+        "cover": "motiongit-paper-perspective-cover-9efa63a9.webp",
+        "cover_sha256": "9efa63a9d6b0347aea547ae42272cc431d03162f0485f239f3bb159f733173b8",
+        "videos": {
+          "codex": {
+            "asset": "motiongit-paper-perspective-codex-dabf3695.mp4",
+            "sha256": "dabf369540bfb81c583103e07e916178fa8aa1c277145e585c882cf0b7afbb77",
+            "name": "纸面透视-Codex版.mp4"
+          }
+        }
+      },
+      {
+        "code": "tech-console",
+        "name": "科技控制台",
+        "prompt": "请使用 MotionGit 的「611 科技控制台 · 口播讲解」模板（https://motiongit.com/adunext/template-04-dark-console），参考这套模板的官方示例效果，把我上传的口播视频剪成一条完整的知识口播短视频。风格用模板原生的深色主屏、蓝色发光数字和金句大字。保留原声，添加中文字幕，根据内容安排人物布局、重点大字、信息卡和转场，去掉口误和多余停顿，不遮挡人脸，不加背景音乐。请直接完成剪辑并导出成片。",
+        "cover": "motiongit-tech-console-cover-ea0a592c.webp",
+        "cover_sha256": "ea0a592c6f2b2d1ceac11d5b815645d0c1dff9e47534903b759c509eaf791318",
+        "videos": {
+          "codex": {
+            "asset": "motiongit-tech-console-codex-b110455b.mp4",
+            "sha256": "b110455ba855602314ea71338cf27cb910871537e1bf4bb7fc710d219c7630d3",
+            "name": "科技控制台-Codex版.mp4"
+          }
+        }
+      }
+    ],
+    "library": {
+      "kind": "templates",
+      "total": 14,
+      "groups": [
+        {
+          "name": "16:9",
+          "count": 11
+        },
+        {
+          "name": "4:3",
+          "count": 3
+        }
+      ],
+      "items": "motiongit-library-0e07abe0.json",
+      "items_sha256": "0e07abe01d0c99df7ddae5dc23b19584d5c566fed5f4d671a91c725d5240284f"
+    }
   }
 }

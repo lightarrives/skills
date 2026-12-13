@@ -68,6 +68,46 @@ def main():
     examples=json.loads((ROOT/'examples/manifest.json').read_text())
     if set(examples)!={item['code'] for item in skills}:raise ValueError('Examples must match published skills')
     referenced={'manifest.json'}
+    external_path=ROOT/'examples/external-media.json'
+    # 体积大的官方预览不进仓库，只登记名称、摘要和大小，发布时从本机媒体目录上传到 OSS。
+    external=json.loads(external_path.read_text()) if external_path.exists() else {}
+    if external:referenced.add('external-media.json')
+    safe=re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]*')
+    for name,meta in external.items():
+        if not safe.fullmatch(name) or not re.fullmatch(r'[a-f0-9]{64}',meta['sha256']) or not 0<meta['size']<=100*1024*1024:raise ValueError('Invalid external media: '+name)
+        if (ROOT/'examples'/name).exists():raise ValueError('External media must not be in repository: '+name)
+    used_external=set()
+    def verify_video(code,example):
+        templates=example.get('templates') or []
+        if not templates:raise ValueError('Video example without templates: '+code)
+        unique(templates,'code')
+        if example['prompt']!=templates[0]['prompt']:raise ValueError('Default prompt must be the first template: '+code)
+        for t in templates:
+            if not t.get('name') or not t.get('prompt') or not t.get('videos'):raise ValueError('Invalid template: '+code+'/'+t.get('code',''))
+            verify_example(t['cover'],t['cover_sha256'])
+            for v in t['videos'].values():
+                verify_example(v['asset'],v['sha256'])
+                if (ROOT/'examples'/v['asset']).stat().st_size>100*1024*1024:raise ValueError('Example video too large: '+v['asset'])
+        library=example.get('library')
+        if not library:return
+        if library['kind'] not in ('components','templates'):raise ValueError('Invalid library kind: '+code)
+        verify_example(library['items'],library['items_sha256'])
+        items=json.loads((ROOT/'examples'/library['items']).read_text())['items']
+        if len(items)!=library['total'] or len({i['id'] for i in items})!=len(items):raise ValueError('Library count mismatch: '+code)
+        groups={}
+        for i in items:
+            for key in ('id','title','group','type','prompt'):
+                if not isinstance(i.get(key),str) or not i[key].strip():raise ValueError('Invalid library item: '+code+'/'+str(i.get('id')))
+            groups[i['group']]=groups.get(i['group'],0)+1
+            if i.get('template') and i['template'] not in {t['code'] for t in templates}:raise ValueError('Unknown template: '+code+'/'+i['id'])
+            for field in ('poster','video'):
+                name=i.get(field)
+                if not name:continue
+                if name in external:
+                    if external[name]['sha256']!=i[field+'_sha256']:raise ValueError('External media digest mismatch: '+name)
+                    used_external.add(name)
+                else:verify_example(name,i[field+'_sha256'])
+        if {g['name']:g['count'] for g in library['groups']}!=groups:raise ValueError('Library groups mismatch: '+code)
     def verify_example(name,digest):
         path=pathlib.PurePosixPath(name)
         if path.is_absolute() or '..' in path.parts or '\\' in name:raise ValueError('Unsafe example path')
@@ -82,6 +122,8 @@ def main():
         for page in example['pages']:
             for key in ('image','thumbnail'):verify_example(page[key],page[key+'_sha256'])
         for file in example['files'].values():verify_example(file['asset'],file['sha256'])
+        if example.get('kind')=='video':verify_video(item['code'],example)
+    if used_external!=set(external):raise ValueError('Unused external media: '+str(set(external)-used_external))
     actual={p.relative_to(ROOT/'examples').as_posix() for p in (ROOT/'examples').rglob('*') if p.is_file()}
     if actual!=referenced:raise ValueError('Unreferenced example files: '+str(actual-referenced))
     shutil.copytree(ROOT/'examples',stage/'examples')

@@ -199,6 +199,120 @@
         "source_path": "skills/web-design/tech-site-motion",
         "example_manifest": "examples/manifest.json",
         "example_code": "tech-site-motion"
+      },
+      {
+        "skill_uuid": "curated-fredtalk",
+        "code": "fredtalk",
+        "name": "FredTalk",
+        "description": "用 FredTalk 组件拼成的整套口播模板：白卡章节、底部胶囊、白底分屏。",
+        "latest_version": "2026.12.13",
+        "category_id": 3,
+        "sort_order": 7,
+        "install_count": 0,
+        "usage_example": "用 FredTalk 组件库把这条口播剪成横屏知识视频，画幅和原片一样，套用「人像与白卡交替」模板。这套模板的画面全部由 FredTalk 官方组件拼成：每一处讲解都复制下表组件的官方源码进工程，只改文字、素材和时间点；不要自己另画讲解卡、胶囊或图表，也不要用自写组件代替表里的组件。官方组件查不到或跑不起来时，换同一分组里最接近的官方组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 开场「关于如何评测 PPT Skill」：T20j 黑底快切，「评测」「PPT」「Skill」三个词连续砸出合成一句。\n2. 「整理了 9 个」：T20o 数字狂跳，大数字跳到 9 再让位。\n3. 「PPT Skill」：T18f 矩阵，3×3 排开 素材-PPT示例/ 里的 9 张 PPT 页面。\n4. 「分为公共题考试与专属题两部分」：T12d 阶段胶囊，两枚胶囊，聚焦第一枚。\n5. 「公共题考试就是」：T12l 黑圆扩散进入第一部分；回到人像时用 T01f 把关键句胀成胶囊叠在人像上。\n6. 「同一个模型、同一套提示词、同一套素材」：T01c 原则口诀，三句依次锁定。\n7. 「资料文档和产品图片」：T09t 一份文档、一张产品图拖进对话框落成附件。\n8. 「评分对比」：T15a 跑分条形图，条依次长出，只作示意，不写具体分数。\n9. 「主要看五项」：T02a 五张卡依次立起：内容、好看、能改、听话、稳定。\n10. 每说到「一」到「五」：T12b 大号步骤号，五项统一用它。\n11. 第一项内容：T21g 成绩单，「内容对不对」「逻辑顺不顺」「有没有瞎编数据」随口播逐条打勾；说到标题时用 T05c 原句改写，标签式标题划掉，换成直接说结论的标题。\n12. 第二项好看：T08d 在一张 素材-PPT示例/ 的页面上依次标出整体风格、标题字号、正文字号。\n13. 第三项能不能改：T06b 反常识，「看着精美」被划掉，「每页是一张图片」落定；说到中文时用 T09o 放大镜扫过一页中文 PPT。\n14. 第四项听话：说到页数时用 T14n 十个计数点逐个点亮；说到「只改第三页」用 T09i 在页面列表里只选中第 3 页。\n15. 第五项稳定：T09w 同一个窗口复制成几份同时跑；最后一句用 T15e 一条忽高忽低的折线停住收尾。\n\n人像和节奏：\n- 每个大段开头留 1–2 秒原片人像全屏，不裁、不调色；其余时间白卡全屏，人像缩成右下角小窗继续说话。\n- 每个组件按口播时长截短或停稳，不为了组件拉长或加快口播。\n- 字幕全片用得意黑；白卡上的字和口播是同一句时，那句不出字幕。\n- 只用 FredTalk 的黑白加紫色，重点词用紫色。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 18 个。最终答复逐条列出每处用的组件编号和起止时间。",
+        "source": "open_source",
+        "upstream_url": "https://github.com/njrhts2kvv-star/FredTalk",
+        "author": "njrhts2kvv-star",
+        "tags": [
+          "AI剪口播",
+          "Remotion",
+          "组件库"
+        ],
+        "scenarios": [
+          "知识口播",
+          "观点表达",
+          "教程讲解"
+        ],
+        "icon_url": "assets/skills/bda8a3ac07729b7d2b54f2de3123a38921416ef05618eb2838d373b4bbb022dd/skill-fredtalk.png",
+        "example_manifest": "examples/manifest.json",
+        "example_code": "fredtalk",
+        "source_path": "skills/talking-head/fredtalk"
+      },
+      {
+        "skill_uuid": "curated-hyperframes",
+        "code": "hyperframes",
+        "name": "HyperFrames",
+        "description": "用 HyperFrames 组件拼成的整套口播模板：浅色纸感、暗色科技、新闻快评。",
+        "latest_version": "2026.12.13",
+        "category_id": 3,
+        "sort_order": 8,
+        "install_count": 0,
+        "usage_example": "用 HyperFrames 把这条口播剪成横屏知识视频，画幅和原片一样，套用「浅色纸感 · 人物卡片加便签」模板。这套模板的画面全部由 HyperFrames 官方注册表组件拼成：每一处都从本机 HyperFrames 源码的 registry/ 目录复制下表组件进工程（不联网，不用 hyperframes add），只改文字、素材、配色和时间点；不要自己另写同类效果代替表里的组件。某个组件跑不起来时，换注册表里最接近的组件，并在答复里说明。\n\n按口播内容逐处使用这些组件（时间以逐字转写为准，对齐到说到那个词的时刻）：\n1. 「关于如何评测 PPT Skill」：hw-write-title，手写写出标题，人物卡片从侧面滑入。\n2. 「第一句说完」：freeze-frame-dressing，人像定格一下，贴上纸片、胶带和闪光，再接着播。\n3. 「整理了 9 个」：number-pop-in，数字 9 弹出。\n4. 「PPT Skill」：stagger-cascade，9 张 PPT 示例页像便签一样依次落进网格。\n5. 「分为公共题考试与专属题两部分」：split-tilt-cards，两张卡从两侧翻开：公共题考试 / 专属题。\n6. 「换部分时」：transitions-push，全片唯一转场。\n7. 「同一个模型、同一套提示词、同一套素材」：marker-checklist-card，三行逐项打勾。\n8. 「包含资料文档和产品图片」：hw-frame，文档和产品图放进手绘边框，配手写说明。\n9. 「再把各自的结果进行评分对比」：star-rating-fill，一排星星填到评分（只示意，不写分数）。\n10. 「评分我们主要看五项」：grid-card-assemble，五张能力卡拼成网格：内容、好看、能改、听话、稳定。\n11. 「内容对不对、逻辑顺不顺」：hw-text-cloud，手绘气泡打出两个问题。\n12. 「有没有瞎编数据」：hw-underline，「瞎编数据」被手绘线划掉。\n13. 「标题是不是直接说结论」：strikethrough-replace，「只写个标签」划掉，换成「直接说结论」。\n14. 「字大小合不合适」：hw-callout-circle，在 PPT 示例页的标题上手绘圈出。\n15. 「其实每页是一张图片」：marker-highlight，荧光笔划过「每页是一张图片」。\n16. 「一上中文就字体乱、文字溢出」：vox-annotate，关键词加手绘标记，细线连到说明。\n17. 「你说生成十页」：conic-progress-ring，圆环走满，中间数到 10。\n18. 「你说只改第三页」：inline-highlight，「只改第三页」底下荧光高亮。\n19. 「有时候好，有时候坏」：morph-text，「有时候好」变形成「有时候坏」。\n20. 「全片字幕」：caption-pill-karaoke，深色胶囊字幕，跟读高亮。\n21. 「结尾」：lt-soft-pill，人物卡回到中间，下方名字条写一句话结论。\n\n版式和节奏：\n- 配色：薄荷绿到奶油色的纸感渐变底，主色深绿（#1F5E4A 左右），强调用嫩绿，用 editorial 主题。中文字体用苹方或冬青黑体。\n- 尺寸：讲解卡、便签和浮动卡片至少占画面一半（宽或高），卡上正文字号不小于 48 像素（按 1920×1080 画面算），标题更大；不留大片空着的底色。手机上要能看清。\n- 人物：原片放进带圆角和柔和阴影的卡片，靠画面一侧约占 55% 宽，脸完整；另一侧出便签卡，一次一张，说到哪出到哪。表里要用 PPT 页面的地方，用 素材-PPT示例/ 里的图。\n- 全片只用 transitions-push 一种转场；字幕用 caption-pill-karaoke，便签已经写了的那句不出字幕。\n- 画面上的文字只用口播里说到的内容，不编数据。口播里听成「专属体研排」的是「专属题」，「胜成实业」是「生成十页」，「五部」是「五项」，「看着经验」是「看着精美」。口误和多余停顿去掉，不加背景音乐。\n\n验收：成片里实际调用的官方组件不少于 19 个。最终答复逐条列出每处用的组件名和起止时间。",
+        "source": "open_source",
+        "upstream_url": "https://github.com/heygen-com/hyperframes",
+        "author": "heygen-com",
+        "tags": [
+          "AI剪口播",
+          "HTML",
+          "组件库"
+        ],
+        "scenarios": [
+          "知识口播",
+          "观点表达",
+          "教程讲解"
+        ],
+        "icon_url": "assets/skills/a9ee919962aaebe1ab0e50d6af00484982aa5de5f1ea5bdf8b07ddf91d014cae/skill-hyperframes.png",
+        "example_manifest": "examples/manifest.json",
+        "example_code": "hyperframes",
+        "source_path": "skills/talking-head/hyperframes"
+      },
+      {
+        "skill_uuid": "curated-claude-video-editing-skills",
+        "code": "claude-video-editing-skills",
+        "name": "Viprasol 视频剪辑技能",
+        "description": "自带几十种剪辑风格的技能合集，一句话换风格、精改和保存成自己的风格。",
+        "latest_version": "2026.12.13",
+        "category_id": 3,
+        "sort_order": 9,
+        "install_count": 0,
+        "usage_example": "用「split-proof」这套模板，把这条口播剪成可以直接发抖音的横屏知识短视频，画幅 16:9 和原片一样：加中文字幕；根据内容给重点做强调，该配信息卡或画面的地方配上，金句做大字；人物的位置和大小可以按模板调整，但不要裁掉人脸，也不要用卡片挡住脸；口误和多余停顿顺手去掉。不要加背景音乐，不要配音。\n\n用上下分屏。上半屏放深色点阵底，跟着口播切换短观点卡、数字和证据，下半屏放真人，脸部完整。把逐词高亮的中文字幕放在分界处。只从原片提炼要点，缺少证明图片时用原话提炼短标题。",
+        "source": "open_source",
+        "upstream_url": "https://github.com/viprasol-tech/claude-video-editing-skills",
+        "author": "viprasol-tech",
+        "tags": [
+          "AI剪口播",
+          "风格合集"
+        ],
+        "scenarios": [
+          "知识口播",
+          "观点表达",
+          "教程讲解"
+        ],
+        "icon_url": "assets/skills/64c2130c4e6510d2f99f6e96e67b561860ecfa58478f7b1cb67450118b99fa0a/skill-claude-video-editing-skills.png",
+        "example_manifest": "examples/manifest.json",
+        "example_code": "claude-video-editing-skills",
+        "source_path": "skills/talking-head/claude-video-editing-skills"
+      },
+      {
+        "skill_uuid": "curated-motiongit",
+        "code": "motiongit",
+        "name": "MotionGit",
+        "description": "MotionGit 官网的整套真人口播模板。需要用自己的 MotionGit 账号，在 Codex 或 Claude Code 桌面端使用。",
+        "latest_version": "2026.12.13.1",
+        "category_id": 3,
+        "sort_order": 10,
+        "install_count": 0,
+        "usage_example": "请使用 MotionGit 的「605 现代图文 · 口播讲解」模板（https://motiongit.com/adunext/template-01-integrated），参考这套模板的官方示例效果，把我上传的口播视频剪成一条完整的知识口播短视频。风格用模板原生的黑白大字、蓝色强调和图文矩阵，真人窗尽量大。保留原声，添加中文字幕，根据内容安排人物布局、重点大字、信息卡和转场，去掉口误和多余停顿，不遮挡人脸，不加背景音乐。请直接完成剪辑并导出成片。",
+        "source": "open_source",
+        "upstream_url": "https://motiongit.com",
+        "author": "MotionGit",
+        "tags": [
+          "AI剪口播",
+          "模板市场"
+        ],
+        "scenarios": [
+          "知识口播",
+          "观点表达",
+          "教程讲解"
+        ],
+        "icon_url": "assets/skills/b8d313afdf298d53093080da2af56a3ac860babaf8c251d9853d89223c508bee/skill-motiongit.png",
+        "example_manifest": "examples/manifest.json",
+        "example_code": "motiongit",
+        "source_path": "skills/talking-head/motiongit",
+        "run_targets": [
+          "codex_desktop",
+          "claude_code_desktop"
+        ]
       }
     ],
     "categories": [
@@ -213,9 +327,15 @@
         "code": "website",
         "name": "生成官网",
         "sort_order": 1
+      },
+      {
+        "id": 3,
+        "code": "talking-head",
+        "name": "AI剪口播",
+        "sort_order": 2
       }
     ],
-    "total": 7
+    "total": 11
   },
   "collection_version": 2
 }
