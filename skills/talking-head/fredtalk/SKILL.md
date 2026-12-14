@@ -9,6 +9,8 @@ FredTalk 是 Remotion 组件库，带一套口播剪辑流程。本技能告诉�
 
 ## 准备
 
+在支持公共缓存的 ReadyAgent 内，向 local_shell 的 skill_components 按需传 python、browser、ffmpeg，普通套件再传 remotion（4.0.515），使用三维套件时改传 remotion-three（4.0.451），需要本机转写时传 asr。Windows 混合工具选 bundled。优先复用 READYAGENT_REMOTION_MODULES 和 NODE_PATH，模型路径为 READYAGENT_WHISPER_MODEL。依赖版本匹配时跳过第 3 步的安装，在工程内输出，勿写公共缓存。其他客户端按以下流程执行。
+
 先用随包提供的源码，用户不需要克隆仓库、注册或下载 ZIP。下面的相对路径都从技能目录开始。只在用户的剪辑工程内安装依赖和改写副本。
 
 1. 从模板和口播选好编号，查 `runtime/index.json`。本版带 195 个组件的源码，覆盖三套模板点名的全部编号。其余预览不代表本地已安装。遇到没有源码的编号，先看本机已有的合法安装。仍缺失时说明具体缺口，用户点名时不要擅自替换。

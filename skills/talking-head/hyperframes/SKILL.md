@@ -5,14 +5,18 @@ description: 用 HyperFrames（HTML + GSAP）把真人口播原片剪成横屏�
 
 # HyperFrames 剪口播
 
-`upstream/` 是 HyperFrames 官方 Skill 原文（Apache-2.0）。先读 `upstream/hyperframes/SKILL.md`，按它的流程做；组件目录用 `upstream/hyperframes-registry/`。
+`upstream/` 是 HyperFrames 官方 Skill 原文（Apache-2.0）。上游用于参考时间轴和组件接口。下载和运行按下文操作。只从技能包取组件，不用 GitHub、jsDelivr、Google Fonts、npx 在线命令或 hyperframes add。
 
 ## 准备
 
-1. 先查 `runtime/index.json`。随包提供 460 个条目的 HTML 源码和清单，不要求用户从 GitHub 拉组件。源码中需要的外部文件列在 missing，预览可播放不表示原素材可再分发。
-2. 在剪辑工程复用 Node.js 22+、FFmpeg、Chrome 或 Edge。没有工具包时运行 `npm install --prefix "<工程>" --registry=https://registry.npmmirror.com --no-audit --no-fund hyperframes@0.10.33 gsap@3.14.2`。只在本项目使用国内源。从工程调用已安装的 CLI，使用 `npx --no-install hyperframes`，不重新安装。设置 `HYPERFRAMES_NO_TELEMETRY=1` 和 `DO_NOT_TRACK=1`，不运行上报命令。
-3. 在技能目录执行 `python3 runtime/prepare.py "<工程内新目录>" count-up caption-pill-karaoke --npm-root "<工程>/node_modules"`。替换为实际组件名。脚本校验后提取源码，把可匹配的 jsDelivr 脚本改成本机同版本依赖，列出缺失文件。已解出的目录直接复用。
-4. 读取 registry-item.json 和 HTML。含 template 的组件需要在主页面用 data-composition-src 挂载，设置时长并注册主时间轴，参考 upstream/hyperframes/references/format.md。移动文件时同步处理本地脚本相对路径。检查所有外链、字体和媒体，使用用户素材、系统字体或许可允许的本机资源。不能保证匹配时明确说明，不能跳过校验或伪造成功。预览服务用完关掉。
+首次准备依赖允许使用指定国内源。原片只在本机读取，禁止上传、调用付费服务或让用户手动装工具。后续剪辑仅使用本地文件。技能脚本的路径相对本技能目录，以下命令由助手执行，路径都加引号。
+
+1. 先查 `runtime/index.json`。随包提供 460 个条目的源码和清单，缺失的媒体和字体见 missing。ReadyAgent 中用 local_shell，渲染和提取组件时指定 skill_components 为 python、browser、hyperframes、ffmpeg。转写时另指定 python、asr，Windows 混合命令使用 workspace_runtime 为 bundled。首次下载分步执行，每步 timeout_ms 设为 300000。使用宿主 Python 3.12 和 Node.js ≥22.19.0。桌面助手复用本机环境和已有 Chrome 或 Edge。优先使用专用无头浏览器。
+2. 运行 `python3 runtime/tools.py "<工程>"`。自动准备锁定的 HyperFrames 0.10.33、GSAP 3.14.2、扩展依赖和 FFmpeg、ffprobe。ReadyAgent 自动复用本机只读公共缓存，其他桌面助手使用工程内 .readyagent-hf。已安装的旧版 ReadyAgent 如不支持这些组件，仍用 python、browser 和工程内缓存。不要手动写公共缓存。Windows 可用 python。记录输出的 node_modules、bin、browser 路径，供工程内命令使用。
+3. 需要转写且没有现成可用的本地逐字稿时，单独执行 `python3 runtime/tools.py "<工程>" --asr`。把输出的 ASR packages 路径插入 Python 的 sys.path 首位。设 HF_HUB_OFFLINE=1、HF_HUB_DISABLE_TELEMETRY=1，使用 faster_whisper.WhisperModel(输出的本地模型路径, device="cpu", compute_type="int8", local_files_only=True)，transcribe 时开启 word_timestamps。禁止按模型名称联网找权重。对照用户提供的截图、文件名和口播上下文核对产品名和英文术语，勿把识别错误直接上屏。
+4. 从模板挑选实际 ID，执行 `python3 runtime/prepare.py "<工程>/组件" count-up caption-pill-karaoke`。输出目录必须是工程的直接子目录且尚不存在。脚本会自动找到上一步的依赖。使用其他已有依赖时显式传 `--npm-root "<工程>/node_modules"`。退出码非零不得继续使用该次输出。先解决缺项，再解到新目录。不可自行实现 GSAP 或用普通字幕代替组件。
+5. 读取 registry-item.json 和 HTML。含 template 的组件按 upstream/hyperframes/references/format.md 用 data-composition-src 挂载并注册时间轴。保留相对路径。缺失字体改用本机系统字体，移除不存在的字体引用。检查 CSS、脚本与媒体，确保只读本地素材。不要将父目录的依赖缓存打进交付工程。
+6. 在工程内独立子目录编排成片，例如 film。执行 `python3 runtime/tools.py "<工程>" --offline -- render film -o "<工程>/成片.mp4" --workers 1`。复用缓存时可先传 --offline 检查。若权限或依赖阻塞，报告失败环节，不改走境外源，不将预览当作交付。
 
 ## 剪片
 

@@ -58,13 +58,13 @@ def main():
     parser.add_argument('--offline', action='store_true')
     args = parser.parse_args()
     if args.model == 'asr':
-        folder = CACHE / 'faster-whisper-small-536b0662742c'
+        folder = Path(os.environ.get('READYAGENT_WHISPER_MODEL', CACHE / 'faster-whisper-small-536b0662742c'))
         files = json.loads((ROOT / 'asr.json').read_text())
         for row in files:
             name = row['name']
             if Path(name).name != name or row['url'] != BASE + name:
                 raise ValueError(name)
-            install(folder / name, row['sha256'], row['size'], row['url'], args.offline)
+            install(folder / name, row['sha256'], row['size'], row['url'], args.offline or 'READYAGENT_WHISPER_MODEL' in os.environ)
         print(folder)
     else:
         name = ('blaze_face_short_range.tflite' if args.model == 'face'

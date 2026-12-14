@@ -9,6 +9,8 @@ description: Viprasol 视频剪辑技能合集，35 种适合真人口播的整�
 
 ## 国内运行准备
 
+支持公共缓存的 ReadyAgent 中，转写时向 local_shell 的 skill_components 传 python、asr、ffmpeg，渲染时传 python、browser、ffmpeg。Windows 混合工具选 bundled。优先使用宿主提供的只读依赖，转写模型使用 READYAGENT_WHISPER_MODEL 指定的目录。只为缺少的额外依赖使用工程虚拟环境。其他客户端按以下流程执行。
+
 先复用本机工具和缓存。缺依赖时告诉用户用途，由助手在工程虚拟环境安装，不改系统配置。下列脚本从技能目录执行。
 
 - 在虚拟环境使用 `python -m pip install -i https://mirrors.aliyun.com/pypi/simple/ faster-whisper playwright numpy Pillow`，人像跟踪或抠像按需加 mediapipe。需 FFmpeg 和 ffprobe。优先用 Playwright 已安装的 Chromium。只有系统 Chrome 或 Edge 时，为本次运行设置 `READYAGENT_VIDEO_BROWSER=chrome` 或 `msedge`，无需另下浏览器。
